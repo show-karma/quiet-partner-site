@@ -1,6 +1,6 @@
-# Quiet Partner website
+# Quietsense website
 
-Static site for quietpartner.org, served by GitHub Pages from `main`. No build step: edit the HTML and CSS directly.
+Static site for quietsense.org, served by GitHub Pages from `main`. No build step: edit the HTML and CSS directly.
 
 - `index.html` landing page with the early partner signup form
 - `what-it-does.html`, `privacy.html`, `about.html` sub pages

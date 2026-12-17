@@ -29,7 +29,7 @@
               name: data.name.trim(),
               email: data.email.trim(),
               organization: (data.org || "").trim(),
-              _subject: "New Quiet Partner early partner: " + data.name.trim(),
+              _subject: "New Quietsense early partner: " + data.name.trim(),
               _template: "table",
               _captcha: "false",
             }),
