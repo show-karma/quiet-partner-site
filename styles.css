@@ -174,5 +174,5 @@ footer .fine{border-top:1px solid var(--plum-rule);margin-top:48px;padding-top:2
 
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
-.tally{background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:24px 28px 8px}
+.tally{background:#fff;color-scheme:light;border:1px solid var(--rule);border-radius:12px;padding:24px 28px 8px}
 .tally iframe{display:block;width:100%;border:0}
