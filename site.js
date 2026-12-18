@@ -23,7 +23,7 @@
       try {
         if (SIGNUP_ENDPOINT) {
           const ctrl = new AbortController();
-          const timer = setTimeout(() => ctrl.abort(), 20000);
+          const timer = setTimeout(() => ctrl.abort(), 45000);
           const res = await fetch(SIGNUP_ENDPOINT, {
             method: "POST",
             signal: ctrl.signal,
