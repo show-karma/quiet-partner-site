@@ -22,8 +22,11 @@
       btn.textContent = "Sending…";
       try {
         if (SIGNUP_ENDPOINT) {
+          const ctrl = new AbortController();
+          const timer = setTimeout(() => ctrl.abort(), 20000);
           const res = await fetch(SIGNUP_ENDPOINT, {
             method: "POST",
+            signal: ctrl.signal,
             headers: { "Content-Type": "application/json", Accept: "application/json" },
             body: JSON.stringify({
               name: data.name.trim(),
@@ -34,7 +37,9 @@
               _captcha: "false",
             }),
           });
-          if (!res.ok) throw new Error(res.status);
+          clearTimeout(timer);
+          const out = await res.json().catch(() => ({}));
+          if (!res.ok || String(out.success) === "false") throw new Error(out.message || res.status);
         }
         done.querySelector("[data-name]").textContent = data.name.trim().split(" ")[0];
         form.hidden = true;
