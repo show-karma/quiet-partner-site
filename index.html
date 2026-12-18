@@ -168,17 +168,9 @@
       <p class="mute small">Works on Windows PCs and Macs.</p>
     </div>
     <div>
-      <form id="join-form" novalidate>
-        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
-        <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-        <div class="field"><label for="f-org">Organization <span>(optional)</span></label><input id="f-org" name="org" autocomplete="organization"></div>
-        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-        <p class="err" role="alert" hidden></p>
-        <button class="btn" type="submit">Ask to join <span aria-hidden="true">→</span></button>
-      </form>
-      <div class="done" id="join-done" hidden aria-live="polite">
-        <h3>Thank you, <span data-name></span>.</h3>
-        <p>I'll email you personally to find a time to get you set up. If you don't hear from me in a couple of days, check your spam folder for a note from Mahesh.</p>
+      <div class="tally">
+        <iframe data-tally-src="https://tally.so/embed/BE1jKR?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="380" frameborder="0" marginheight="0" marginwidth="0" title="Request early access to Quietsense"></iframe>
+        <noscript><p><a href="https://tally.so/r/BE1jKR">Open the signup form</a></p></noscript>
       </div>
     </div>
   </div>
@@ -205,7 +197,7 @@
   </div>
 </footer>
 
-<script src="site.js"></script>
+<script src="https://tally.so/widgets/embed.js" async></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
