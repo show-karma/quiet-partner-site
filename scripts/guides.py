@@ -356,7 +356,18 @@ TELLS = [
 
 def lint():
     bad = 0
-    for g in load(DRAFTS) + load(PUBLISHED):
+    allg = load(PUBLISHED) + load(DRAFTS)
+    num = {g["slug"]: os.path.basename(g["path"])[:2] for g in allg}
+    for g in allg:
+        mine = os.path.basename(g["path"])[:2]
+        for slug in re.findall(r"\(/guides/([a-z0-9-]+)\.html\)", g["body"]):
+            if slug not in num:
+                bad += 1
+                print(f"{os.path.basename(g['path'])}: links to missing guide {slug}")
+            elif num[slug] > mine:
+                bad += 1
+                print(f"{os.path.basename(g['path'])}: links to {slug}, which publishes later")
+    for g in allg:
         low = g["body"].lower() + " " + g["title"].lower() + " " + g["description"].lower()
         hits = [t for t in TELLS if t in low]
         words = len(g["body"].split())
