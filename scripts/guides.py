@@ -276,7 +276,7 @@ def write_index(guides):
         if not items:
             continue
         lis = "".join(
-            f'<li><a href="/guides/{g["slug"]}.html"><b>{esc(g["title"])}</b><span>{esc(g["description"])}</span></a></li>'
+            f'<li><a href="/guides/{g["slug"]}.html"><b>{esc(g["title"])}</b><span>{esc(g["description"])}</span><em class="go" style="font-style:normal">Read the guide \u2192</em></a></li>'
             for g in items
         )
         page += f"""<section class="block">
