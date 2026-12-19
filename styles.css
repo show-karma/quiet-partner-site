@@ -175,3 +175,8 @@ footer .fine{border-top:1px solid var(--plum-rule);margin-top:48px;padding-top:2
 
 .tally{background:#fff;color-scheme:light;border:1px solid var(--rule);border-radius:12px;padding:24px 28px 8px}
 .tally iframe{display:block;width:100%;border:0}
+
+.faq-item{padding:0 0 22px;margin-bottom:22px;border-bottom:1px solid var(--rule)}
+.faq-item:last-child{border-bottom:0;margin-bottom:0}
+.faq-item h3{font:600 18px/1.4 var(--sans);margin:0 0 8px}
+.faq-item p{margin:0;max-width:62ch}
