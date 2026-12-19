@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Questions to ask any AI vendor before you sign · Quietsense</title>
+<meta name="description" content="A plain checklist of questions about data, training, security, cost and exit that a small nonprofit should ask before adopting an AI tool, and what good answers sound like.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23291c36'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23f3eef6' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='3' fill='%236cc596'/%3E%3C/svg%3E">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https://us.i.posthog.com",persistence:"memory",disable_session_recording:true,person_profiles:"identified_only",loaded:function(ph){ph.register({site:"quietsense"})}});
+</script>
+<link rel="canonical" href="https://quietsense.org/guides/questions-to-ask-an-ai-vendor.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietsense">
+<meta property="og:title" content="Questions to ask any AI vendor before you sign · Quietsense">
+<meta property="og:description" content="A plain checklist of questions about data, training, security, cost and exit that a small nonprofit should ask before adopting an AI tool, and what good answers sound like.">
+<meta property="og:url" content="https://quietsense.org/guides/questions-to-ask-an-ai-vendor.html">
+<meta property="og:image" content="https://quietsense.org/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Questions to ask any AI vendor before you sign", "description": "A plain checklist of questions about data, training, security, cost and exit that a small nonprofit should ask before adopting an AI tool, and what good answers sound like.", "url": "https://quietsense.org/guides/questions-to-ask-an-ai-vendor.html", "mainEntityOfPage": "https://quietsense.org/guides/questions-to-ask-an-ai-vendor.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Questions to ask any AI vendor before you sign", "item": "https://quietsense.org/guides/questions-to-ask-an-ai-vendor.html"}]}]}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Quietsense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#291c36"/><circle cx="13" cy="16" r="6" fill="none" stroke="#f3eef6" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#6cc596"/></svg>
+      Quietsense
+    </a>
+    <ul>
+      <li><a href="/what-it-does.html">What it does</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/guides/" aria-current="page">Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+    <a class="btn sm" href="/#join">Try it free</a>
+  </div>
+</header>
+
+<main>
+<article class="guide">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Privacy and compliance</p>
+    <h1>Questions to ask any AI vendor before you sign</h1>
+    <p class="dek">A plain checklist of questions about data, training, security, cost and exit that a small nonprofit should ask before adopting an AI tool, and what good answers sound like.</p>
+    <div class="prose">
+<p>New AI products for nonprofits appear every week: grant writing assistants, donor prospecting tools, chatbots for your website, AI features inside your CRM. Most demos look impressive. The questions that matter are about what happens to your data, what it really costs, and what happens if you leave.</p>
+<p>Here's a checklist you can send to any vendor, with notes on what a good answer sounds like. A vendor that can't answer these in writing is telling you something.</p>
+<h2>About your data</h2>
+<p><strong>1. Where does our data go when we use the product?</strong></p>
+<p>Good answer: a clear description. "Your files are processed on servers in the US run by [cloud provider]," or "Processing happens on your computer; nothing is uploaded."</p>
+<p>Watch for: vague phrases like "industry-standard security" without saying where the data physically goes.</p>
+<p><strong>2. Which other companies see it?</strong></p>
+<p>Many AI products send your data to a model provider such as OpenAI, Anthropic or Google behind the scenes. Ask for the list of subprocessors. A good vendor publishes one.</p>
+<p><strong>3. Is our data used to train any AI model, yours or anyone else's?</strong></p>
+<p>Good answer: "No, never, and that's in our contract." Or: "Only if you opt in."</p>
+<p>Watch for: "We use anonymized data to improve our services." Ask exactly what that means.</p>
+<p><strong>4. How long do you keep our data, and can we delete it?</strong></p>
+<p>Good answer: a specific retention period, and a way to delete everything on request, including backups within a stated time.</p>
+<p><strong>5. Who on your staff can see our data?</strong></p>
+<p>Good answer: access is limited to named roles, logged, and only for support when you ask for it.</p>
+<h2>About security</h2>
+<p><strong>6. Do you have a security certification or audit?</strong></p>
+<p>SOC 2 Type II is the most common in the US; ISO 27001 internationally. Small vendors may not have one yet, and that isn't automatically a deal-breaker for low-risk uses. But they should be able to describe their security practices in writing.</p>
+<p><strong>7. Do you support single sign-on and two-factor authentication?</strong></p>
+<p>If staff log in with a password only, a single phished password exposes everything.</p>
+<p><strong>8. Have you had a data breach, and how would you tell us if you did?</strong></p>
+<p>Good answer: an honest yes or no, and a committed notification time.</p>
+<h2>About compliance</h2>
+<p><strong>9. Will you sign a data processing agreement (DPA)?</strong></p>
+<p>Essential if you hold data about people in the UK or EU (GDPR), and a good sign anywhere.</p>
+<p><strong>10. Will you sign a business associate agreement (BAA)?</strong></p>
+<p>Only relevant if you handle protected health information under HIPAA. If you do, and the vendor won't sign one, you can't put health information into the product.</p>
+<p><strong>11. Does your product meet the requirements in our grant agreements?</strong></p>
+<p>Government grants in particular may require data to stay in the US, or restrict sharing. Check your own agreements and ask the vendor specifically.</p>
+<h2>About accuracy</h2>
+<p><strong>12. How does the product handle things it doesn't know?</strong></p>
+<p>Good answer: it says so, cites its sources, or refuses, rather than making something up. Ask for a demo with a question it can't answer from your data.</p>
+<p><strong>13. Can we see how it got an answer?</strong></p>
+<p>For data analysis especially, you want to see the calculation or the source, not just a confident sentence.</p>
+<h2>About cost</h2>
+<p><strong>14. What's the total cost for our size, including add-ons?</strong></p>
+<p>AI features are often priced per user, per "credit," or as a separate add-on to an existing product. Ask for a quote for your actual team for a year.</p>
+<p><strong>15. Is there nonprofit pricing?</strong></p>
+<p>Many vendors have it but don't advertise it. Ask.</p>
+<p><strong>16. What happens to the price at renewal?</strong></p>
+<p>Introductory prices are common. Get the renewal terms in writing.</p>
+<h2>About leaving</h2>
+<p><strong>17. Can we export our data, and in what format?</strong></p>
+<p>Good answer: standard formats like CSV or Word, at any time, without a support ticket.</p>
+<p><strong>18. What happens to our data when we cancel?</strong></p>
+<p>Good answer: deleted within a stated number of days, with confirmation.</p>
+<p><strong>19. Are we locked into a long contract?</strong></p>
+<p>Month-to-month or annual is normal for small organizations. Be wary of multi-year commitments for a product category that changes this fast.</p>
+<h2>Questions to ask yourself</h2>
+<p>Before any vendor conversation, be clear on:</p>
+<ul>
+<li>What specific job you want done, and how you do it now</li>
+<li>What data the tool would need to touch</li>
+<li>What your privacy policy promises donors and clients</li>
+<li>Who will own the tool internally after the person who championed it leaves</li>
+</ul>
+<h2>Applying the checklist to us</h2>
+<p>Fair is fair. For Quietsense: the AI model runs on your computer, and your files are never uploaded, so questions 1 to 5 have short answers. The app goes online only for license checks and updates, which don't include your data. There's no training on your data because we never receive it. Our <a href="/privacy.html">privacy page</a> lists exactly what the app sends. You can stop using it at any time, and your files stay where they were.</p>
+    </div>
+    <aside class="guide-cta">
+      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <a class="btn sm" href="/#join">Try it free</a>
+    </aside>
+    <nav class="related" aria-label="Related guides">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/donor-privacy-policy.html">What a donor privacy policy should say</a></li><li><a href="/guides/gdpr-and-ai-for-small-charities.html">GDPR and AI for small charities</a></li><li><a href="/guides/hipaa-ai-and-social-service-nonprofits.html">HIPAA, AI and social service nonprofits</a></li></ul>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f3eef6"/><circle cx="13" cy="16" r="6" fill="none" stroke="#291c36" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#2f7d55"/></svg>Quietsense</a>
+        <p style="max-width:36ch">A private AI assistant for the social sector, made by the team behind <a href="https://compass.karmahq.org" rel="noopener" style="text-decoration:underline">Karma</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="/what-it-does.html">What it does</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#join">Try it free</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+  </div>
+</footer>
+<script>
+/* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
+(function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
+</script>
+</body>
+</html>

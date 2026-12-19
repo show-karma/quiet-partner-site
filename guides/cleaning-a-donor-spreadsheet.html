@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cleaning a donor spreadsheet: the common mistakes and how to fix them · Quietsense</title>
+<meta name="description" content="The problems that show up in almost every donor export, how to spot each one, and the Excel and Google Sheets fixes that work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23291c36'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23f3eef6' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='3' fill='%236cc596'/%3E%3C/svg%3E">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https://us.i.posthog.com",persistence:"memory",disable_session_recording:true,person_profiles:"identified_only",loaded:function(ph){ph.register({site:"quietsense"})}});
+</script>
+<link rel="canonical" href="https://quietsense.org/guides/cleaning-a-donor-spreadsheet.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietsense">
+<meta property="og:title" content="Cleaning a donor spreadsheet: the common mistakes and how to fix them · Quietsense">
+<meta property="og:description" content="The problems that show up in almost every donor export, how to spot each one, and the Excel and Google Sheets fixes that work.">
+<meta property="og:url" content="https://quietsense.org/guides/cleaning-a-donor-spreadsheet.html">
+<meta property="og:image" content="https://quietsense.org/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Cleaning a donor spreadsheet: the common mistakes and how to fix them", "description": "The problems that show up in almost every donor export, how to spot each one, and the Excel and Google Sheets fixes that work.", "url": "https://quietsense.org/guides/cleaning-a-donor-spreadsheet.html", "mainEntityOfPage": "https://quietsense.org/guides/cleaning-a-donor-spreadsheet.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Cleaning a donor spreadsheet: the common mistakes and how to fix them", "item": "https://quietsense.org/guides/cleaning-a-donor-spreadsheet.html"}]}]}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Quietsense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#291c36"/><circle cx="13" cy="16" r="6" fill="none" stroke="#f3eef6" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#6cc596"/></svg>
+      Quietsense
+    </a>
+    <ul>
+      <li><a href="/what-it-does.html">What it does</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/guides/" aria-current="page">Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+    <a class="btn sm" href="/#join">Try it free</a>
+  </div>
+</header>
+
+<main>
+<article class="guide">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Data cleanup</p>
+    <h1>Cleaning a donor spreadsheet: the common mistakes and how to fix them</h1>
+    <p class="dek">The problems that show up in almost every donor export, how to spot each one, and the Excel and Google Sheets fixes that work.</p>
+    <div class="prose">
+<p>A donor spreadsheet that has been typed into by many people over many years collects the same handful of problems. They're dull, but they cause real trouble: duplicate mailings, wrong salutations, ZIP codes that bounce, and reports that don't add up.</p>
+<p>Here are the most common ones, how to find each one, and how to fix it. Always work on a copy of the export, and keep the original untouched.</p>
+<h2>1. Extra spaces</h2>
+<p><strong>What it looks like:</strong> "Smith " and "Smith" sort and match as different values. Leading spaces push names to the top of a sorted list.</p>
+<p><strong>How to find it:</strong> <code>=LEN(A2)&lt;&gt;LEN(TRIM(A2))</code> returns TRUE where there are extra spaces.</p>
+<p><strong>How to fix it:</strong> In a new column, <code>=TRIM(A2)</code>, then copy and paste as values over the original. TRIM also collapses double spaces in the middle of a name. For non-breaking spaces copied from websites, which TRIM ignores, use <code>=TRIM(SUBSTITUTE(A2,CHAR(160)," "))</code>.</p>
+<h2>2. Names in all capitals or all lowercase</h2>
+<p><strong>What it looks like:</strong> "MARGARET O'BRIEN," "john smith."</p>
+<p><strong>How to fix it:</strong> <code>=PROPER(A2)</code> handles most names. Check the results, because PROPER gets some wrong:</p>
+<ul>
+<li>"McDonald" becomes "Mcdonald"</li>
+<li>"van der Berg" becomes "Van Der Berg" (which the family may not use)</li>
+<li>"O'Brien" usually survives; "DeShawn" becomes "Deshawn"</li>
+</ul>
+<p>Filter for names starting with Mc, Mac, De, Van and La after converting, and fix those by hand. It's a few minutes of work and it matters to the person.</p>
+<h2>3. ZIP codes that lost their leading zero</h2>
+<p><strong>What it looks like:</strong> Massachusetts ZIP 02134 appears as 2134. This happens whenever Excel treats the column as numbers. It affects all of New England, New Jersey and Puerto Rico.</p>
+<p><strong>How to find it:</strong> Filter the ZIP column for values with four digits, or <code>=LEN(F2)=4</code>.</p>
+<p><strong>How to fix it:</strong> <code>=TEXT(F2,"00000")</code> for five-digit ZIPs. For ZIP+4 stored as numbers, <code>=TEXT(F2,"00000-0000")</code>. Then format the column as Text so it doesn't happen again. When opening CSVs, use Data, From Text/CSV and set the ZIP column to Text before loading.</p>
+<h2>4. Email typos</h2>
+<p><strong>What it looks like:</strong> gmial.com, gmail.con, yahooo.com, hotmal.com, missing @, spaces inside the address.</p>
+<p><strong>How to find it:</strong> Filter the email column with "contains" for the common typos. Also flag addresses with no @ or more than one: <code>=LEN(D2)-LEN(SUBSTITUTE(D2,"@",""))&lt;&gt;1</code>.</p>
+<p><strong>How to fix it:</strong> Find and Replace for the common domain typos, one at a time, with "Match entire cell contents" off. Be careful with Replace All: check each pattern with Find first.</p>
+<h2>5. Filler values</h2>
+<p><strong>What it looks like:</strong> "N/A," "none," "unknown," "-," "x," "no email," "test@test.com" in fields that should be blank.</p>
+<p><strong>Why it matters:</strong> Your mail merge prints "Dear N/A." Your CRM thinks those donors have an email address. Your counts of "donors with email" are inflated.</p>
+<p><strong>How to fix it:</strong> Filter each column for these values and clear them. Make a list of the filler words your team uses; it's usually the same ten.</p>
+<h2>6. Dates stored as text, or in mixed formats</h2>
+<p><strong>What it looks like:</strong> Some dates are left-aligned (text), some right-aligned (real dates). "03/04/2024" might mean March 4 or April 3 depending on who typed it.</p>
+<p><strong>How to find it:</strong> <code>=ISNUMBER(C2)</code> is FALSE for dates stored as text.</p>
+<p><strong>How to fix it:</strong> <code>=DATEVALUE(C2)</code> converts many text dates. For ambiguous day/month formats, check where the data came from. A CSV from a UK payment processor will be day first. Don't guess on ambiguous dates; it silently moves gifts between months and sometimes years.</p>
+<h2>7. Amounts stored as text</h2>
+<p><strong>What it looks like:</strong> "$1,250.00" that won't sum. Amounts with "USD" attached. Negative amounts in parentheses.</p>
+<p><strong>How to fix it:</strong> <code>=VALUE(SUBSTITUTE(SUBSTITUTE(E2,"$",""),",",""))</code>. Check that the total of the cleaned column matches the total in your CRM or bank records before moving on.</p>
+<h2>8. Several people in one name field</h2>
+<p><strong>What it looks like:</strong> "John and Mary Smith," "Mr. &amp; Mrs. Robert Jones," "The Garcia Family."</p>
+<p><strong>Why it matters:</strong> It's fine for addressing an envelope, but it breaks duplicate matching and makes "Dear John and Mary Smith" salutations awkward.</p>
+<p><strong>How to fix it:</strong> Don't split these automatically. Most CRMs have separate fields for addressee and salutation, so the record can stay one household while the letter reads naturally. Flag them with <code>=OR(ISNUMBER(SEARCH(" and ",B2)),ISNUMBER(SEARCH("&amp;",B2)))</code> and review by hand.</p>
+<h2>9. Duplicate records</h2>
+<p>The biggest problem gets its own guide. In short: clean emails and names first (steps 1 to 4 above), then look for matching emails, then matching name plus ZIP code. Review each pair before merging, and be careful with couples who share an address.</p>
+<h2>10. Address inconsistencies</h2>
+<p>"Street," "St," "St." and "Str" for the same thing. Apartment numbers in a separate column for some records and appended for others. These matter mostly for duplicate matching and for postal discounts. For large mailings, your mail house will run addresses through the USPS standardization and change-of-address (NCOA) process, which fixes far more than you can by hand. Ask them for the updated file back.</p>
+<h2>A sensible order</h2>
+<ol>
+<li>Spaces and filler values (they interfere with everything else)</li>
+<li>ZIP codes, dates and amounts (so sorting and totals work)</li>
+<li>Names and emails</li>
+<li>Duplicates</li>
+<li>Addresses, if you're mailing</li>
+</ol>
+<p>Write down what you changed. If you clean an export rather than the CRM itself, you'll need to make the same changes in the CRM, or the mess will be back in the next export.</p>
+<p>Quietsense does these checks automatically on your own computer: it finds the capitals, typos, lost zeros, filler values and likely duplicates, shows you every proposed change, and applies only the ones you approve. Every change can be undone, and you can save the list of changes to make in your CRM too.</p>
+    </div>
+    <aside class="guide-cta">
+      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <a class="btn sm" href="/#join">Try it free</a>
+    </aside>
+    <nav class="related" aria-label="Related guides">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/find-duplicate-donors.html">How to find and merge duplicate donors</a></li><li><a href="/guides/standardize-names-and-addresses.html">Standardizing names, addresses and salutations in a donor list</a></li><li><a href="/guides/combine-donor-exports.html">Combining donor exports from your CRM, payment processor and spreadsheets</a></li></ul>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f3eef6"/><circle cx="13" cy="16" r="6" fill="none" stroke="#291c36" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#2f7d55"/></svg>Quietsense</a>
+        <p style="max-width:36ch">A private AI assistant for the social sector, made by the team behind <a href="https://compass.karmahq.org" rel="noopener" style="text-decoration:underline">Karma</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="/what-it-does.html">What it does</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#join">Try it free</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+  </div>
+</footer>
+<script>
+/* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
+(function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
+</script>
+</body>
+</html>

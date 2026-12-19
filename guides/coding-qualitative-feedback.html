@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coding qualitative feedback into themes you can trust · Quietsense</title>
+<meta name="description" content="How to build a codebook, apply it consistently, check it with a second reader, and avoid the shortcuts that make qualitative findings unreliable.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23291c36'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23f3eef6' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='3' fill='%236cc596'/%3E%3C/svg%3E">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https://us.i.posthog.com",persistence:"memory",disable_session_recording:true,person_profiles:"identified_only",loaded:function(ph){ph.register({site:"quietsense"})}});
+</script>
+<link rel="canonical" href="https://quietsense.org/guides/coding-qualitative-feedback.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietsense">
+<meta property="og:title" content="Coding qualitative feedback into themes you can trust · Quietsense">
+<meta property="og:description" content="How to build a codebook, apply it consistently, check it with a second reader, and avoid the shortcuts that make qualitative findings unreliable.">
+<meta property="og:url" content="https://quietsense.org/guides/coding-qualitative-feedback.html">
+<meta property="og:image" content="https://quietsense.org/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Coding qualitative feedback into themes you can trust", "description": "How to build a codebook, apply it consistently, check it with a second reader, and avoid the shortcuts that make qualitative findings unreliable.", "url": "https://quietsense.org/guides/coding-qualitative-feedback.html", "mainEntityOfPage": "https://quietsense.org/guides/coding-qualitative-feedback.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Coding qualitative feedback into themes you can trust", "item": "https://quietsense.org/guides/coding-qualitative-feedback.html"}]}]}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Quietsense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#291c36"/><circle cx="13" cy="16" r="6" fill="none" stroke="#f3eef6" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#6cc596"/></svg>
+      Quietsense
+    </a>
+    <ul>
+      <li><a href="/what-it-does.html">What it does</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/guides/" aria-current="page">Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+    <a class="btn sm" href="/#join">Try it free</a>
+  </div>
+</header>
+
+<main>
+<article class="guide">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Surveys and programs</p>
+    <h1>Coding qualitative feedback into themes you can trust</h1>
+    <p class="dek">How to build a codebook, apply it consistently, check it with a second reader, and avoid the shortcuts that make qualitative findings unreliable.</p>
+    <div class="prose">
+<p>Coding is the step that turns comments, interview notes or focus group transcripts into something you can count and compare. It's how you get from "people said a lot of things" to "a third of parents mentioned transportation, mostly at the east side site."</p>
+<p>Our guide to <a href="/guides/analyze-open-ended-survey-responses.html">analyzing open-ended survey responses</a> covers the quick version. This one goes a level deeper, for when the findings matter: a board decision, a funder evaluation, a program redesign. The aim is that someone else could repeat your coding and get roughly the same result.</p>
+<h2>Inductive or deductive?</h2>
+<p>There are two ways to come up with codes.</p>
+<ul>
+<li><strong>Deductive:</strong> start with codes you already care about. If your program has four goals, code for each goal. Fast, and useful for reporting against a logic model, but you can miss what people are actually telling you.</li>
+<li><strong>Inductive:</strong> read the data first and let the codes come from it. Slower, but this is where surprises turn up.</li>
+</ul>
+<p>Most program evaluations do both: a few codes for the questions you must answer, plus room for themes you didn't expect.</p>
+<h2>Build a codebook</h2>
+<p>A codebook is a table that says exactly when each code applies. It's the single biggest difference between coding that holds up and coding that doesn't.</p>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Definition</th>
+<th>Include</th>
+<th>Exclude</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TRANSPORT</td>
+<td>Getting to or from the program</td>
+<td>Bus routes, cost of gas, needing a ride, distance</td>
+<td>Parking at the site (use SITE)</td>
+<td>"I can only come when my sister can drive me."</td>
+</tr>
+<tr>
+<td>STAFF+</td>
+<td>Positive comment about staff or volunteers</td>
+<td>Named or general praise, feeling welcomed</td>
+<td>Praise of the program content (use CONTENT+)</td>
+<td>"Ms. Rivera always remembers my kids' names."</td>
+</tr>
+<tr>
+<td>STAFF-</td>
+<td>Negative comment about staff or volunteers</td>
+<td>Rudeness, feeling judged, inconsistency</td>
+<td>Complaints about rules (use RULES)</td>
+<td>"Some of the volunteers act like we should be grateful."</td>
+</tr>
+<tr>
+<td>TIME</td>
+<td>Schedule, hours, wait times</td>
+<td>Days offered, start times, waiting in line</td>
+<td></td>
+<td>"By the time I get off work it's closed."</td>
+</tr>
+</tbody>
+</table>
+<p>The Include and Exclude columns do most of the work. They settle the arguments you'd otherwise have with yourself forty times: is a complaint about parking "transport" or "site"?</p>
+<p>Keep the codebook to 10 to 20 codes. Allow multiple codes per comment.</p>
+<h2>Apply the codes</h2>
+<p>In a spreadsheet, one row per comment, one column per code, 1 where it applies. Or, if you prefer, one column listing codes separated by commas, which you can split later.</p>
+<p>A few habits that keep coding consistent:</p>
+<ul>
+<li><strong>Code in one or two long sittings,</strong> not twenty short ones. Your judgment drifts over time.</li>
+<li><strong>Re-read the codebook</strong> at the start of each session.</li>
+<li><strong>When you change a definition, go back.</strong> If you split TIME into TIME-HOURS and TIME-WAIT halfway through, recode the first half.</li>
+<li><strong>Keep a memo column</strong> for comments that were hard to code and why. These often point to a missing code.</li>
+</ul>
+<h2>Check it with a second reader</h2>
+<p>For anything high-stakes, have a second person code a sample independently. 40 to 60 comments is usually enough.</p>
+<p>Then compare. The simplest measure is percent agreement: for each code, the share of comments where both coders made the same call. If you agree on less than about 80% for a code, the definition is probably unclear. Talk through the disagreements, tighten the Include/Exclude columns, and recode.</p>
+<p>Researchers often use a statistic called Cohen's kappa, which adjusts for agreement that would happen by chance. For most nonprofit evaluations, percent agreement plus a conversation about the disagreements is enough. If a funder or academic partner asks for kappa, any statistics package or an online calculator will do it from your two columns.</p>
+<h2>Count, compare, quote</h2>
+<p>Once coded:</p>
+<ol>
+<li><strong>Count each code</strong> and divide by the number of people who commented.</li>
+<li><strong>Break it down</strong> by site, program, demographic group or rating. Pivot tables make this quick.</li>
+<li><strong>Cross codes with tone or ratings.</strong> "TIME" comments from people who rated the program 1 or 2 out of 5 are the ones that explain dissatisfaction.</li>
+<li><strong>Pull two or three verbatim quotes per major theme,</strong> chosen to be typical rather than dramatic.</li>
+</ol>
+<h2>Shortcuts that weaken findings</h2>
+<ul>
+<li><strong>Counting mentions instead of people.</strong> If one person mentions transport four times, that's one person. Code per respondent per theme.</li>
+<li><strong>Ignoring the silent majority.</strong> If 140 of 600 people wrote a comment, your percentages describe the 140. Say so.</li>
+<li><strong>Cherry-picking quotes</strong> that support a decision already made.</li>
+<li><strong>Letting AI do all of it unchecked.</strong> AI tools are good at proposing codes and doing a first pass. They're also inconsistent across a long file and sometimes misread sarcasm or mixed comments. Use the AI's first pass as a second coder, then compare against your own coding on a sample, just as you would with a colleague.</li>
+</ul>
+<h2>Privacy</h2>
+<p>Qualitative data is often more sensitive than numbers. People write about health, immigration, family conflict, money. Before uploading comments to ChatGPT, Claude or another cloud tool, read a sample and decide whether that's appropriate. If not, remove identifying details first, or use a tool that keeps the file on your computer. Quietsense reads survey exports locally and shows comments word for word, so you can code with AI help without sending anyone's words to a server.</p>
+    </div>
+    <aside class="guide-cta">
+      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <a class="btn sm" href="/#join">Try it free</a>
+    </aside>
+    <nav class="related" aria-label="Related guides">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/analyze-open-ended-survey-responses.html">How to analyze open-ended survey responses</a></li><li><a href="/guides/program-evaluation-on-a-small-budget.html">Program evaluation on a small budget</a></li><li><a href="/guides/outcome-measures-funders-accept.html">Writing outcome measures funders accept</a></li></ul>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f3eef6"/><circle cx="13" cy="16" r="6" fill="none" stroke="#291c36" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#2f7d55"/></svg>Quietsense</a>
+        <p style="max-width:36ch">A private AI assistant for the social sector, made by the team behind <a href="https://compass.karmahq.org" rel="noopener" style="text-decoration:underline">Karma</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="/what-it-does.html">What it does</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#join">Try it free</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+  </div>
+</footer>
+<script>
+/* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
+(function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
+</script>
+</body>
+</html>

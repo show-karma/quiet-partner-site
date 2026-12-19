@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI for small nonprofits: a practical starting guide · Quietsense</title>
+<meta name="description" content="Where AI actually saves time in a small nonprofit, where it doesn&#x27;t, what it costs, and a sensible order to try things in.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23291c36'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23f3eef6' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='3' fill='%236cc596'/%3E%3C/svg%3E">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https://us.i.posthog.com",persistence:"memory",disable_session_recording:true,person_profiles:"identified_only",loaded:function(ph){ph.register({site:"quietsense"})}});
+</script>
+<link rel="canonical" href="https://quietsense.org/guides/ai-for-small-nonprofits.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietsense">
+<meta property="og:title" content="AI for small nonprofits: a practical starting guide · Quietsense">
+<meta property="og:description" content="Where AI actually saves time in a small nonprofit, where it doesn&#x27;t, what it costs, and a sensible order to try things in.">
+<meta property="og:url" content="https://quietsense.org/guides/ai-for-small-nonprofits.html">
+<meta property="og:image" content="https://quietsense.org/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "AI for small nonprofits: a practical starting guide", "description": "Where AI actually saves time in a small nonprofit, where it doesn't, what it costs, and a sensible order to try things in.", "url": "https://quietsense.org/guides/ai-for-small-nonprofits.html", "mainEntityOfPage": "https://quietsense.org/guides/ai-for-small-nonprofits.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "AI for small nonprofits: a practical starting guide", "item": "https://quietsense.org/guides/ai-for-small-nonprofits.html"}]}]}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Quietsense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#291c36"/><circle cx="13" cy="16" r="6" fill="none" stroke="#f3eef6" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#6cc596"/></svg>
+      Quietsense
+    </a>
+    <ul>
+      <li><a href="/what-it-does.html">What it does</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/guides/" aria-current="page">Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+    <a class="btn sm" href="/#join">Try it free</a>
+  </div>
+</header>
+
+<main>
+<article class="guide">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> AI basics</p>
+    <h1>AI for small nonprofits: a practical starting guide</h1>
+    <p class="dek">Where AI actually saves time in a small nonprofit, where it doesn&#x27;t, what it costs, and a sensible order to try things in.</p>
+    <div class="prose">
+<p>Most of what's written about AI for nonprofits is aimed at organizations with an IT department and a data person. This guide is for everyone else: an executive director, a development person who also does the newsletter, a program manager, some volunteers, and a budget that doesn't have a line for "AI."</p>
+<p>The goal is to find the two or three uses that will save your team real hours, start there, and avoid the ones that create risk without much payoff.</p>
+<h2>Where AI earns its keep in a small office</h2>
+<p>The jobs where AI helps most tend to have three things in common. They're repetitive, a first draft is most of the work, and a person still checks the result.</p>
+<p><strong>Writing first drafts.</strong> Thank-you letters, appeal letters, social posts, job descriptions, volunteer emails, a first pass at a grant narrative. AI won't write something you can send without editing, but it gets you from a blank page to something to fix, which is often the hardest part.</p>
+<p><strong>Summarizing long documents.</strong> A 60-page RFP, a funder's annual report, a new state regulation, the minutes from three meetings you missed. Ask for the parts that matter to you specifically: "What does this RFP require that we'd need to prepare in advance?"</p>
+<p><strong>Answering questions about your own data.</strong> How many donors did we keep from last year? Which appeal did best? What share of survey respondents rated the program highly? This is where small organizations have the most to gain, because they rarely have anyone whose job is to analyze data. It's also where privacy questions come up, which we get to below.</p>
+<p><strong>Cleaning up messy lists.</strong> Duplicate donors, inconsistent addresses, names in all capitals, emails with typos. Tedious work that AI-assisted tools handle well, as long as a person approves the changes.</p>
+<p><strong>Making sense of open-ended feedback.</strong> Four hundred survey comments are hard for a person to read carefully and easy for AI to sort into themes. You still pick the quotes and check the counts.</p>
+<h2>Where it tends to disappoint</h2>
+<ul>
+<li><strong>Facts and figures it wasn't given.</strong> Ask a chatbot for statistics about homelessness in your county and it may produce numbers that look right and aren't. Always get figures from the original source.</li>
+<li><strong>Anything requiring knowledge of your relationships.</strong> It doesn't know that Mrs. Alvarez prefers a phone call, or that the foundation's program officer changed last spring.</li>
+<li><strong>Final versions of important documents.</strong> Grant applications, board reports and anything with your name on it need a careful human edit. Funders and donors are getting good at spotting generic AI text.</li>
+<li><strong>Decisions about people.</strong> Who gets services, who gets hired, which clients are "high risk." Keep these with people, and be careful about using AI anywhere near them.</li>
+</ul>
+<h2>The privacy question, settled early</h2>
+<p>Before anyone uploads anything, decide what kinds of information can go into which tools. A simple version:</p>
+<table>
+<thead>
+<tr>
+<th>Kind of information</th>
+<th>Cloud AI (ChatGPT, Claude, Gemini)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Public information, your website, published reports</td>
+<td>Fine</td>
+</tr>
+<tr>
+<td>Drafts of letters and posts with no personal details</td>
+<td>Fine</td>
+</tr>
+<tr>
+<td>Summaries and totals (giving by month, survey percentages)</td>
+<td>Fine</td>
+</tr>
+<tr>
+<td>Donor names, addresses, gift histories</td>
+<td>Only on an organization plan, and only if your privacy policy allows it. Better to remove names first.</td>
+</tr>
+<tr>
+<td>Client, patient or student records, case notes</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p>Two things make the biggest difference. First, use an organization account, not staff members' personal ones. Business plans from OpenAI and Anthropic don't train on your data by default, and you control the accounts. Second, write this table into a one-page policy so staff aren't deciding case by case.</p>
+<p>For the sensitive rows, there are tools that run the AI on your own computer instead of in the cloud. That's what Quietsense does for donor, program and survey data. The file never leaves the machine.</p>
+<h2>What it costs</h2>
+<p>You can start for very little:</p>
+<ul>
+<li><strong>Free tiers</strong> of ChatGPT, Claude, Gemini and Copilot are enough to try drafting and summarizing. Don't put anything sensitive into a free personal account.</li>
+<li><strong>Nonprofit pricing.</strong> Anthropic offers Claude's Team plan to verified nonprofits at a large discount through its Claude for Nonprofits program. OpenAI, Google and Microsoft also have nonprofit offers. These change often, so check current terms; we keep a separate guide on them.</li>
+<li><strong>Paid tools for specific jobs</strong>, such as AI features in your CRM, grant writing tools, or a local analysis tool like ours. Try one specific job before paying for a broad platform.</li>
+</ul>
+<p>For most small organizations, a couple of organization seats on one chat tool, plus whatever your CRM already includes, is plenty for the first six months.</p>
+<h2>A sensible order to try things in</h2>
+<ol>
+<li><strong>Pick one person and one task.</strong> The person who writes the most is usually a good start. The task: thank-you letters or the monthly newsletter.</li>
+<li><strong>Set up an organization account</strong> rather than personal ones. Turn off any training settings.</li>
+<li><strong>Write a one-page policy.</strong> What can go in, what can't, who to ask.</li>
+<li><strong>Give it a month.</strong> Track roughly how much time it saved and where it got things wrong.</li>
+<li><strong>Then add a second use</strong>, usually summarizing documents or answering questions about your data.</li>
+<li><strong>Share what worked</strong> at a staff meeting. Peer examples convince people faster than any training.</li>
+</ol>
+<h2>A few habits that prevent most problems</h2>
+<ul>
+<li>Give it context. "Write a thank-you letter" gets generic text. "Write a 150-word thank-you to a first-time donor who gave $50 to our spring food drive; we're a small food pantry in Toledo; warm, plain, no clichés" gets something usable.</li>
+<li>Ask it to show its work on anything with numbers.</li>
+<li>Never paste in something you wouldn't be comfortable explaining to the person it's about.</li>
+<li>Keep a human name on everything that goes out.</li>
+</ul>
+<p>AI won't replace the development director, and it won't fix a donor database nobody has cleaned in ten years. What it can do is take a few hours a week of drafting, summarizing and counting off a small team's plate. For most small nonprofits, that's reason enough to start.</p>
+    </div>
+    <aside class="guide-cta">
+      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <a class="btn sm" href="/#join">Try it free</a>
+    </aside>
+    <nav class="related" aria-label="Related guides">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/donor-data-in-chatgpt.html">Is it safe to put donor data into ChatGPT?</a></li><li><a href="/guides/donor-data-in-claude.html">Is it safe to put donor data into Claude?</a></li><li><a href="/guides/nonprofit-ai-policy.html">How to write a nonprofit AI use policy, with a template</a></li></ul>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f3eef6"/><circle cx="13" cy="16" r="6" fill="none" stroke="#291c36" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#2f7d55"/></svg>Quietsense</a>
+        <p style="max-width:36ch">A private AI assistant for the social sector, made by the team behind <a href="https://compass.karmahq.org" rel="noopener" style="text-decoration:underline">Karma</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="/what-it-does.html">What it does</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#join">Try it free</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+  </div>
+</footer>
+<script>
+/* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
+(function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
+</script>
+</body>
+</html>

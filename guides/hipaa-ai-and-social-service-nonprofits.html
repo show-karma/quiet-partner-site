@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HIPAA, AI and social service nonprofits · Quietsense</title>
+<meta name="description" content="Whether HIPAA applies to your nonprofit, what that means for using ChatGPT, Claude and other AI tools with client information, and safer ways to work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23291c36'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23f3eef6' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='3' fill='%236cc596'/%3E%3C/svg%3E">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https://us.i.posthog.com",persistence:"memory",disable_session_recording:true,person_profiles:"identified_only",loaded:function(ph){ph.register({site:"quietsense"})}});
+</script>
+<link rel="canonical" href="https://quietsense.org/guides/hipaa-ai-and-social-service-nonprofits.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietsense">
+<meta property="og:title" content="HIPAA, AI and social service nonprofits · Quietsense">
+<meta property="og:description" content="Whether HIPAA applies to your nonprofit, what that means for using ChatGPT, Claude and other AI tools with client information, and safer ways to work.">
+<meta property="og:url" content="https://quietsense.org/guides/hipaa-ai-and-social-service-nonprofits.html">
+<meta property="og:image" content="https://quietsense.org/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "HIPAA, AI and social service nonprofits", "description": "Whether HIPAA applies to your nonprofit, what that means for using ChatGPT, Claude and other AI tools with client information, and safer ways to work.", "url": "https://quietsense.org/guides/hipaa-ai-and-social-service-nonprofits.html", "mainEntityOfPage": "https://quietsense.org/guides/hipaa-ai-and-social-service-nonprofits.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "HIPAA, AI and social service nonprofits", "item": "https://quietsense.org/guides/hipaa-ai-and-social-service-nonprofits.html"}]}]}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Quietsense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#291c36"/><circle cx="13" cy="16" r="6" fill="none" stroke="#f3eef6" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#6cc596"/></svg>
+      Quietsense
+    </a>
+    <ul>
+      <li><a href="/what-it-does.html">What it does</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/guides/" aria-current="page">Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+    <a class="btn sm" href="/#join">Try it free</a>
+  </div>
+</header>
+
+<main>
+<article class="guide">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Privacy and compliance</p>
+    <h1>HIPAA, AI and social service nonprofits</h1>
+    <p class="dek">Whether HIPAA applies to your nonprofit, what that means for using ChatGPT, Claude and other AI tools with client information, and safer ways to work.</p>
+    <div class="prose">
+<p>Many social service nonprofits hold health-related information: a food bank that records dietary restrictions, a shelter that notes mental health needs, a youth program that keeps medication lists, a reentry program that tracks substance use treatment. Staff reasonably wonder whether HIPAA applies, and whether that rules out AI tools.</p>
+<p>The answer has two parts. First, HIPAA applies to fewer nonprofits than people think. Second, even where it doesn't apply, the information is sensitive, and other rules and promises usually do.</p>
+<p>This is a general overview, not legal advice. If you provide health care or bill insurance, talk to a healthcare attorney or compliance professional.</p>
+<h2>Does HIPAA apply to you?</h2>
+<p>HIPAA's privacy and security rules apply to <strong>covered entities</strong> and their <strong>business associates</strong>.</p>
+<ul>
+<li><strong>Covered entities</strong> are health plans, healthcare clearinghouses, and healthcare providers who conduct certain transactions electronically, most commonly billing insurance (including Medicaid).</li>
+<li><strong>Business associates</strong> are organizations that handle protected health information on behalf of a covered entity, under a contract.</li>
+</ul>
+<p>So, roughly:</p>
+<table>
+<thead>
+<tr>
+<th>Your organization</th>
+<th>HIPAA likely applies?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Community health center or FQHC that bills Medicaid</td>
+<td>Yes, as a covered entity</td>
+</tr>
+<tr>
+<td>Behavioral health provider that bills insurance</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Nonprofit contracted by a hospital to provide care coordination with patient data</td>
+<td>Likely, as a business associate</td>
+</tr>
+<tr>
+<td>Food bank recording dietary needs</td>
+<td>Usually no</td>
+</tr>
+<tr>
+<td>Homeless shelter noting health conditions, not billing insurance</td>
+<td>Usually no</td>
+</tr>
+<tr>
+<td>Youth program with medication forms</td>
+<td>Usually no</td>
+</tr>
+</tbody>
+</table>
+<p>"Usually no" isn't "anything goes." Read on.</p>
+<h2>If HIPAA applies</h2>
+<p>Protected health information (PHI) can be shared with a vendor only under a <strong>business associate agreement (BAA)</strong> that meets HIPAA's requirements. That applies to AI services like any other vendor.</p>
+<ul>
+<li><strong>Consumer AI plans</strong> (free and personal ChatGPT, Claude, Gemini accounts) are not covered by a BAA. PHI must not go into them.</li>
+<li><strong>Some business, enterprise and developer offerings</strong> from OpenAI, Anthropic, Google and Microsoft can be covered by a BAA, usually with specific configuration requirements and often only on enterprise contracts. Which products and features are eligible changes over time, so get the current list in writing from the vendor.</li>
+<li><strong>The minimum necessary standard</strong> still applies. Even with a BAA, only share the PHI needed for the task.</li>
+</ul>
+<p>In practice, most small covered entities don't have an enterprise AI contract with a BAA. Until they do, the rule is simple: no PHI in cloud AI.</p>
+<h2>If HIPAA doesn't apply</h2>
+<p>Health-related information about your clients is still sensitive, and other obligations often cover it:</p>
+<ul>
+<li><strong>State privacy and health information laws,</strong> some of which are broader than HIPAA.</li>
+<li><strong>42 CFR Part 2,</strong> if you run or are connected to a federally assisted substance use disorder program. It's stricter than HIPAA in several ways.</li>
+<li><strong>Grant and contract terms.</strong> Government contracts often specify how client data is handled and may require it to stay in certain systems.</li>
+<li><strong>Your own privacy promises</strong> to clients, on intake forms and consent documents.</li>
+<li><strong>Professional ethics</strong> for social workers, counselors and case managers.</li>
+</ul>
+<p>And the practical risk is the same: once client information is uploaded to an AI service, you can't fully control where it goes.</p>
+<h2>Common situations</h2>
+<p><strong>"Can I paste case notes into ChatGPT to summarize them?"</strong>
+Not into a personal or standard plan. Case notes are among the most sensitive records a nonprofit holds. If HIPAA applies, only under a BAA. If it doesn't, still only if your policies, contracts and client consent clearly allow it, which they rarely do.</p>
+<p><strong>"Can I use AI to analyze our client intake data?"</strong>
+Remove identifying details first (names, addresses, dates of birth, case numbers, free-text notes), or work with totals. Or use a tool that runs on your own computer so the data isn't uploaded.</p>
+<p><strong>"Can I use AI to write a grant report about our health outcomes?"</strong>
+Yes, with totals. "68% of clients reduced emergency room visits" contains no PHI. Do the counting in-house, then give the AI the numbers.</p>
+<p><strong>"A staff member already uploaded client information to their personal ChatGPT."</strong>
+Have them delete the conversation, turn off training in settings, and tell you what was shared. If HIPAA applies, involve your privacy officer, because it may be a reportable breach. Then fix the cause: give staff an approved way to do what they were trying to do.</p>
+<h2>Safer ways to work</h2>
+<ol>
+<li><strong>Keep client records in the systems built for them</strong> (your case management or EHR system).</li>
+<li><strong>Use cloud AI only with de-identified or summary data,</strong> and on organization accounts.</li>
+<li><strong>Write a short policy</strong> that names client and health information explicitly as off-limits for cloud AI. Our <a href="/guides/nonprofit-ai-policy.html">AI policy template</a> has a section for this.</li>
+<li><strong>For analysis of client data, use local tools.</strong> A spreadsheet works. An AI model that runs on your own computer also keeps the data in-house. Quietsense runs on Windows and Mac and reads exports from your own disk; nothing is uploaded. If you're a covered entity, your own HIPAA security obligations still apply to the computer it runs on, as they do to any device holding PHI.</li>
+</ol>
+<p>Use AI for the work it's good at (writing, summarizing public information, working with totals), and keep client information where clients were told it would be.</p>
+    </div>
+    <aside class="guide-cta">
+      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <a class="btn sm" href="/#join">Try it free</a>
+    </aside>
+    <nav class="related" aria-label="Related guides">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/questions-to-ask-an-ai-vendor.html">Questions to ask any AI vendor before you sign</a></li><li><a href="/guides/donor-privacy-policy.html">What a donor privacy policy should say</a></li><li><a href="/guides/gdpr-and-ai-for-small-charities.html">GDPR and AI for small charities</a></li></ul>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f3eef6"/><circle cx="13" cy="16" r="6" fill="none" stroke="#291c36" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#2f7d55"/></svg>Quietsense</a>
+        <p style="max-width:36ch">A private AI assistant for the social sector, made by the team behind <a href="https://compass.karmahq.org" rel="noopener" style="text-decoration:underline">Karma</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="/what-it-does.html">What it does</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#join">Try it free</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+  </div>
+</footer>
+<script>
+/* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
+(function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
+</script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spotting donors who are about to lapse · Quietsense</title>
+<meta name="description" content="The warning signs in a gift history that a donor is drifting away, how to find those donors in a spreadsheet, and what to do before they&#x27;re gone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23291c36'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23f3eef6' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='3' fill='%236cc596'/%3E%3C/svg%3E">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https://us.i.posthog.com",persistence:"memory",disable_session_recording:true,person_profiles:"identified_only",loaded:function(ph){ph.register({site:"quietsense"})}});
+</script>
+<link rel="canonical" href="https://quietsense.org/guides/donors-about-to-lapse.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietsense">
+<meta property="og:title" content="Spotting donors who are about to lapse · Quietsense">
+<meta property="og:description" content="The warning signs in a gift history that a donor is drifting away, how to find those donors in a spreadsheet, and what to do before they&#x27;re gone.">
+<meta property="og:url" content="https://quietsense.org/guides/donors-about-to-lapse.html">
+<meta property="og:image" content="https://quietsense.org/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Spotting donors who are about to lapse", "description": "The warning signs in a gift history that a donor is drifting away, how to find those donors in a spreadsheet, and what to do before they're gone.", "url": "https://quietsense.org/guides/donors-about-to-lapse.html", "mainEntityOfPage": "https://quietsense.org/guides/donors-about-to-lapse.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Spotting donors who are about to lapse", "item": "https://quietsense.org/guides/donors-about-to-lapse.html"}]}]}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Quietsense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#291c36"/><circle cx="13" cy="16" r="6" fill="none" stroke="#f3eef6" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#6cc596"/></svg>
+      Quietsense
+    </a>
+    <ul>
+      <li><a href="/what-it-does.html">What it does</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/guides/" aria-current="page">Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+    <a class="btn sm" href="/#join">Try it free</a>
+  </div>
+</header>
+
+<main>
+<article class="guide">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Donor analysis</p>
+    <h1>Spotting donors who are about to lapse</h1>
+    <p class="dek">The warning signs in a gift history that a donor is drifting away, how to find those donors in a spreadsheet, and what to do before they&#x27;re gone.</p>
+    <div class="prose">
+<p>By the time a donor shows up on your LYBUNT report, they've already missed a year. The more useful question is earlier: who is drifting now, while there's still time to do something about it?</p>
+<p>Gift histories give off warning signs months before a donor lapses. You don't need predictive software to find them. A gift export and a few spreadsheet columns will do.</p>
+<h2>The warning signs</h2>
+<h3>1. They're late compared to their own pattern</h3>
+<p>The strongest signal. A donor who has given every November for six years and hasn't given by mid-December is far more worrying than a donor who gives irregularly. Compare each donor to their own history, not to the average donor.</p>
+<p><strong>How to find it:</strong> For donors with at least three gifts, calculate the average number of days between gifts. Then compare the days since their last gift to that average.</p>
+<ol>
+<li>In a pivot of the gift export, get for each donor: first gift date, last gift date, number of gifts.</li>
+<li>Average gap in days: <code>=(C2-B2)/(D2-1)</code>, where B is first gift, C is last gift, D is gift count.</li>
+<li>Days since last gift: <code>=TODAY()-C2</code>.</li>
+<li>Overdue ratio: <code>=E2/F2</code>, days since last gift divided by average gap.</li>
+</ol>
+<p>A ratio above 1.5 means they're well past their usual time. Above 2 is a real concern.</p>
+<h3>2. Their gifts are getting smaller</h3>
+<p>A donor who went from $500 to $250 to $100 over three years is telling you something, even though they're technically "retained" every year.</p>
+<p><strong>How to find it:</strong> In a pivot with donors in rows and years in columns, compare the last two full years: <code>=IF(AND(F2&gt;0,G2&gt;0),G2/F2,"")</code>. Flag anyone below 0.6, meaning they gave 40% or more less than the year before.</p>
+<h3>3. Their monthly gift stopped</h3>
+<p>Recurring donors rarely decide to stop. More often a card expires or gets replaced after fraud, and the gift silently fails. If your payment processor or CRM shows failed or ended recurring gifts, that list is the most urgent of all. These donors haven't decided anything yet; they just need a working card.</p>
+<p><strong>How to find it:</strong> Filter recurring donors whose last gift is more than 45 days ago (for monthly gifts).</p>
+<h3>4. They stopped opening or attending</h3>
+<p>If you have email engagement or event attendance data, a donor who used to open every newsletter and hasn't opened one in six months is cooling. This is weaker than the gift signals, because email tracking is unreliable, but it adds to the picture.</p>
+<h3>5. Something changed on your side</h3>
+<p>Their contact person left your organization. The program they supported ended. You moved from a personal thank-you call to a form letter. These don't show up in the data, but they often explain the drift.</p>
+<h2>Putting it together</h2>
+<p>Sort the donors who show any of the first three signs by how much they gave last year. A worked example from a mid-sized animal shelter, run in mid-October:</p>
+<table>
+<thead>
+<tr>
+<th>Signal</th>
+<th>Donors</th>
+<th>Their giving last year</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Overdue (ratio above 1.5), 3+ gifts</td>
+<td>214</td>
+<td>$61,400</td>
+</tr>
+<tr>
+<td>Gift dropped 40% or more</td>
+<td>158</td>
+<td>$38,900</td>
+</tr>
+<tr>
+<td>Recurring gift stopped</td>
+<td>37</td>
+<td>$9,250</td>
+</tr>
+<tr>
+<td>Any of the above (some overlap)</td>
+<td>361</td>
+<td>$96,800</td>
+</tr>
+</tbody>
+</table>
+<p>Total giving last year was about $520,000, so these 361 donors represent nearly a fifth of it. A form letter would waste it. Split it up instead:</p>
+<ul>
+<li><strong>Top 25 by giving:</strong> a personal call or handwritten note from the ED or development director in the next two weeks. Not an ask. A thank-you and an update.</li>
+<li><strong>Recurring donors with stopped gifts:</strong> an email and, if possible, a phone call explaining their gift didn't go through and how to update the card. Make updating it take under a minute.</li>
+<li><strong>The rest:</strong> a specific, warm touch before the year-end appeal. Show what their past gifts did.</li>
+</ul>
+<h2>What works when you reach out</h2>
+<ul>
+<li><strong>Thank before you ask.</strong> A drifting donor often feels unappreciated. The first contact should be about them, not the appeal.</li>
+<li><strong>Be specific.</strong> "Your gifts over the past five years helped us take in more than 200 cats" lands. "We value your support" doesn't.</li>
+<li><strong>Ask for feedback.</strong> "We noticed we haven't heard from you this year, and wanted to make sure we're keeping you informed in the way you prefer." Some will tell you they moved, retired, or had a bad experience. All useful.</li>
+<li><strong>Don't guilt them.</strong> Never mention that they haven't given.</li>
+</ul>
+<h2>Make it a routine</h2>
+<p>Run the check quarterly, and always in September or October so you can act before year-end. Keep a simple log of who was contacted and what happened. After a year you'll know which signals actually predict lapsing for your donors, which matters more than any general rule.</p>
+<p>Quietsense can answer these questions directly from your export, on your own computer: "donors who gave every year from 2021 to 2025 but haven't given in 2026," or "donors whose 2025 total was less than half of 2024." Follow-up questions like "only those who gave over $250" refine the list without rebuilding formulas.</p>
+    </div>
+    <aside class="guide-cta">
+      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <a class="btn sm" href="/#join">Try it free</a>
+    </aside>
+    <nav class="related" aria-label="Related guides">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/lybunt-and-sybunt.html">What LYBUNT and SYBUNT mean, and how to find them in your list</a></li><li><a href="/guides/donor-retention-rate.html">How to calculate donor retention rate, with a worked example</a></li><li><a href="/guides/rfm-analysis-for-nonprofits.html">RFM analysis for nonprofits, step by step</a></li></ul>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f3eef6"/><circle cx="13" cy="16" r="6" fill="none" stroke="#291c36" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#2f7d55"/></svg>Quietsense</a>
+        <p style="max-width:36ch">A private AI assistant for the social sector, made by the team behind <a href="https://compass.karmahq.org" rel="noopener" style="text-decoration:underline">Karma</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="/what-it-does.html">What it does</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#join">Try it free</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+  </div>
+</footer>
+<script>
+/* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
+(function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
+</script>
+</body>
+</html>
