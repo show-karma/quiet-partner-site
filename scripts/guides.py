@@ -138,7 +138,10 @@ def parse(path):
     for line in m.group(1).splitlines():
         if ":" in line:
             k, v = line.split(":", 1)
-            meta[k.strip()] = v.strip()
+            v = v.strip()
+            if len(v) >= 2 and v[0] == v[-1] == '"':
+                v = v[1:-1].replace('\\"', '"')
+            meta[k.strip()] = v
     for k in ("title", "description", "section"):
         if not meta.get(k):
             sys.exit(f"{path}: front matter needs {k}")
