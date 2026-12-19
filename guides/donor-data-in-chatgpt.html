@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is it safe to put donor data into ChatGPT? · Quietsense</title>
+<meta name="description" content="What actually happens to a donor list you upload to ChatGPT, what your privacy policy probably promised, and safer ways to get the same answers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23291c36'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23f3eef6' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='3' fill='%236cc596'/%3E%3C/svg%3E">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https://us.i.posthog.com",persistence:"memory",disable_session_recording:true,person_profiles:"identified_only",loaded:function(ph){ph.register({site:"quietsense"})}});
+</script>
+<link rel="canonical" href="https://quietsense.org/guides/donor-data-in-chatgpt.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietsense">
+<meta property="og:title" content="Is it safe to put donor data into ChatGPT? · Quietsense">
+<meta property="og:description" content="What actually happens to a donor list you upload to ChatGPT, what your privacy policy probably promised, and safer ways to get the same answers.">
+<meta property="og:url" content="https://quietsense.org/guides/donor-data-in-chatgpt.html">
+<meta property="og:image" content="https://quietsense.org/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Is it safe to put donor data into ChatGPT?", "description": "What actually happens to a donor list you upload to ChatGPT, what your privacy policy probably promised, and safer ways to get the same answers.", "url": "https://quietsense.org/guides/donor-data-in-chatgpt.html", "mainEntityOfPage": "https://quietsense.org/guides/donor-data-in-chatgpt.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Is it safe to put donor data into ChatGPT?", "item": "https://quietsense.org/guides/donor-data-in-chatgpt.html"}]}]}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Quietsense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#291c36"/><circle cx="13" cy="16" r="6" fill="none" stroke="#f3eef6" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#6cc596"/></svg>
+      Quietsense
+    </a>
+    <ul>
+      <li><a href="/what-it-does.html">What it does</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/guides/" aria-current="page">Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+    <a class="btn sm" href="/#join">Try it free</a>
+  </div>
+</header>
+
+<main>
+<article class="guide">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> AI basics</p>
+    <h1>Is it safe to put donor data into ChatGPT?</h1>
+    <p class="dek">What actually happens to a donor list you upload to ChatGPT, what your privacy policy probably promised, and safer ways to get the same answers.</p>
+    <div class="prose">
+<p>Short answer: it depends on which version of ChatGPT you use, what your privacy policy told donors, and what is in the file. For most small nonprofits on a free or Plus account, uploading a full donor export with names, addresses and gift history is a bad idea. Not because something terrible will definitely happen, but because you can't take it back, and you probably told donors you wouldn't do it.</p>
+<p>Here is how to think it through, and what to do instead when you still need the analysis.</p>
+<h2>What happens when you upload a file</h2>
+<p>When you drop a spreadsheet into ChatGPT, the file goes to OpenAI's servers. The model reads it there, not on your laptop. That's true of every cloud AI tool, including Claude, Gemini and Copilot. The question isn't whether the data leaves your organization. It does. The question is what the company is allowed to do with it once it has it.</p>
+<p>For OpenAI, that depends on your plan:</p>
+<ul>
+<li><strong>Free and Plus accounts.</strong> By default, OpenAI may use your conversations to train its models. You can turn this off in Settings under Data Controls, or use a Temporary Chat. OpenAI explains this on its page about <a href="https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/">how your data is used to improve model performance</a>.</li>
+<li><strong>Business (formerly Team) and Enterprise.</strong> OpenAI says it does not train on business data by default, and offers a data processing agreement. See its <a href="https://openai.com/enterprise-privacy/">enterprise privacy page</a>.</li>
+</ul>
+<p>Turning off training is worth doing, but it isn't the same as the data never being stored. Conversations are still kept on OpenAI's systems for some period, for abuse monitoring and legal reasons, and a staff member's personal account is outside your organization's control entirely.</p>
+<p>If your team uses Claude instead, the rules are different in the details. We cover them in <a href="/guides/donor-data-in-claude.html">Is it safe to put donor data into Claude?</a></p>
+<h2>The question most people skip: what did you promise?</h2>
+<p>Open your website's privacy policy and read the section about donor information. Many nonprofit privacy policies include a line like "we do not share your personal information with third parties except as needed to process your gift." Some say donor information is only used by staff. If yours says something like that, uploading the donor file to a consumer AI tool is hard to square with it, whatever OpenAI's settings are.</p>
+<p>Then check three more places:</p>
+<ol>
+<li><strong>Your CRM or database agreement.</strong> Some vendors restrict exporting data to other services.</li>
+<li><strong>Grant agreements.</strong> Government and some foundation grants carry data rules, especially for client or program data.</li>
+<li><strong>Your board.</strong> A growing number of boards have adopted an AI policy. If yours hasn't, the person asking "can I upload this?" shouldn't be the one deciding alone.</li>
+</ol>
+<p>If you're in the UK or EU, donor data falls under GDPR, and sending it to a US service needs a lawful basis and proper safeguards. If you work with health information in the US, HIPAA rules are much stricter than anything here. We cover both in separate guides.</p>
+<h2>Not all donor data carries the same risk</h2>
+<p>It helps to sort what's in the export before deciding.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Risk if it leaks or is misused</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name, email, home address</td>
+<td>High. This identifies people.</td>
+</tr>
+<tr>
+<td>Gift amounts and dates tied to a name</td>
+<td>High. Giving history is personal and sometimes sensitive.</td>
+</tr>
+<tr>
+<td>Notes field</td>
+<td>Often the highest. Staff write things like health updates, family situations or "going through a divorce."</td>
+</tr>
+<tr>
+<td>Gift amounts and dates with an ID number only</td>
+<td>Lower, as long as the ID can't be looked up outside your system.</td>
+</tr>
+<tr>
+<td>Totals by month, fund or campaign</td>
+<td>Low. No individuals.</td>
+</tr>
+</tbody>
+</table>
+<p>That last row is the key to the safe options below.</p>
+<h2>Three safer ways to get the same answer</h2>
+<h3>1. Remove the people before you upload</h3>
+<p>Most questions about donor data don't need names. "What was our retention rate last year?" or "Which appeal brought in the most first-time donors?" can be answered from donor ID, gift date, amount and appeal.</p>
+<p>Before uploading:</p>
+<ol>
+<li>Make a copy of the export. Never edit the original.</li>
+<li>Delete name, email, phone, street address and the notes column.</li>
+<li>Replace the donor ID with a new number if your IDs appear on receipts or in emails. A simple way in Excel: add a column with <code>=ROW()-1</code>, then delete the original ID column.</li>
+<li>Keep city or ZIP only if you need it for the question, and consider trimming ZIP codes to the first three digits.</li>
+</ol>
+<p>This is called de-identifying, and it isn't perfect. A donor who gave $50,000 on one date in a small town can still be recognized. But it removes most of the risk for most questions.</p>
+<h3>2. Summarize first, ask second</h3>
+<p>If the question is about trends, give the AI totals, not records. A pivot table of giving by month and fund, pasted as text, is enough for ChatGPT to help you write the board summary or spot a pattern. It never sees a single donor.</p>
+<h3>3. Use a tool that runs on your own computer</h3>
+<p>The alternative is an AI model that runs locally, on the machine in front of you. The file is read from your hard drive and the answer is produced there. Nothing is uploaded, so the questions about training, retention and third parties don't come up. This is the approach Quietsense takes, and it's the reason we built it: plenty of nonprofits have the data and the questions, but a policy that says the data stays in-house.</p>
+<p>Local tools have trade-offs. They need a reasonably recent computer, the models are smaller than the ones behind ChatGPT, and they're better at specific jobs (counting, comparing, summarizing your own data) than at open-ended writing.</p>
+<h2>A quick checklist before anyone uploads</h2>
+<ul>
+<li>Does the file contain names, contact details or notes? If yes, remove them or stop.</li>
+<li>Is the person using a personal ChatGPT account? If yes, use an organization account or a different approach.</li>
+<li>Is training turned off, or is this a Business or Enterprise plan?</li>
+<li>Does your privacy policy allow sharing donor data with service providers like this?</li>
+<li>Would you be comfortable telling a major donor exactly what you uploaded?</li>
+</ul>
+<p>That last question tends to settle it. If the honest answer is "I'd rather they didn't know," that's your answer.</p>
+<h2>What to tell staff</h2>
+<p>Staff are often already doing this, usually with good intentions and a deadline. Banning AI outright tends to push it out of sight. A clearer rule works better: summaries and de-identified files are fine in approved tools, raw donor and client records are not, and here is the tool to use when you need to work with the real data. Writing that down is the start of an AI policy, which is the subject of its own guide.</p>
+    </div>
+    <aside class="guide-cta">
+      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <a class="btn sm" href="/#join">Try it free</a>
+    </aside>
+    <nav class="related" aria-label="Related guides">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/donor-data-in-claude.html">Is it safe to put donor data into Claude?</a></li><li><a href="/guides/lybunt-and-sybunt.html">What LYBUNT and SYBUNT mean, and how to find them in your list</a></li><li><a href="/guides/donor-retention-rate.html">How to calculate donor retention rate, with a worked example</a></li></ul>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f3eef6"/><circle cx="13" cy="16" r="6" fill="none" stroke="#291c36" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#2f7d55"/></svg>Quietsense</a>
+        <p style="max-width:36ch">A private AI assistant for the social sector, made by the team behind <a href="https://compass.karmahq.org" rel="noopener" style="text-decoration:underline">Karma</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="/what-it-does.html">What it does</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#join">Try it free</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+  </div>
+</footer>
+<script>
+/* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
+(function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
+</script>
+</body>
+</html>

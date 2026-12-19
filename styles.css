@@ -180,3 +180,41 @@ footer .fine{border-top:1px solid var(--plum-rule);margin-top:48px;padding-top:2
 .faq-item:last-child{border-bottom:0;margin-bottom:0}
 .faq-item h3{font:600 18px/1.4 var(--sans);margin:0 0 8px}
 .faq-item p{margin:0;max-width:62ch}
+
+/* guides */
+.guide{padding:72px 0 96px}
+.guide .wrap{max-width:780px}
+.crumb{font-size:15px;color:var(--mute);margin:0 0 20px}
+.crumb a{color:var(--mute)}
+.guide h1{font-size:clamp(34px,4.2vw,48px);max-width:20ch}
+.dek{font-size:20px;line-height:1.5;color:var(--mute);margin:22px 0 44px;max-width:58ch}
+.prose{border-top:1px solid var(--rule);padding-top:40px}
+.prose p,.prose li{font-size:18px;line-height:1.7}
+.prose p{max-width:none}
+.prose h2{font-size:clamp(24px,2.6vw,30px);margin:48px 0 16px}
+.prose h3{font-size:19px;margin:32px 0 10px}
+.prose ul,.prose ol{padding-left:1.3em;margin:0 0 1.2em}
+.prose li{margin-bottom:.5em}
+.prose blockquote{margin:24px 0;padding:4px 0 4px 20px;border-left:3px solid var(--signal)}
+.prose blockquote p,.prose blockquote li{font-size:17px}
+.prose code{font:15px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--panel);padding:2px 6px;border-radius:5px}
+.prose pre{background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:16px 18px;overflow-x:auto}
+.prose pre code{background:none;padding:0}
+.prose table{width:100%;border-collapse:collapse;margin:8px 0 28px;font-size:16px;display:block;overflow-x:auto}
+.prose th,.prose td{text-align:left;padding:10px 14px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.prose th{font-weight:600;border-bottom-color:var(--ink)}
+.prose a{text-decoration:underline}
+.guide-cta{margin:56px 0 0;padding:24px 28px;border:1px solid var(--rule);border-radius:12px;background:var(--panel);display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.guide-cta p{margin:0;max-width:48ch;font-size:16px}
+.related{margin-top:56px}
+.related h2{font-size:22px;margin-bottom:14px}
+.related ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.related li{border-bottom:1px solid var(--rule)}
+.related a{display:block;padding:14px 0;text-decoration:none;font-weight:500}
+.related a:hover{text-decoration:underline}
+.guide-list{list-style:none !important;margin:0;padding:0 !important;border-top:1px solid var(--rule)}
+.guide-list li{margin:0 !important;max-width:none !important;border-bottom:1px solid var(--rule)}
+.guide-list a{display:grid;gap:4px;padding:18px 0;text-decoration:none}
+.guide-list b{font:600 19px/1.35 var(--sans);letter-spacing:-0.01em}
+.guide-list span{color:var(--mute);font-size:16px}
+.guide-list a:hover b{text-decoration:underline}

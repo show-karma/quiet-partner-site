@@ -4,4 +4,12 @@
   <url><loc>https://quietsense.org/what-it-does.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://quietsense.org/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://quietsense.org/about.html</loc><lastmod>2026-12-19</lastmod></url>
+  <!-- guides -->
+  <url><loc>https://quietsense.org/guides/</loc></url>
+  <url><loc>https://quietsense.org/guides/donor-data-in-chatgpt.html</loc></url>
+  <url><loc>https://quietsense.org/guides/donor-data-in-claude.html</loc></url>
+  <url><loc>https://quietsense.org/guides/lybunt-and-sybunt.html</loc></url>
+  <url><loc>https://quietsense.org/guides/donor-retention-rate.html</loc></url>
+  <url><loc>https://quietsense.org/guides/find-duplicate-donors.html</loc></url>
+  <!-- /guides -->
 </urlset>

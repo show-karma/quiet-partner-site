@@ -1,0 +1,46 @@
+name: Publish guides
+
+# Publishes the next 5 queued guides from content/drafts once a day.
+on:
+  schedule:
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+    inputs:
+      count:
+        description: How many guides to publish
+        default: "5"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: publish-guides
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "markdown>=3.5,<4"
+      - name: Publish next batch
+        run: |
+          if [ -z "$(ls content/drafts/*.md 2>/dev/null)" ]; then echo "Queue empty"; exit 0; fi
+          python3 scripts/guides.py publish "${{ github.event.inputs.count || '5' }}"
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing to publish"; exit 0; fi
+          git commit -m "Publish next guides"
+          git push
+          echo "PUSHED=1" >> "$GITHUB_ENV"
+      - name: Ask GitHub Pages to rebuild
+        if: env.PUSHED == '1'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"

@@ -16,6 +16,15 @@ Key facts:
 - [Privacy](https://quietsense.org/privacy.html): where data lives, exactly what the app sends over the internet, and how it compares with ChatGPT
 - [About](https://quietsense.org/about.html): who builds Quietsense and why
 
+## Guides
+
+- [All guides](https://quietsense.org/guides/): index of practical guides for nonprofit staff
+- [Is it safe to put donor data into ChatGPT?](https://quietsense.org/guides/donor-data-in-chatgpt.html): What actually happens to a donor list you upload to ChatGPT, what your privacy policy probably promised, and safer ways to get the same answers.
+- [Is it safe to put donor data into Claude?](https://quietsense.org/guides/donor-data-in-claude.html): How Anthropic handles files you upload to Claude on each plan, what the nonprofit Team plan changes, and what to strip out of a donor file first.
+- [What LYBUNT and SYBUNT mean, and how to find them in your list](https://quietsense.org/guides/lybunt-and-sybunt.html): Plain definitions of LYBUNT and SYBUNT donors, how to pull both lists from a spreadsheet export, and what to send each group.
+- [How to calculate donor retention rate, with a worked example](https://quietsense.org/guides/donor-retention-rate.html): The standard donor retention formula, the choices that change the number, and how to split it into first-time and repeat retention so it tells you something.
+- [How to find and merge duplicate donors](https://quietsense.org/guides/find-duplicate-donors.html): Why donor lists fill up with duplicates, how to find the obvious and not-so-obvious ones in a spreadsheet, and the rules for merging without losing gift history.
+
 ## Optional
 
 - [Full site text](https://quietsense.org/llms-full.txt): all page content in one plain-text file
