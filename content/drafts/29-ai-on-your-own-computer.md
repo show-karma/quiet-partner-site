@@ -30,7 +30,7 @@ At no point does your question or your file need to travel over the internet. Yo
 
 With a cloud AI tool, privacy depends on trust: what the provider does with your data, how long it keeps it, who else can access it, what its settings and contracts say. Those can be fine, but they're promises.
 
-With local AI, the data simply isn't sent. There's nothing for the provider to store, train on or lose in a breach. For a nonprofit holding donor gift histories, client case notes or survey responses with personal details, that removes the hardest question.
+With local AI, the data isn't sent. There's nothing for the provider to store, train on or lose in a breach. For a nonprofit holding donor gift histories, client case notes or survey responses with personal details, that removes the hardest question.
 
 One caveat: the app around the model may still use the internet for other things, such as checking for updates, verifying a license, or sending crash reports. A trustworthy local app tells you exactly what it sends and lets you confirm that your data isn't part of it.
 

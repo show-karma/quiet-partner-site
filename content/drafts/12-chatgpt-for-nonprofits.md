@@ -5,7 +5,7 @@ section: AI basics
 ---
 ChatGPT is the AI tool most nonprofit staff tried first, and for many it's still the only one they use. It's very good at some jobs and poor at others. Knowing which is which saves time and avoids the mistakes that end up in front of donors or funders.
 
-## Where ChatGPT is genuinely useful
+## Where ChatGPT helps
 
 ### Getting past the blank page
 

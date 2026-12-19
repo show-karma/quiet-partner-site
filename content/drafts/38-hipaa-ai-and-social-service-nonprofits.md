@@ -72,4 +72,4 @@ Have them delete the conversation, turn off training in settings, and tell you w
 3. **Write a short policy** that names client and health information explicitly as off-limits for cloud AI. Our [AI policy template](/guides/nonprofit-ai-policy.html) has a section for this.
 4. **For analysis of client data, use local tools.** A spreadsheet works. An AI model that runs on your own computer also keeps the data in-house. Quietsense runs on Windows and Mac and reads exports from your own disk; nothing is uploaded. If you're a covered entity, your own HIPAA security obligations still apply to the computer it runs on, as they do to any device holding PHI.
 
-The aim isn't to avoid AI. It's to use it for the work it's good at (writing, summarizing public information, working with totals) while client information stays where clients were told it would be.
+Use AI for the work it's good at (writing, summarizing public information, working with totals), and keep client information where clients were told it would be.

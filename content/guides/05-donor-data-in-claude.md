@@ -5,7 +5,7 @@ section: AI basics
 ---
 Claude, made by Anthropic, has become a popular alternative to ChatGPT in the nonprofit world, partly because Anthropic offers discounted plans to nonprofits. The question staff ask is the same one they ask about ChatGPT: can I upload our donor export and ask it questions?
 
-The honest answer is that it depends almost entirely on which Claude plan you're using. The same file is handled very differently on a personal Pro account and on your organization's Team plan.
+It depends almost entirely on which Claude plan you're using. The same file is handled very differently on a personal Pro account and on your organization's Team plan.
 
 ## What happens to an uploaded file
 

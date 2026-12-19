@@ -53,7 +53,7 @@ Sort the donors who show any of the first three signs by how much they gave last
 | Recurring gift stopped | 37 | $9,250 |
 | Any of the above (some overlap) | 361 | $96,800 |
 
-Total giving last year was about $520,000, so these 361 donors represent nearly a fifth of it. That's not a list to send a form letter to. It's a list to split up:
+Total giving last year was about $520,000, so these 361 donors represent nearly a fifth of it. A form letter would waste it. Split it up instead:
 
 - **Top 25 by giving:** a personal call or handwritten note from the ED or development director in the next two weeks. Not an ask. A thank-you and an update.
 - **Recurring donors with stopped gifts:** an email and, if possible, a phone call explaining their gift didn't go through and how to update the card. Make updating it take under a minute.

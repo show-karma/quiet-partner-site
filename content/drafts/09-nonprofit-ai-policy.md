@@ -30,11 +30,13 @@ Adapt the bracketed parts. Delete anything that doesn't apply.
 > **Approved tools.** Staff may use the following for work: [e.g. Claude Team through our organization account; Microsoft Copilot through our Microsoft 365 account; Quietsense for donor and survey data on work computers]. Do not use personal AI accounts for work that involves any information about donors, clients, volunteers or staff. Ask [name/role] before trying a new AI tool for work.
 >
 > **What you may put into approved cloud AI tools.**
+>
 > - Public information and your own drafts
 > - Summaries and totals with no names (for example, giving by month or survey percentages)
 > - Documents from funders, government and partners that aren't marked confidential
 >
 > **What you may not put into cloud AI tools.**
+>
 > - Donor names, contact details or individual giving histories [unless names are removed first]
 > - Any information about clients, program participants or their families, including case notes
 > - Staff personnel information, salaries or HR matters

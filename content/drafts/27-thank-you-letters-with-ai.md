@@ -26,7 +26,7 @@ Ask ChatGPT, Claude or Gemini to "write a thank-you letter to a donor" and you g
 >
 > On behalf of everyone at [Organization], I want to extend our heartfelt gratitude for your generous donation. Your support makes a meaningful difference in the lives of those we serve...
 
-Every phrase in that is one donors have seen a hundred times. It's not wrong, it's just nobody's.
+Every phrase in that is one donors have seen a hundred times. Nothing in it is wrong, but it could have come from any charity.
 
 ## A better prompt
 
