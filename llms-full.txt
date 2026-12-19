@@ -129,3 +129,430 @@ AI models are now small enough to run well on an ordinary office computer. So a 
 - Check in during your free week, listen to what isn't working, and fix it
 ## Who's behind it
 Quietsense is made by the team behind Karma. You can reach me at mahesh@karmahq.org.
+
+=== Guides ===
+
+---
+Page: https://quietsense.org/guides/donor-data-in-chatgpt.html
+
+# Is it safe to put donor data into ChatGPT?
+What actually happens to a donor list you upload to ChatGPT, what your privacy policy probably promised, and safer ways to get the same answers.
+
+Short answer: it depends on which version of ChatGPT you use, what your privacy policy told donors, and what is in the file. For most small nonprofits on a free or Plus account, uploading a full donor export with names, addresses and gift history is a bad idea. Not because something terrible will definitely happen, but because you can't take it back, and you probably told donors you wouldn't do it.
+
+Here is how to think it through, and what to do instead when you still need the analysis.
+
+## What happens when you upload a file
+
+When you drop a spreadsheet into ChatGPT, the file goes to OpenAI's servers. The model reads it there, not on your laptop. That's true of every cloud AI tool, including Claude, Gemini and Copilot. The question isn't whether the data leaves your organization. It does. The question is what the company is allowed to do with it once it has it.
+
+For OpenAI, that depends on your plan:
+
+- Free and Plus accounts. By default, OpenAI may use your conversations to train its models. You can turn this off in Settings under Data Controls, or use a Temporary Chat. OpenAI explains this on its page about how your data is used to improve model performance.
+- Business (formerly Team) and Enterprise. OpenAI says it does not train on business data by default, and offers a data processing agreement. See its enterprise privacy page.
+
+Turning off training is worth doing, but it isn't the same as the data never being stored. Conversations are still kept on OpenAI's systems for some period, for abuse monitoring and legal reasons, and a staff member's personal account is outside your organization's control entirely.
+
+If your team uses Claude instead, the rules are different in the details. We cover them in Is it safe to put donor data into Claude?
+
+## The question most people skip: what did you promise?
+
+Open your website's privacy policy and read the section about donor information. Many nonprofit privacy policies include a line like "we do not share your personal information with third parties except as needed to process your gift." Some say donor information is only used by staff. If yours says something like that, uploading the donor file to a consumer AI tool is hard to square with it, whatever OpenAI's settings are.
+
+Then check three more places:
+
+1. Your CRM or database agreement. Some vendors restrict exporting data to other services.
+2. Grant agreements. Government and some foundation grants carry data rules, especially for client or program data.
+3. Your board. A growing number of boards have adopted an AI policy. If yours hasn't, the person asking "can I upload this?" shouldn't be the one deciding alone.
+
+If you're in the UK or EU, donor data falls under GDPR, and sending it to a US service needs a lawful basis and proper safeguards. If you work with health information in the US, HIPAA rules are much stricter than anything here. We cover both in separate guides.
+
+## Not all donor data carries the same risk
+
+It helps to sort what's in the export before deciding.
+
+| Field | Risk if it leaks or is misused |
+|---|---|
+| Name, email, home address | High. This identifies people. |
+| Gift amounts and dates tied to a name | High. Giving history is personal and sometimes sensitive. |
+| Notes field | Often the highest. Staff write things like health updates, family situations or "going through a divorce." |
+| Gift amounts and dates with an ID number only | Lower, as long as the ID can't be looked up outside your system. |
+| Totals by month, fund or campaign | Low. No individuals. |
+
+That last row is the key to the safe options below.
+
+## Three safer ways to get the same answer
+
+### 1. Remove the people before you upload
+
+Most questions about donor data don't need names. "What was our retention rate last year?" or "Which appeal brought in the most first-time donors?" can be answered from donor ID, gift date, amount and appeal.
+
+Before uploading:
+
+1. Make a copy of the export. Never edit the original.
+2. Delete name, email, phone, street address and the notes column.
+3. Replace the donor ID with a new number if your IDs appear on receipts or in emails. A simple way in Excel: add a column with =ROW()-1, then delete the original ID column.
+4. Keep city or ZIP only if you need it for the question, and consider trimming ZIP codes to the first three digits.
+
+This is called de-identifying, and it isn't perfect. A donor who gave $50,000 on one date in a small town can still be recognized. But it removes most of the risk for most questions.
+
+### 2. Summarize first, ask second
+
+If the question is about trends, give the AI totals, not records. A pivot table of giving by month and fund, pasted as text, is enough for ChatGPT to help you write the board summary or spot a pattern. It never sees a single donor.
+
+### 3. Use a tool that runs on your own computer
+
+The alternative is an AI model that runs locally, on the machine in front of you. The file is read from your hard drive and the answer is produced there. Nothing is uploaded, so the questions about training, retention and third parties don't come up. This is the approach Quietsense takes, and it's the reason we built it: plenty of nonprofits have the data and the questions, but a policy that says the data stays in-house.
+
+Local tools have trade-offs. They need a reasonably recent computer, the models are smaller than the ones behind ChatGPT, and they're better at specific jobs (counting, comparing, summarizing your own data) than at open-ended writing.
+
+## A quick checklist before anyone uploads
+
+- Does the file contain names, contact details or notes? If yes, remove them or stop.
+- Is the person using a personal ChatGPT account? If yes, use an organization account or a different approach.
+- Is training turned off, or is this a Business or Enterprise plan?
+- Does your privacy policy allow sharing donor data with service providers like this?
+- Would you be comfortable telling a major donor exactly what you uploaded?
+
+That last question tends to settle it. If the honest answer is "I'd rather they didn't know," that's your answer.
+
+## What to tell staff
+
+Staff are often already doing this, usually with good intentions and a deadline. Banning AI outright tends to push it out of sight. A clearer rule works better: summaries and de-identified files are fine in approved tools, raw donor and client records are not, and here is the tool to use when you need to work with the real data. Writing that down is the start of an AI policy, which is the subject of its own guide.
+
+---
+Page: https://quietsense.org/guides/donor-data-in-claude.html
+
+# Is it safe to put donor data into Claude?
+How Anthropic handles files you upload to Claude on each plan, what the nonprofit Team plan changes, and what to strip out of a donor file first.
+
+Claude, made by Anthropic, has become a popular alternative to ChatGPT in the nonprofit world, partly because Anthropic offers discounted plans to nonprofits. The question staff ask is the same one they ask about ChatGPT: can I upload our donor export and ask it questions?
+
+The honest answer is that it depends almost entirely on which Claude plan you're using. The same file is handled very differently on a personal Pro account and on your organization's Team plan.
+
+## What happens to an uploaded file
+
+When you attach a spreadsheet to a Claude conversation, it is sent to Anthropic's servers and read there. Claude does not run on your computer, even in the desktop app. So the file leaves your organization the moment you upload it. What matters is what Anthropic is allowed to do with it next.
+
+## Personal plans: Free, Pro and Max
+
+Since late 2025, people on Claude's personal plans choose whether their conversations can be used to train future models. Anthropic describes this in its update to the consumer terms:
+
+- If you allow training, conversations can be kept for up to five years.
+- If you don't allow it, Anthropic keeps conversations for 30 days on its systems, with longer periods possible for content flagged for safety review.
+- The setting is under Settings, Privacy, and can be changed at any time. It applies to new and resumed chats.
+
+Many staff members clicked through the prompt when it appeared without reading it. If someone at your organization uses a personal Claude account for work, ask them to check that setting today.
+
+Even with training off, a personal account belongs to the person, not the organization. If they leave, their chat history (and anything uploaded in it) leaves with them, and you have no way to delete it.
+
+## Organization plans: Team and Enterprise
+
+Anthropic's business products, which it calls Claude for Work, are excluded from those consumer terms. Anthropic does not train models on Team or Enterprise conversations by default, an admin controls the workspace, and Enterprise adds custom data retention controls.
+
+For nonprofits, Anthropic runs a Claude for Nonprofits program. Eligible organizations (registered 501(c)(3)s and international equivalents, among others) can get the Team plan at a steep discount, verified through Goodstack. Anthropic lists $8 per user per month at the time of writing, with a lower price for organizations in low- and middle-income countries and a two-seat minimum. Prices change, so check the page for the current figure.
+
+If your staff are going to use Claude for anything involving donors, an organization Team plan is a much better footing than a handful of personal accounts. It's also cheap enough that cost is rarely a good reason not to.
+
+## A Team plan doesn't settle the question on its own
+
+Moving to a business plan fixes the training question. It doesn't change what you told donors. Read your privacy policy. If it says donor information is used only by your staff, or not shared with third parties except to process gifts, uploading the full donor file to any cloud AI service is still hard to justify, whether that's Claude, ChatGPT or Gemini.
+
+Also check:
+
+- Your CRM's terms. Claude for Nonprofits includes connectors to tools like Blackbaud and Candid. A connector means Claude can read data from that system directly. Make sure whoever turns one on knows exactly which records it can reach.
+- Funder and grant rules, especially for client or program data.
+- Where your donors live. For UK and EU supporters, GDPR applies, and sending their data to a US service needs a lawful basis and a data processing agreement.
+
+## What to remove before uploading anything
+
+Most questions don't need names. Before uploading a donor file to Claude or any other cloud tool:
+
+1. Work on a copy, never the original export.
+2. Delete names, emails, phone numbers and street addresses.
+3. Delete the notes or comments column. This is where staff record health news, family situations and other things donors would never expect to see outside your office.
+4. Replace donor IDs with new sequential numbers if your IDs appear on receipts or emails.
+5. Keep only the columns the question needs: usually date, amount, fund or appeal, and a donor number.
+
+Then upload that. "Which appeal brought in the most first-time donors last year?" works just as well on a file with no names in it.
+
+## When you need to work with the real records
+
+Some jobs do need identifiable data: finding duplicate records, building a call list of lapsed major donors, checking who gave to a specific campaign. For those, a cloud tool is the wrong place regardless of plan.
+
+The alternatives are your CRM's own reports, a spreadsheet, or an AI model that runs on your own computer. That last option is what Quietsense does: the model is installed on your machine and reads the file from your hard drive, so nothing is sent to Anthropic, OpenAI or anyone else. It's narrower than Claude (it's built for questions about your donor, program and survey data, not for writing your newsletter), but for the sensitive files that's the point.
+
+## A sensible split for most organizations
+
+- Claude Team (or ChatGPT Business) for writing and thinking work: drafting appeals, summarizing reports, preparing for meetings, working with de-identified or summary data.
+- Your CRM or a local tool for anything with donor or client names in it.
+- A one-page AI policy that says which is which, so staff don't have to decide case by case with a deadline looming.
+
+---
+Page: https://quietsense.org/guides/lybunt-and-sybunt.html
+
+# What LYBUNT and SYBUNT mean, and how to find them in your list
+Plain definitions of LYBUNT and SYBUNT donors, how to pull both lists from a spreadsheet export, and what to send each group.
+
+LYBUNT stands for "Last Year But Unfortunately Not This." It's a donor who gave last year and hasn't given yet this year. SYBUNT is "Some Year But Unfortunately Not This": someone who gave in any earlier year, not necessarily last year, and hasn't given this year.
+
+Every LYBUNT donor is also a SYBUNT donor. The LYBUNT list is the smaller, warmer subset, and it's usually where a fall or year-end appeal gets the best return per letter.
+
+## Why the lists matter
+
+Keeping a donor is much cheaper than finding a new one, and the people who gave last year are the easiest to keep. Across the US sector, fewer than half of donors give again the following year. The Fundraising Effectiveness Project put overall donor retention at about 43% for 2025. In other words, by December, more than half of last year's donors will be on your LYBUNT list unless something brings them back.
+
+The LYBUNT report turns that into names. Instead of "retention is down," you get "these 312 people gave last year and haven't yet."
+
+## Decide what "year" means first
+
+Before pulling anything, settle two questions, because they change the answer:
+
+- Calendar year or fiscal year? If your fiscal year runs July to June, "this year" in October means July 1 onward. Use whichever year your board reports on.
+- What counts as a gift? Most organizations count cash, checks, online gifts and stock, and leave out event ticket purchases, in-kind gifts and pledges that haven't been paid. Whatever you choose, use the same rule for both years.
+
+## Finding LYBUNT donors in a spreadsheet
+
+You need a gift export with at least a donor ID, a gift date and an amount, one row per gift. Most CRMs can produce this. If yours exports one row per donor with a "last gift date," you can still do a rough version, but you'll miss donors who gave twice.
+
+Say this year is 2026 and you're on calendar years.
+
+1. Add a column called Year with =YEAR(B2), where B is the gift date. Fill it down.
+2. Insert a pivot table. Put Donor ID in Rows, Year in Columns and Amount in Values (Sum).
+3. You now have one row per donor with a total under each year. Blank means no gift that year.
+4. Copy the pivot table and paste it as values onto a new sheet so you can filter it.
+5. Filter the 2025 column to "not blank" and the 2026 column to "blank."
+
+What's left is your LYBUNT list. Bring names and addresses back in with an XLOOKUP against your donor export:
+
+=XLOOKUP(A2, Donors!A:A, Donors!B:B, "missing")
+
+### A worked example
+
+A food pantry exports 9,840 gifts from 2,410 donors across 2021 to 2026. After the pivot:
+
+| Donors who gave in 2025 | 1,180 |
+|---|---|
+| ...and have also given in 2026 | 615 |
+| LYBUNT (2025, not 2026) | 565 |
+
+Those 565 are worth more attention than the number suggests. Sort them by their 2025 total and the top 40 probably account for a third of the money.
+
+## Finding SYBUNT donors
+
+Same pivot, different filter: the 2026 column is blank, and at least one earlier column isn't. In Excel, add a helper column:
+
+=IF(AND(G2="", COUNT(B2:F2)>0), "SYBUNT", "")
+
+where B to F are 2021 to 2025 and G is 2026.
+
+Then split SYBUNT by how long it's been since the last gift. Someone who last gave in 2024 is a very different prospect from someone who last gave in 2019. A useful split:
+
+- Last gave last year (this is LYBUNT)
+- Last gave two to three years ago (lapsed, but often recoverable)
+- Last gave four or more years ago (long lapsed; check the address is still good before mailing)
+
+## What to send each group
+
+Generic "we miss you" letters tend to underperform. A few approaches that work better:
+
+- LYBUNT, before your year-end appeal: thank them for last year's gift specifically. Name the amount and what it did, then ask. "Your gift of $100 last spring helped stock the pantry through the summer" is stronger than any template.
+- LYBUNT major donors: don't mail them at all at first. Call or write a personal note. If a $5,000 donor hasn't given by October, someone should know why.
+- Lapsed two to three years: acknowledge the gap. Tell them what has changed since they last gave.
+- Long lapsed: a low-cost email or postcard, or leave them out of expensive mailings entirely.
+
+## Common mistakes
+
+- Running the report too early. LYBUNT in March is mostly people who simply give in December. It's most useful from September on, or compared against the same date last year.
+- Counting household members separately. If a couple gave last year from a joint account and this year from one spouse's card, they may show up as one LYBUNT and one new donor. Clean up duplicates first.
+- Forgetting recurring donors. A monthly donor whose card expired in January is LYBUNT by February. Those are worth a separate, fast follow-up.
+- Mixing soft credits. If your CRM credits gifts from donor-advised funds or employers to the individual, be consistent about whether those count.
+
+## Doing it without the pivot tables
+
+If your CRM has a built-in LYBUNT report, use it, but check how it defines the year and which gift types it includes. If you're working from exports, Quietsense can answer "who gave last year but not this year?" from the raw file on your own computer, and you can follow up with "just the ones who gave $250 or more" without rebuilding anything.
+
+---
+Page: https://quietsense.org/guides/donor-retention-rate.html
+
+# How to calculate donor retention rate, with a worked example
+The standard donor retention formula, the choices that change the number, and how to split it into first-time and repeat retention so it tells you something.
+
+Donor retention rate is the share of last year's donors who gave again this year. The formula is simple:
+
+Retention rate = donors who gave in both years ÷ donors who gave last year
+
+If 800 people gave in 2025 and 340 of them also gave in 2026, retention is 340 ÷ 800 = 42.5%.
+
+That's the whole calculation. The hard part is the choices around it, because two people can run the "same" formula on the same file and get numbers ten points apart.
+
+## The choices that change the answer
+
+### Which years
+
+Compare complete years. Retention for "2026" calculated in October will look terrible, because many donors give in November and December. If you need a mid-year number, compare against the same point last year: donors who gave in 2024 and also gave between January 1 and October 15, 2025, against the same window in 2026.
+
+Use your fiscal year if that's what the board sees. Just say which one you used.
+
+### Who counts as a donor
+
+Decide this once and write it down:
+
+- Do event ticket buyers count? Most organizations say no, unless the ticket includes a gift.
+- Do in-kind donors count?
+- Do gifts made through a donor-advised fund or employer match get credited to the person, the fund, or both?
+- Is a married couple one donor or two?
+
+The last one matters more than people expect. If your CRM stores couples as two records and credits gifts to whichever spouse's card was used, your retention will look lower than it really is.
+
+### Gifts that come back later
+
+Some people skip a year and return. They don't count as retained this year, but they also aren't new donors when they come back. Most reports call them "recaptured" or "reactivated." Track them separately. If a lot of your "new donors" are really returning lapsed donors, that's useful to know.
+
+## A worked example
+
+A small arts nonprofit exports its gifts for 2024 to 2026. Using calendar years:
+
+| | Count |
+|---|---|
+| Donors who gave in 2025 | 1,240 |
+| Of those, also gave in 2026 | 520 |
+| Retention rate | 41.9% |
+
+Now split the 2025 donors by whether 2025 was their first gift ever:
+
+| 2025 donors | Gave again in 2026 | Retention |
+|---|---|---|
+| First-time donors (first gift in 2025): 470 | 98 | 20.9% |
+| Repeat donors (gave before 2025): 770 | 422 | 54.8% |
+| All: 1,240 | 520 | 41.9% |
+
+The overall number hides the story. Repeat donors are doing fine. First-time donors mostly disappear after one gift. That points at what to work on: the thank-you, the welcome series, and the ask for the second gift. Nothing about the overall 41.9% would have told you that.
+
+## How to calculate it in Excel or Google Sheets
+
+You need a gift-level export: donor ID, date, amount.
+
+1. Add a Year column: =YEAR(B2).
+2. Make a pivot table with Donor ID in Rows, Year in Columns, and Amount (Sum) in Values.
+3. Paste the pivot as values onto a new sheet.
+4. In a new column, flag donors who gave last year: =IF(F2<>"",1,0) where F is 2025.
+5. Flag donors who gave both years: =IF(AND(F2<>"",G2<>""),1,0) where G is 2026.
+6. Retention is =SUM(both column) / SUM(last year column).
+
+To split first-time from repeat, add one more flag: did the donor give in any year before 2025? =IF(COUNT(B2:E2)>0,"repeat","first"). Then use AVERAGEIFS or another small pivot to get retention for each group.
+
+## Dollar retention
+
+Donor retention counts people. Dollar retention (sometimes called revenue retention) asks how much of last year's money came back from the same donors:
+
+Dollar retention = this year's giving from retained donors ÷ last year's giving from all of last year's donors
+
+If 2025 donors gave $310,000 in total, and the ones who came back gave $214,000 in 2026, dollar retention is 69%. It's usually much higher than donor retention, because larger donors are more loyal. If it isn't, look at your top donors first.
+
+## What's a good number?
+
+Across the US sector, retention has hovered in the low 40s for years. The Fundraising Effectiveness Project reported about 43% for 2025, with first-time donor retention far lower, typically around 20%. Your own trend matters more than the benchmark. A food bank that went viral during a crisis and is now at 35% may be doing better than an organization steady at 45% with no new donors.
+
+## Things to check before you report it
+
+- Duplicates are merged, so one person isn't counted as a lost donor and a new one.
+- Test gifts, staff gifts and $0 records are removed.
+- Refunded or bounced gifts are excluded.
+- You used the same gift types for both years.
+- The denominator is last year's donors, not this year's. This mistake is more common than it sounds.
+
+If you'd rather ask than build it, Quietsense will calculate retention from your own export, split by first-time and repeat, on your own computer. You can ask "what was retention last year?" and then "just for donors who gave under $100."
+
+---
+Page: https://quietsense.org/guides/find-duplicate-donors.html
+
+# How to find and merge duplicate donors
+Why donor lists fill up with duplicates, how to find the obvious and not-so-obvious ones in a spreadsheet, and the rules for merging without losing gift history.
+
+Almost every donor list has duplicates. Someone gives online as "Bob Smith" with a Gmail address, then sends a check as "Robert J. Smith" from the same house, and now you have two donors who each gave once. Duplicates make retention look worse, send two appeals to the same mailbox, and hide your best donors by splitting their giving in half.
+
+This guide covers how to find them in a spreadsheet, how to decide which ones are real, and how to merge without breaking anything.
+
+## Where duplicates come from
+
+Knowing the source helps you find them:
+
+- Online forms and payment processors create a new record whenever the email or spelling doesn't match exactly.
+- Event check-in and volunteer sign-ups often feed the same database with different conventions.
+- Data entry by hand: "St." vs "Street," a missing middle initial, a typo in the email.
+- Married couples and households, entered once as a couple and later as individuals.
+- Imports from an old system or a spreadsheet that someone ran twice.
+
+## Step 1: Catch the exact matches
+
+Start with the easy ones. In Excel or Google Sheets:
+
+1. Make a copy of the export. Work on the copy.
+2. Add a column that cleans the email: =LOWER(TRIM(D2)).
+3. Sort by that column, then add a flag: =IF(E2=E1,"DUP","").
+4. Filter to "DUP" to see records sharing an email.
+
+Do the same with a cleaned name plus ZIP code, which catches people who gave with different emails:
+
+=LOWER(TRIM(B2))&"|"&LOWER(TRIM(C2))&"|"&LEFT(F2,5)
+
+(first name, last name, ZIP). Sort and flag the same way.
+
+On a typical list of a few thousand records, these two passes find most duplicates.
+
+## Step 2: Find the near matches
+
+The harder ones don't match exactly. Some patterns to look for:
+
+- Nicknames. Bob and Robert, Liz and Elizabeth, Bill and William, Peggy and Margaret. Build a key using last name, street number and ZIP, ignoring first name: =LOWER(C2)&"|"&LEFT(G2,FIND(" ",G2&" ")-1)&"|"&LEFT(F2,5) where G is the street address.
+- Typos in last names. "Johnson" and "Jonhson" at the same address. Sorting by address, then reading down the list, is slow but works for a few thousand rows.
+- Email typos. gmial.com, gmail.con, yaho.com. Search for these directly with Find.
+- Same phone number. Strip everything but the digits and compare.
+
+Excel has no built-in fuzzy matching, but Microsoft's free Fuzzy Lookup add-in and Power Query's fuzzy merge can help on larger lists. Both take some setup.
+
+## Step 3: Decide which pairs are really the same person
+
+Not every match is a duplicate. Look at each pair before merging, and be careful with these:
+
+- Two people at the same address. Spouses, parent and adult child, roommates. Same last name and address with different first names (not nicknames) are usually two people.
+- Jr. and Sr. Same name, same address, different generations.
+- Shared work emails like info@ or office@ used by several people.
+- Common names in the same ZIP code. There may really be two Maria Garcias in your city.
+
+A good rule: if you would be embarrassed to send one of them a receipt that includes the other's gift, don't merge.
+
+## Step 4: Merge without losing history
+
+If your CRM has a merge function, use it. It moves gifts, notes and soft credits to the surviving record. Doing it by hand in a spreadsheet is where history gets lost.
+
+Before you merge, decide which record survives. Generally keep the one with:
+
+1. The most recent gift (its address and email are most likely current)
+2. The longest history, if the most recent gift is a tie
+3. Any "do not mail," "do not email" or "anonymous" flags from either record. If one of the two asked not to be contacted, the merged record should keep that.
+
+Never change gift amounts or dates while merging. If two records show the same $100 gift on the same day, it may be a genuine duplicate entry, or two separate gifts. Check the payment record before deleting anything.
+
+## A worked example
+
+A youth sports nonprofit has 3,120 donor records. After the two exact-match passes:
+
+| Check | Pairs found |
+|---|---|
+| Same email | 74 |
+| Same name and ZIP, different email | 51 |
+| Same last name, street number and ZIP (nickname check) | 38 |
+| Reviewed and confirmed as same person | 139 |
+| Kept separate (couples, Jr./Sr., shared office emails) | 24 |
+
+After merging 139 pairs, the list drops to about 2,980 donors. Retention for the past year goes from 38% to 43%, because people who looked lapsed under one record had given under the other. Two donors who appeared to give $600 each turn out to be one $1,200 donor, which moves them into the mid-level group.
+
+## Keep it from happening again
+
+- Turn on duplicate checking in your online donation form, if your CRM offers it.
+- Agree on a few data entry rules: full first names in the first-name field, nicknames in a separate field, standard street abbreviations.
+- Run the exact-match passes before every major mailing. It takes ten minutes once you've done it once.
+
+If you'd rather not build the formulas, Quietsense reads the whole list on your own computer, groups likely duplicates (including nicknames and email typos), and lets you merge one set at a time. It won't merge two people who share an address unless you say so, never changes a gift, and every change can be undone.

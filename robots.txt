@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /content/
+Disallow: /scripts/
 
 Sitemap: https://quietsense.org/sitemap.xml
