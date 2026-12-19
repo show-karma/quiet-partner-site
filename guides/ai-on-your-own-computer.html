@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>&quot;AI that runs on your own computer,&quot; explained in plain English · Quietsense</title>
+<meta name="description" content="What it means for an AI model to run locally, why it keeps data private, what kind of computer you need, and how to check whether yours is up to it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23291c36'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23f3eef6' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='3' fill='%236cc596'/%3E%3C/svg%3E">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https://us.i.posthog.com",persistence:"memory",disable_session_recording:true,person_profiles:"identified_only",loaded:function(ph){ph.register({site:"quietsense"})}});
+</script>
+<link rel="canonical" href="https://quietsense.org/guides/ai-on-your-own-computer.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietsense">
+<meta property="og:title" content="&quot;AI that runs on your own computer,&quot; explained in plain English · Quietsense">
+<meta property="og:description" content="What it means for an AI model to run locally, why it keeps data private, what kind of computer you need, and how to check whether yours is up to it.">
+<meta property="og:url" content="https://quietsense.org/guides/ai-on-your-own-computer.html">
+<meta property="og:image" content="https://quietsense.org/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "\"AI that runs on your own computer,\" explained in plain English", "description": "What it means for an AI model to run locally, why it keeps data private, what kind of computer you need, and how to check whether yours is up to it.", "url": "https://quietsense.org/guides/ai-on-your-own-computer.html", "mainEntityOfPage": "https://quietsense.org/guides/ai-on-your-own-computer.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "\"AI that runs on your own computer,\" explained in plain English", "item": "https://quietsense.org/guides/ai-on-your-own-computer.html"}]}]}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Quietsense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#291c36"/><circle cx="13" cy="16" r="6" fill="none" stroke="#f3eef6" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#6cc596"/></svg>
+      Quietsense
+    </a>
+    <ul>
+      <li><a href="/what-it-does.html">What it does</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/guides/" aria-current="page">Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+    <a class="btn sm" href="/#join">Try it free</a>
+  </div>
+</header>
+
+<main>
+<article class="guide">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> AI basics</p>
+    <h1>&quot;AI that runs on your own computer,&quot; explained in plain English</h1>
+    <p class="dek">What it means for an AI model to run locally, why it keeps data private, what kind of computer you need, and how to check whether yours is up to it.</p>
+    <div class="prose">
+<p>Most people's picture of AI is a website: you type into ChatGPT or Claude, and somewhere far away a huge computer works out an answer. So when a product says its AI "runs on your computer," it's fair to wonder what that means and whether it's really true.</p>
+<p>Here's a plain explanation, without jargon.</p>
+<h2>What an AI model actually is</h2>
+<p>An AI model like the ones behind ChatGPT is, at heart, a very large file of numbers. Those numbers were produced by training on huge amounts of text, and they encode patterns in language. When you ask a question, software uses that file to work out, word by word, a likely response.</p>
+<p>The biggest models are hundreds of gigabytes or more and need racks of specialized chips. That's why ChatGPT, Claude and Gemini run in data centers.</p>
+<p>But models come in many sizes. Smaller ones, a few gigabytes, can run on an ordinary laptop. Companies like Google, Microsoft, Meta and Mistral release smaller models that anyone can download. They're not as broadly knowledgeable as the giant ones, but they're surprisingly capable at focused tasks.</p>
+<h2>What "running locally" means</h2>
+<p>When an AI app runs locally:</p>
+<ol>
+<li>You download the model file once, like installing any large program.</li>
+<li>When you ask a question, the app runs the model on your own computer's processor and memory.</li>
+<li>Your files are read from your own disk.</li>
+<li>The answer is produced on your machine.</li>
+</ol>
+<p>At no point does your question or your file need to travel over the internet. You can test this yourself: turn off your Wi-Fi and ask a question. If it still works, the AI is running locally.</p>
+<h2>Why that matters for privacy</h2>
+<p>With a cloud AI tool, privacy depends on trust: what the provider does with your data, how long it keeps it, who else can access it, what its settings and contracts say. Those can be fine, but they're promises.</p>
+<p>With local AI, the data isn't sent. There's nothing for the provider to store, train on or lose in a breach. For a nonprofit holding donor gift histories, client case notes or survey responses with personal details, that removes the hardest question.</p>
+<p>One caveat: the app around the model may still use the internet for other things, such as checking for updates, verifying a license, or sending crash reports. A trustworthy local app tells you exactly what it sends and lets you confirm that your data isn't part of it.</p>
+<h2>What you give up</h2>
+<p>Smaller models are less capable than the largest cloud models in some ways:</p>
+<ul>
+<li><strong>General knowledge</strong> is thinner. Don't ask a small local model about obscure history.</li>
+<li><strong>Long, polished writing</strong> is weaker. A grant narrative from scratch is better done with a big cloud model (using non-sensitive inputs).</li>
+<li><strong>Speed</strong> depends on your computer. An answer might take a few seconds on a recent laptop, longer on an older one.</li>
+</ul>
+<p>What they do well is the kind of work where your files are the point: counting and comparing records, sorting comments into themes, finding duplicates, pulling facts out of a document. Well-designed local tools calculate answers from your data directly rather than relying on what the model "remembers," which helps accuracy a lot.</p>
+<h2>Can your office computer run it?</h2>
+<p>For most small models, here's a rough guide:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Minimum</th>
+<th>Comfortable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Memory (RAM)</td>
+<td>8 GB</td>
+<td>16 GB or more</td>
+</tr>
+<tr>
+<td>Free disk space</td>
+<td>5 GB</td>
+<td>10 GB or more</td>
+</tr>
+<tr>
+<td>Age</td>
+<td>About 5 years or newer</td>
+<td>3 years or newer</td>
+</tr>
+<tr>
+<td>Operating system</td>
+<td>Recent Windows 10 or 11, or macOS</td>
+<td>Windows 11, or a Mac with Apple silicon (M1 or later)</td>
+</tr>
+</tbody>
+</table>
+<p>To check your memory:</p>
+<ul>
+<li><strong>Windows:</strong> Settings, System, About. Look for "Installed RAM."</li>
+<li><strong>Mac:</strong> Apple menu, About This Mac. Look for "Memory."</li>
+</ul>
+<p>A few notes:</p>
+<ul>
+<li><strong>Macs with Apple silicon</strong> (M1, M2, M3, M4 and later) are particularly good at running local models, because the processor and memory are designed in a way that suits them.</li>
+<li><strong>Windows PCs with a dedicated graphics card</strong> (NVIDIA or AMD) run models faster. Many office laptops don't have one, and that's fine; the model runs on the main processor, just more slowly.</li>
+<li><strong>Chromebooks and tablets</strong> generally can't run local models in a useful way.</li>
+<li><strong>Very old machines with 4 GB of memory</strong> will struggle. If that's what you have, local AI may not be practical yet.</li>
+</ul>
+<p>If your organization is replacing computers anyway, 16 GB of memory is a good target. It costs little extra and makes local AI comfortable.</p>
+<h2>How Quietsense uses this</h2>
+<p>Quietsense is a desktop app for Windows and Mac that runs its AI model on your computer. It needs 8 GB of memory, and on machines with 12 GB or more it uses a larger, more accurate model. The model is a one-time download of 2.5 to 5 GB. After setup, you can ask questions about your donor, program and survey files with the Wi-Fi off. The app only goes online for license checks and updates, and those never include your data.</p>
+    </div>
+    <aside class="guide-cta">
+      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <a class="btn sm" href="/#join">Try it free</a>
+    </aside>
+    <nav class="related" aria-label="Related guides">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/donor-data-in-chatgpt.html">Is it safe to put donor data into ChatGPT?</a></li><li><a href="/guides/donor-data-in-claude.html">Is it safe to put donor data into Claude?</a></li><li><a href="/guides/ai-for-small-nonprofits.html">AI for small nonprofits: a practical starting guide</a></li></ul>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f3eef6"/><circle cx="13" cy="16" r="6" fill="none" stroke="#291c36" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#2f7d55"/></svg>Quietsense</a>
+        <p style="max-width:36ch">A private AI assistant for the social sector, made by the team behind <a href="https://compass.karmahq.org" rel="noopener" style="text-decoration:underline">Karma</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="/what-it-does.html">What it does</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#join">Try it free</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+  </div>
+</footer>
+<script>
+/* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
+(function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
+</script>
+</body>
+</html>

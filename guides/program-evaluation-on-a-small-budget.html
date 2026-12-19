@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Program evaluation on a small budget · Quietsense</title>
+<meta name="description" content="How a small nonprofit can evaluate a program without hiring an evaluator, using a simple logic model, data you already collect, and a few well-chosen measures.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23291c36'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23f3eef6' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='3' fill='%236cc596'/%3E%3C/svg%3E">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https://us.i.posthog.com",persistence:"memory",disable_session_recording:true,person_profiles:"identified_only",loaded:function(ph){ph.register({site:"quietsense"})}});
+</script>
+<link rel="canonical" href="https://quietsense.org/guides/program-evaluation-on-a-small-budget.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietsense">
+<meta property="og:title" content="Program evaluation on a small budget · Quietsense">
+<meta property="og:description" content="How a small nonprofit can evaluate a program without hiring an evaluator, using a simple logic model, data you already collect, and a few well-chosen measures.">
+<meta property="og:url" content="https://quietsense.org/guides/program-evaluation-on-a-small-budget.html">
+<meta property="og:image" content="https://quietsense.org/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Program evaluation on a small budget", "description": "How a small nonprofit can evaluate a program without hiring an evaluator, using a simple logic model, data you already collect, and a few well-chosen measures.", "url": "https://quietsense.org/guides/program-evaluation-on-a-small-budget.html", "mainEntityOfPage": "https://quietsense.org/guides/program-evaluation-on-a-small-budget.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Program evaluation on a small budget", "item": "https://quietsense.org/guides/program-evaluation-on-a-small-budget.html"}]}]}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Quietsense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#291c36"/><circle cx="13" cy="16" r="6" fill="none" stroke="#f3eef6" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#6cc596"/></svg>
+      Quietsense
+    </a>
+    <ul>
+      <li><a href="/what-it-does.html">What it does</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/guides/" aria-current="page">Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+    <a class="btn sm" href="/#join">Try it free</a>
+  </div>
+</header>
+
+<main>
+<article class="guide">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Surveys and programs</p>
+    <h1>Program evaluation on a small budget</h1>
+    <p class="dek">How a small nonprofit can evaluate a program without hiring an evaluator, using a simple logic model, data you already collect, and a few well-chosen measures.</p>
+    <div class="prose">
+<p>Formal evaluations with control groups and outside evaluators cost tens of thousands of dollars. Most small nonprofits will never commission one, and most funders of small nonprofits don't expect them to. What funders and boards do expect is a clear answer to three questions: what did you do, who did you reach, and what changed?</p>
+<p>You can answer those well with a spreadsheet, a short survey, and a few hours each quarter.</p>
+<h2>Start with a one-page logic model</h2>
+<p>A logic model is a chain from what you put in to what you hope changes. Keep it to one page:</p>
+<table>
+<thead>
+<tr>
+<th>Inputs</th>
+<th>Activities</th>
+<th>Outputs</th>
+<th>Short-term outcomes</th>
+<th>Longer-term outcomes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 staff, 15 volunteers, donated space</td>
+<td>Weekly 90-minute financial coaching sessions</td>
+<td>Number of people coached, sessions held</td>
+<td>Participants create a budget; open a savings account</td>
+<td>Reduced reliance on payday loans; more stable housing</td>
+</tr>
+</tbody>
+</table>
+<p>The column that trips people up is the difference between outputs and outcomes. Outputs are what you did and how many people it touched. Outcomes are what changed for those people. Funders increasingly want both.</p>
+<p>Evaluate the short-term outcomes. Longer-term outcomes are usually beyond what a small program can measure, and it's fine to say so.</p>
+<h2>Choose a few measures, not twenty</h2>
+<p>For each short-term outcome, pick one or two measures that are:</p>
+<ul>
+<li><strong>Directly connected</strong> to what the program does</li>
+<li><strong>Collectable</strong> by your staff without a lot of extra work</li>
+<li><strong>Comparable</strong> over time</li>
+</ul>
+<p>For the financial coaching example:</p>
+<table>
+<thead>
+<tr>
+<th>Outcome</th>
+<th>Measure</th>
+<th>How collected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Participants create a budget</td>
+<td>% who complete a written budget by session 4</td>
+<td>Coach checks a box in the attendance sheet</td>
+</tr>
+<tr>
+<td>Participants open a savings account</td>
+<td>% with a savings account at exit vs intake</td>
+<td>Two yes/no questions, intake and exit forms</td>
+</tr>
+<tr>
+<td>Participants feel more confident about money</td>
+<td>Average change on a 1 to 5 confidence question</td>
+<td>Same question at intake and exit</td>
+</tr>
+</tbody>
+</table>
+<p>Three measures, all collected through forms you probably already have.</p>
+<h2>Use data you already collect</h2>
+<p>Before designing anything new, list what you already have:</p>
+<ul>
+<li><strong>Attendance or sign-in sheets:</strong> reach, frequency, retention in the program</li>
+<li><strong>Intake forms:</strong> who you serve, and a baseline</li>
+<li><strong>Exit forms or final sessions:</strong> the "after" to compare with intake</li>
+<li><strong>Satisfaction surveys:</strong> experience and suggestions</li>
+<li><strong>Staff notes:</strong> context, stories, problems (handle with care; these are sensitive)</li>
+</ul>
+<p>Often the only change needed is adding the same two or three questions to both the intake and exit forms, so you have a before and after.</p>
+<h2>Before and after, done honestly</h2>
+<p>The simplest outcome design is pre/post: measure at the start and the end, and compare. Its weakness is that you can't be sure the program caused the change. People's situations improve for many reasons. Acknowledge that in your report, and strengthen the picture where you can:</p>
+<ul>
+<li><strong>Report the denominator.</strong> "Of the 84 participants who completed both intake and exit forms..." If only half your participants completed exit forms, the results describe the half who stayed, who may have been the most motivated.</li>
+<li><strong>Look at dose.</strong> Did people who attended more sessions change more? If so, that's suggestive evidence the program matters.</li>
+<li><strong>Compare groups when you can.</strong> Waitlisted applicants, or last year's cohort before a program change, can give a rough comparison.</li>
+<li><strong>Ask people directly.</strong> "How much did the program contribute to this change?" with a simple scale. Self-report isn't proof, but it adds context.</li>
+</ul>
+<h2>A worked example</h2>
+<p>A financial coaching program served 127 people in a year. 84 completed both intake and exit forms.</p>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Intake</th>
+<th>Exit</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Have a savings account</td>
+<td>31 of 84 (37%)</td>
+<td>52 of 84 (62%)</td>
+<td>+25 points</td>
+</tr>
+<tr>
+<td>Average confidence (1 to 5)</td>
+<td>2.1</td>
+<td>3.6</td>
+<td>+1.5</td>
+</tr>
+<tr>
+<td>Completed a written budget</td>
+<td>n/a</td>
+<td>69 of 84 (82%)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Twenty-one participants opened a savings account during the program (52 at exit, 31 at intake). Here's where those 21 came from, by attendance:</p>
+<table>
+<thead>
+<tr>
+<th>Sessions attended</th>
+<th>Participants</th>
+<th>Opened savings account during program</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 to 3</td>
+<td>22</td>
+<td>3 (14%)</td>
+</tr>
+<tr>
+<td>4 to 6</td>
+<td>38</td>
+<td>10 (26%)</td>
+</tr>
+<tr>
+<td>7 or more</td>
+<td>24</td>
+<td>8 (33%)</td>
+</tr>
+</tbody>
+</table>
+<p>The dose pattern (more sessions, more accounts opened) is the most persuasive part of this evaluation. It also gives the program a target: get more people past session four.</p>
+<h2>Qualitative evidence</h2>
+<p>Numbers show what changed; words show how and why. Add one or two open-ended questions to the exit form: "What was most useful?" and "What would you change?" Code the answers into themes and include a few quotes in the report. Our guide to <a href="/guides/analyze-open-ended-survey-responses.html">analyzing open-ended survey responses</a> walks through it.</p>
+<h2>Keep it sustainable</h2>
+<ul>
+<li><strong>Review quarterly</strong>, not just at grant report time. You'll catch problems (exit forms not being collected) while you can still fix them.</li>
+<li><strong>Write down definitions</strong> ("completed the program means attended at least 6 of 8 sessions") so next year's numbers are comparable.</li>
+<li><strong>Share results with staff and participants,</strong> not only funders. It builds trust and improves response rates.</li>
+</ul>
+<p>Participant data is some of the most sensitive information a nonprofit holds. Do the counting on your own computer, not in a cloud chatbot. A spreadsheet works fine; Quietsense can also answer questions like "average change in confidence score for participants who attended 7 or more sessions" from your intake and exit exports without uploading them.</p>
+    </div>
+    <aside class="guide-cta">
+      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <a class="btn sm" href="/#join">Try it free</a>
+    </aside>
+    <nav class="related" aria-label="Related guides">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/analyze-open-ended-survey-responses.html">How to analyze open-ended survey responses</a></li><li><a href="/guides/coding-qualitative-feedback.html">Coding qualitative feedback into themes you can trust</a></li><li><a href="/guides/outcome-measures-funders-accept.html">Writing outcome measures funders accept</a></li></ul>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f3eef6"/><circle cx="13" cy="16" r="6" fill="none" stroke="#291c36" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#2f7d55"/></svg>Quietsense</a>
+        <p style="max-width:36ch">A private AI assistant for the social sector, made by the team behind <a href="https://compass.karmahq.org" rel="noopener" style="text-decoration:underline">Karma</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="/what-it-does.html">What it does</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#join">Try it free</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+  </div>
+</footer>
+<script>
+/* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
+(function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
+</script>
+</body>
+</html>

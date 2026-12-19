@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RFM analysis for nonprofits, step by step · Quietsense</title>
+<meta name="description" content="How to score donors on recency, frequency and monetary value in a spreadsheet, what the scores mean, and how to turn them into mailing segments.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23291c36'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23f3eef6' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='3' fill='%236cc596'/%3E%3C/svg%3E">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https://us.i.posthog.com",persistence:"memory",disable_session_recording:true,person_profiles:"identified_only",loaded:function(ph){ph.register({site:"quietsense"})}});
+</script>
+<link rel="canonical" href="https://quietsense.org/guides/rfm-analysis-for-nonprofits.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietsense">
+<meta property="og:title" content="RFM analysis for nonprofits, step by step · Quietsense">
+<meta property="og:description" content="How to score donors on recency, frequency and monetary value in a spreadsheet, what the scores mean, and how to turn them into mailing segments.">
+<meta property="og:url" content="https://quietsense.org/guides/rfm-analysis-for-nonprofits.html">
+<meta property="og:image" content="https://quietsense.org/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "RFM analysis for nonprofits, step by step", "description": "How to score donors on recency, frequency and monetary value in a spreadsheet, what the scores mean, and how to turn them into mailing segments.", "url": "https://quietsense.org/guides/rfm-analysis-for-nonprofits.html", "mainEntityOfPage": "https://quietsense.org/guides/rfm-analysis-for-nonprofits.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "RFM analysis for nonprofits, step by step", "item": "https://quietsense.org/guides/rfm-analysis-for-nonprofits.html"}]}]}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Quietsense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#291c36"/><circle cx="13" cy="16" r="6" fill="none" stroke="#f3eef6" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#6cc596"/></svg>
+      Quietsense
+    </a>
+    <ul>
+      <li><a href="/what-it-does.html">What it does</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/guides/" aria-current="page">Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+    <a class="btn sm" href="/#join">Try it free</a>
+  </div>
+</header>
+
+<main>
+<article class="guide">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Donor analysis</p>
+    <h1>RFM analysis for nonprofits, step by step</h1>
+    <p class="dek">How to score donors on recency, frequency and monetary value in a spreadsheet, what the scores mean, and how to turn them into mailing segments.</p>
+    <div class="prose">
+<p>RFM stands for recency, frequency and monetary value. It's a way of ranking donors by three questions: how recently did they last give, how often do they give, and how much do they give? Direct mail fundraisers have used it for decades because it predicts who will give again better than almost anything else in a donor file.</p>
+<p>You don't need special software. A gift export and a spreadsheet are enough.</p>
+<h2>The three measures</h2>
+<ul>
+<li><strong>Recency:</strong> days (or months) since the donor's most recent gift. Lower is better.</li>
+<li><strong>Frequency:</strong> number of gifts in a set period, usually the last three or five years.</li>
+<li><strong>Monetary:</strong> total given in that period. Some organizations use the average gift or the largest single gift instead. Total is the most common and the simplest to explain.</li>
+</ul>
+<p>Of the three, recency is usually the strongest predictor. Someone who gave $25 last month is more likely to give again soon than someone who gave $500 four years ago.</p>
+<h2>Step 1: Get one row per donor</h2>
+<p>Start with a gift-level export: donor ID, gift date, amount. Then build a summary with one row per donor. In Excel, a pivot table works:</p>
+<ul>
+<li>Rows: Donor ID</li>
+<li>Values: Max of Gift Date (last gift), Count of Amount (number of gifts), Sum of Amount (total)</li>
+</ul>
+<p>Limit the export to the period you care about, for example gifts from the last five years. Paste the pivot as values onto a new sheet.</p>
+<p>Add a recency column in days: <code>=TODAY()-B2</code>, where B is the last gift date. If you're scoring as of a fixed date (say, the end of your fiscal year), use that date instead of TODAY so the numbers don't change every day.</p>
+<h2>Step 2: Score each measure from 1 to 5</h2>
+<p>There are two ways to do this. The textbook method is quintiles: sort donors on each measure and split them into five equal-sized groups. It works well on large files, but it struggles with small ones, because many donors have exactly one gift and the same few amounts, so the groups don't split cleanly.</p>
+<p>Fixed bands are easier to read and easier to explain to a board. Here's a starting point:</p>
+<table>
+<thead>
+<tr>
+<th>Score</th>
+<th>Recency (last gift)</th>
+<th>Frequency (gifts in 5 years)</th>
+<th>Monetary (total in 5 years)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>Within 6 months</td>
+<td>10 or more</td>
+<td>$2,500+</td>
+</tr>
+<tr>
+<td>4</td>
+<td>6 to 12 months</td>
+<td>6 to 9</td>
+<td>$1,000 to $2,499</td>
+</tr>
+<tr>
+<td>3</td>
+<td>12 to 24 months</td>
+<td>3 to 5</td>
+<td>$250 to $999</td>
+</tr>
+<tr>
+<td>2</td>
+<td>24 to 36 months</td>
+<td>2</td>
+<td>$100 to $249</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Over 36 months</td>
+<td>1</td>
+<td>Under $100</td>
+</tr>
+</tbody>
+</table>
+<p>Adjust the dollar bands to your own file. If your median donor gives $60 a year, a top band of $2,500 is right. If it's $600, move everything up.</p>
+<p>In Excel, fixed bands are easiest with IFS: <code>=IFS(E2&lt;=182,5,E2&lt;=365,4,E2&lt;=730,3,E2&lt;=1095,2,TRUE,1)</code>.</p>
+<h2>Step 3: Combine the scores</h2>
+<p>Two common ways:</p>
+<ul>
+<li><strong>A three-digit code</strong>, like 5-4-3. This keeps the detail: you can see that a 5-1-1 is a brand-new small donor and a 1-5-5 is a lapsed loyal major donor.</li>
+<li><strong>A total</strong>, from 3 to 15. Simpler for sorting, but it hides the difference between those two donors, who need completely different treatment.</li>
+</ul>
+<p>Most small shops end up using the code to build segments, and the total for quick sorting.</p>
+<h2>Step 4: Turn scores into segments</h2>
+<p>This is where RFM pays off. A few segments that cover most files:</p>
+<table>
+<thead>
+<tr>
+<th>Segment</th>
+<th>Pattern</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Champions</td>
+<td>R 4-5, F 4-5, M 4-5</td>
+<td>Personal thanks, calls, invitations. Don't over-solicit.</td>
+</tr>
+<tr>
+<td>Loyal small donors</td>
+<td>R 4-5, F 4-5, M 1-2</td>
+<td>Ask for monthly giving. Good legacy-giving prospects later.</td>
+</tr>
+<tr>
+<td>Promising new donors</td>
+<td>R 5, F 1, any M</td>
+<td>Welcome series and an ask for a second gift within 90 days.</td>
+</tr>
+<tr>
+<td>Slipping big donors</td>
+<td>R 2-3, M 4-5</td>
+<td>A call or personal note from the ED, before the appeal.</td>
+</tr>
+<tr>
+<td>Lapsed loyal</td>
+<td>R 1-2, F 4-5</td>
+<td>"We miss you" with specifics about what's changed.</td>
+</tr>
+<tr>
+<td>Long gone, one gift</td>
+<td>R 1, F 1</td>
+<td>Email only, or drop from paid mailings.</td>
+</tr>
+</tbody>
+</table>
+<h2>A worked example</h2>
+<p>A literacy nonprofit scores 2,060 donors using the fixed bands above, as of June 30.</p>
+<table>
+<thead>
+<tr>
+<th>Segment</th>
+<th>Donors</th>
+<th>Share of 5-year giving</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Champions</td>
+<td>64</td>
+<td>31%</td>
+</tr>
+<tr>
+<td>Loyal small donors</td>
+<td>188</td>
+<td>9%</td>
+</tr>
+<tr>
+<td>Promising new donors</td>
+<td>241</td>
+<td>6%</td>
+</tr>
+<tr>
+<td>Slipping big donors</td>
+<td>47</td>
+<td>14%</td>
+</tr>
+<tr>
+<td>Lapsed loyal</td>
+<td>132</td>
+<td>8%</td>
+</tr>
+<tr>
+<td>Long gone, one gift</td>
+<td>710</td>
+<td>5%</td>
+</tr>
+<tr>
+<td>Everyone else</td>
+<td>678</td>
+<td>27%</td>
+</tr>
+</tbody>
+</table>
+<p>Two things jump out. First, 47 "slipping big donors" account for 14% of five-year giving, and nobody has been in touch with most of them this year. That's a phone list for the next two weeks. Second, 710 people who gave once, more than three years ago, are getting the full printed appeal. Moving them to email saves postage for the people who are actually likely to respond.</p>
+<h2>Mistakes to avoid</h2>
+<ul>
+<li><strong>Scoring before cleaning duplicates.</strong> One donor split across two records gets two mediocre scores instead of one good one.</li>
+<li><strong>Including event tickets or in-kind gifts</strong> in monetary value without meaning to.</li>
+<li><strong>Letting one huge gift dominate.</strong> A $50,000 bequest-style gift distorts the monetary bands. Consider capping or scoring large one-time gifts separately.</li>
+<li><strong>Treating scores as permanent.</strong> Rescore at least yearly, ideally before each major appeal.</li>
+</ul>
+<p>If you'd rather ask than build pivot tables, Quietsense can answer questions like "donors who gave at least five times but not in the last 18 months" or "first-time donors from the last six months who gave $100 or more" directly from your export, on your own computer.</p>
+    </div>
+    <aside class="guide-cta">
+      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <a class="btn sm" href="/#join">Try it free</a>
+    </aside>
+    <nav class="related" aria-label="Related guides">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/lybunt-and-sybunt.html">What LYBUNT and SYBUNT mean, and how to find them in your list</a></li><li><a href="/guides/donor-retention-rate.html">How to calculate donor retention rate, with a worked example</a></li><li><a href="/guides/donors-about-to-lapse.html">Spotting donors who are about to lapse</a></li></ul>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f3eef6"/><circle cx="13" cy="16" r="6" fill="none" stroke="#291c36" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#2f7d55"/></svg>Quietsense</a>
+        <p style="max-width:36ch">A private AI assistant for the social sector, made by the team behind <a href="https://compass.karmahq.org" rel="noopener" style="text-decoration:underline">Karma</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="/what-it-does.html">What it does</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#join">Try it free</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+  </div>
+</footer>
+<script>
+/* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
+(function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
+</script>
+</body>
+</html>

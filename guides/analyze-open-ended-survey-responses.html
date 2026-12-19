@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to analyze open-ended survey responses · Quietsense</title>
+<meta name="description" content="A practical method for turning hundreds of written survey comments into themes you can count, quote and report, with or without AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23291c36'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23f3eef6' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='3' fill='%236cc596'/%3E%3C/svg%3E">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https://us.i.posthog.com",persistence:"memory",disable_session_recording:true,person_profiles:"identified_only",loaded:function(ph){ph.register({site:"quietsense"})}});
+</script>
+<link rel="canonical" href="https://quietsense.org/guides/analyze-open-ended-survey-responses.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietsense">
+<meta property="og:title" content="How to analyze open-ended survey responses · Quietsense">
+<meta property="og:description" content="A practical method for turning hundreds of written survey comments into themes you can count, quote and report, with or without AI.">
+<meta property="og:url" content="https://quietsense.org/guides/analyze-open-ended-survey-responses.html">
+<meta property="og:image" content="https://quietsense.org/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to analyze open-ended survey responses", "description": "A practical method for turning hundreds of written survey comments into themes you can count, quote and report, with or without AI.", "url": "https://quietsense.org/guides/analyze-open-ended-survey-responses.html", "mainEntityOfPage": "https://quietsense.org/guides/analyze-open-ended-survey-responses.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "How to analyze open-ended survey responses", "item": "https://quietsense.org/guides/analyze-open-ended-survey-responses.html"}]}]}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Quietsense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#291c36"/><circle cx="13" cy="16" r="6" fill="none" stroke="#f3eef6" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#6cc596"/></svg>
+      Quietsense
+    </a>
+    <ul>
+      <li><a href="/what-it-does.html">What it does</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/guides/" aria-current="page">Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+    <a class="btn sm" href="/#join">Try it free</a>
+  </div>
+</header>
+
+<main>
+<article class="guide">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Surveys and programs</p>
+    <h1>How to analyze open-ended survey responses</h1>
+    <p class="dek">A practical method for turning hundreds of written survey comments into themes you can count, quote and report, with or without AI.</p>
+    <div class="prose">
+<p>The multiple-choice questions in a survey are easy. Excel counts them for you. The open-ended ones ("What could we do better?" "Anything else you'd like to tell us?") are where the useful information usually is, and they're the part that often sits unread because nobody has a free afternoon to go through 400 comments.</p>
+<p>This guide is a method that works for a few dozen comments or a few thousand. It's the same basic approach researchers call qualitative coding, simplified for a program manager with a deadline.</p>
+<h2>Before you start</h2>
+<p>Export the responses to a spreadsheet with one row per person and one column per question. Keep any columns you might want to compare by later, such as program site, age group, or how they rated you overall. Delete names and emails from your working copy. You don't need them to find themes, and it makes the file safer to share with a colleague.</p>
+<h2>Step 1: Read a sample first</h2>
+<p>Pick 30 to 50 responses at random. In Excel, add a column with <code>=RAND()</code>, sort by it, and take the top rows. Read them all the way through without taking notes. You're getting a feel for what people are talking about and how they talk about it.</p>
+<p>Then read them again and jot down the topics that come up. Don't worry about wording yet. You'll end up with something like:</p>
+<ul>
+<li>times don't work for me</li>
+<li>staff were kind</li>
+<li>hard to park</li>
+<li>wanted more food / ran out</li>
+<li>kids loved it</li>
+<li>didn't know about it until a friend told me</li>
+<li>forms are confusing</li>
+</ul>
+<h2>Step 2: Turn the notes into a short list of themes</h2>
+<p>Group the notes into eight to twelve themes. Fewer than six and you lose detail. More than fifteen and you'll spend all your time deciding between them.</p>
+<p>Write a one-line definition for each, so you (or a colleague) apply it the same way every time:</p>
+<table>
+<thead>
+<tr>
+<th>Theme</th>
+<th>Use it when the comment is about...</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Schedule</td>
+<td>Days, times, hours, wait to get in</td>
+</tr>
+<tr>
+<td>Staff and volunteers</td>
+<td>How people were treated, by name or in general</td>
+</tr>
+<tr>
+<td>Supply</td>
+<td>Running out, quantity, variety of food or items</td>
+</tr>
+<tr>
+<td>Access</td>
+<td>Location, parking, transport, building access</td>
+</tr>
+<tr>
+<td>Finding out</td>
+<td>How they heard about it, wishing they'd known sooner</td>
+</tr>
+<tr>
+<td>Paperwork</td>
+<td>Forms, ID requirements, eligibility questions</td>
+</tr>
+<tr>
+<td>Children</td>
+<td>Kids' experience, childcare, family needs</td>
+</tr>
+<tr>
+<td>Other</td>
+<td>Anything that doesn't fit; review these at the end</td>
+</tr>
+</tbody>
+</table>
+<h2>Step 3: Code every response</h2>
+<p>Add a column for each theme. Go through each response and put a 1 in every theme it touches. A single comment can hit several:</p>
+<blockquote>
+<p>"The volunteers are always friendly but by the time I get there after work there's hardly anything left."</p>
+</blockquote>
+<p>That's Staff (1), Schedule (1) and Supply (1).</p>
+<p>Also add a column for tone: positive, negative, mixed or neutral. It's useful later, and it's quick to fill in while you're already reading.</p>
+<p>This is the slow part. Expect two to four hours for 400 short comments. If you have more than one person helping, have both code the same 30 responses first and compare. Where you disagree, tighten the definitions.</p>
+<h2>Step 4: Count, then compare</h2>
+<p>Sum each theme column. Divide by the number of people who wrote something (not the number who took the survey) to get a share:</p>
+<table>
+<thead>
+<tr>
+<th>Theme</th>
+<th>Mentions</th>
+<th>Share of 412 comments</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supply</td>
+<td>131</td>
+<td>32%</td>
+</tr>
+<tr>
+<td>Staff and volunteers</td>
+<td>118</td>
+<td>29%</td>
+</tr>
+<tr>
+<td>Schedule</td>
+<td>97</td>
+<td>24%</td>
+</tr>
+<tr>
+<td>Access</td>
+<td>52</td>
+<td>13%</td>
+</tr>
+<tr>
+<td>Paperwork</td>
+<td>41</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>Finding out</td>
+<td>33</td>
+<td>8%</td>
+</tr>
+<tr>
+<td>Children</td>
+<td>29</td>
+<td>7%</td>
+</tr>
+</tbody>
+</table>
+<p>Then compare by group. A pivot table with site in rows and themes in values often shows the real finding. Maybe "Schedule" is 24% overall but 45% at the site that only opens on weekday mornings.</p>
+<p>Combine with tone, too. "Staff" might be your second most common theme, but if 95% of those mentions are positive, it belongs in the strengths section, not the problems.</p>
+<h2>Step 5: Pick the quotes</h2>
+<p>Numbers tell the board what matters. Quotes make them believe it. For each major theme, pick two or three comments that say it clearly in the person's own words. Choose typical ones, not only the most dramatic. Remove anything that could identify the person: names, specific dates, unusual details about their family.</p>
+<p>Always use quotes word for word. If you shorten one, mark the cut with an ellipsis. Never tidy up someone's grammar to make it read better in a report.</p>
+<h2>Where AI helps, and where to be careful</h2>
+<p>AI tools are good at the first pass: suggesting themes from a sample, and drafting a first round of coding that you then check. They're much faster than a person at reading 2,000 comments.</p>
+<p>They have two weaknesses to plan around:</p>
+<ol>
+<li><strong>They summarize when you wanted quotes.</strong> Ask for exact quotes and then check them against the spreadsheet. Some tools will paraphrase and present it as a quote.</li>
+<li><strong>They're confident about counts they didn't actually make.</strong> "About a third of respondents mentioned food running out" may be a guess. Have the tool label each response, then count the labels yourself in Excel.</li>
+</ol>
+<p>And there's the privacy question. Survey comments from clients, patients or students often contain things people wouldn't want sent to a tech company: health details, immigration status, family problems. Read through a sample before uploading anything to ChatGPT, Claude or Gemini. If comments like that are in there, either remove those rows, or use a tool that keeps the file on your computer. Quietsense does that: it reads the survey export locally, gives you counts by group, and shows comments word for word rather than rewritten.</p>
+<h2>A short checklist for the report</h2>
+<ul>
+<li>How many people answered the open-ended question, out of how many surveyed</li>
+<li>The themes, with counts and shares</li>
+<li>What differed by group or site</li>
+<li>Two or three exact quotes per major theme</li>
+<li>What you'll do about the top two issues, and when people will hear back</li>
+</ul>
+<p>That last line matters most. People keep filling in your surveys when they can see something changed because of the last one.</p>
+    </div>
+    <aside class="guide-cta">
+      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <a class="btn sm" href="/#join">Try it free</a>
+    </aside>
+    <nav class="related" aria-label="Related guides">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/coding-qualitative-feedback.html">Coding qualitative feedback into themes you can trust</a></li><li><a href="/guides/program-evaluation-on-a-small-budget.html">Program evaluation on a small budget</a></li><li><a href="/guides/outcome-measures-funders-accept.html">Writing outcome measures funders accept</a></li></ul>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f3eef6"/><circle cx="13" cy="16" r="6" fill="none" stroke="#291c36" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#2f7d55"/></svg>Quietsense</a>
+        <p style="max-width:36ch">A private AI assistant for the social sector, made by the team behind <a href="https://compass.karmahq.org" rel="noopener" style="text-decoration:underline">Karma</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="/what-it-does.html">What it does</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#join">Try it free</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+  </div>
+</footer>
+<script>
+/* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
+(function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
+</script>
+</body>
+</html>

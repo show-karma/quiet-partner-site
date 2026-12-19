@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local AI vs cloud AI: what nonprofits should know · Quietsense</title>
+<meta name="description" content="The practical difference between AI that runs on a vendor&#x27;s servers and AI that runs on your own computer, with the trade-offs in privacy, quality, cost and hardware.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23291c36'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23f3eef6' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='3' fill='%236cc596'/%3E%3C/svg%3E">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https://us.i.posthog.com",persistence:"memory",disable_session_recording:true,person_profiles:"identified_only",loaded:function(ph){ph.register({site:"quietsense"})}});
+</script>
+<link rel="canonical" href="https://quietsense.org/guides/local-ai-vs-cloud-ai.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietsense">
+<meta property="og:title" content="Local AI vs cloud AI: what nonprofits should know · Quietsense">
+<meta property="og:description" content="The practical difference between AI that runs on a vendor&#x27;s servers and AI that runs on your own computer, with the trade-offs in privacy, quality, cost and hardware.">
+<meta property="og:url" content="https://quietsense.org/guides/local-ai-vs-cloud-ai.html">
+<meta property="og:image" content="https://quietsense.org/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Local AI vs cloud AI: what nonprofits should know", "description": "The practical difference between AI that runs on a vendor's servers and AI that runs on your own computer, with the trade-offs in privacy, quality, cost and hardware.", "url": "https://quietsense.org/guides/local-ai-vs-cloud-ai.html", "mainEntityOfPage": "https://quietsense.org/guides/local-ai-vs-cloud-ai.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Local AI vs cloud AI: what nonprofits should know", "item": "https://quietsense.org/guides/local-ai-vs-cloud-ai.html"}]}]}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Quietsense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#291c36"/><circle cx="13" cy="16" r="6" fill="none" stroke="#f3eef6" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#6cc596"/></svg>
+      Quietsense
+    </a>
+    <ul>
+      <li><a href="/what-it-does.html">What it does</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/guides/" aria-current="page">Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+    <a class="btn sm" href="/#join">Try it free</a>
+  </div>
+</header>
+
+<main>
+<article class="guide">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> AI basics</p>
+    <h1>Local AI vs cloud AI: what nonprofits should know</h1>
+    <p class="dek">The practical difference between AI that runs on a vendor&#x27;s servers and AI that runs on your own computer, with the trade-offs in privacy, quality, cost and hardware.</p>
+    <div class="prose">
+<p>When people say "AI" today they usually mean a cloud service: ChatGPT, Claude, Gemini, Copilot. You type into a browser or app, your words and files travel to the company's data center, a very large model running on specialized hardware produces an answer, and the answer comes back.</p>
+<p>There's another option that has become practical in the last couple of years: a smaller AI model that runs entirely on your own computer. Nothing travels anywhere. For nonprofits holding sensitive donor or client information, the difference matters.</p>
+<h2>How each one works</h2>
+<p><strong>Cloud AI.</strong> The model lives on the provider's servers. Your computer is just a window into it. You get access to the largest, most capable models, and you need an internet connection. Everything you type or upload is sent to the provider.</p>
+<p><strong>Local AI.</strong> The model is downloaded once (typically a few gigabytes) and runs on your laptop or desktop. Your files are read from your own disk and the answers are produced on your machine. It works with the Wi-Fi off. Nothing is sent to anyone.</p>
+<h2>The trade-offs</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Cloud AI</th>
+<th>Local AI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Where your data goes</td>
+<td>Vendor's servers</td>
+<td>Stays on your computer</td>
+</tr>
+<tr>
+<td>Model size and general ability</td>
+<td>Largest models; best at open-ended writing and reasoning</td>
+<td>Smaller models; good at focused tasks</td>
+</tr>
+<tr>
+<td>Internet needed</td>
+<td>Always</td>
+<td>Only to install and update</td>
+</tr>
+<tr>
+<td>Hardware</td>
+<td>Any device with a browser</td>
+<td>A reasonably recent computer with enough memory</td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Monthly subscription per user</td>
+<td>Usually a license or free open-source software</td>
+</tr>
+<tr>
+<td>Speed</td>
+<td>Fast, depends on connection and load</td>
+<td>Depends on your computer; a few seconds to a minute</td>
+</tr>
+<tr>
+<td>Privacy questions to answer</td>
+<td>Training settings, retention, subprocessors, data agreements</td>
+<td>Mostly none, as long as the app itself doesn't send data</td>
+</tr>
+</tbody>
+</table>
+<h2>What local AI is good at</h2>
+<p>Smaller models running on a laptop won't match the best cloud models at writing a polished grant narrative from scratch. But they're very capable at focused jobs, especially when the software around them is built for that job:</p>
+<ul>
+<li>Answering questions about a spreadsheet: totals, counts, who gave last year but not this year</li>
+<li>Sorting survey comments into themes</li>
+<li>Spotting duplicates and typos in a list</li>
+<li>Summarizing a document you already have</li>
+<li>Pulling specific facts out of a file</li>
+</ul>
+<p>These are exactly the jobs where the files are most sensitive: donor exports, intake records, case notes, survey responses with personal details.</p>
+<h2>What you need to run it</h2>
+<p>Requirements depend on the model and the software, but as a rough guide:</p>
+<ul>
+<li><strong>Memory (RAM):</strong> 8 GB is the practical minimum for small models; 16 GB or more is comfortable. On a Mac with Apple silicon, the unified memory works well for this.</li>
+<li><strong>Disk space:</strong> a few gigabytes per model.</li>
+<li><strong>Processor:</strong> most computers from the last four or five years will work. A dedicated graphics card or Apple silicon makes it noticeably faster.</li>
+</ul>
+<p>To check memory on Windows, open Settings, System, About, and look at "Installed RAM." On a Mac, Apple menu, About This Mac.</p>
+<h2>Ways to run local AI</h2>
+<ul>
+<li><strong>General-purpose tools</strong> like LM Studio, Ollama or GPT4All let you download open models (from Google, Meta, Microsoft, Mistral and others) and chat with them. They're free, flexible, and aimed at technically comfortable users. You'll need to figure out which model to use and how to get your files into it.</li>
+<li><strong>Purpose-built apps</strong> wrap a local model in software designed for a specific job. Quietsense is one of these: it's built for nonprofit donor, program and survey data, handles importing messy exports, checks its own answers, and never sends your data anywhere.</li>
+</ul>
+<h2>Common questions</h2>
+<p><strong>Is local AI really private?</strong></p>
+<p>The model itself doesn't send anything. But the app around it might, for updates, licensing, crash reports or analytics. Check what any local app sends over the network. A good one will tell you exactly.</p>
+<p><strong>Is it as accurate?</strong></p>
+<p>For general knowledge and creative writing, the big cloud models are better. For answering questions about a file you give it, a well-designed local tool can be very accurate, partly because it can calculate answers from your data directly rather than "remembering" them.</p>
+<p><strong>Will it slow down my computer?</strong></p>
+<p>While it's answering, yes, it uses a lot of memory and processor. Between questions, a well-built app releases most of it.</p>
+<p><strong>Can several staff use it?</strong></p>
+<p>Each person runs it on their own computer, on files they have access to. There's no shared server to manage.</p>
+<h2>A sensible way to use both</h2>
+<p>Most organizations end up using both:</p>
+<ul>
+<li><strong>Cloud AI</strong> (on an organization plan) for writing, brainstorming, summarizing public documents and working with totals or de-identified data.</li>
+<li><strong>Local AI</strong> for anything with names, contact details, gift histories, case notes or other personal information.</li>
+</ul>
+<p>That split lets staff get the benefits of the big models without having to make a judgment call every time someone opens the donor file.</p>
+    </div>
+    <aside class="guide-cta">
+      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <a class="btn sm" href="/#join">Try it free</a>
+    </aside>
+    <nav class="related" aria-label="Related guides">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/donor-data-in-chatgpt.html">Is it safe to put donor data into ChatGPT?</a></li><li><a href="/guides/donor-data-in-claude.html">Is it safe to put donor data into Claude?</a></li><li><a href="/guides/ai-for-small-nonprofits.html">AI for small nonprofits: a practical starting guide</a></li></ul>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f3eef6"/><circle cx="13" cy="16" r="6" fill="none" stroke="#291c36" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#2f7d55"/></svg>Quietsense</a>
+        <p style="max-width:36ch">A private AI assistant for the social sector, made by the team behind <a href="https://compass.karmahq.org" rel="noopener" style="text-decoration:underline">Karma</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="/what-it-does.html">What it does</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#join">Try it free</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+  </div>
+</footer>
+<script>
+/* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
+(function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
+</script>
+</body>
+</html>

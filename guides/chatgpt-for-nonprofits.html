@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatGPT for nonprofits: what it&#x27;s good at and where it falls short · Quietsense</title>
+<meta name="description" content="An honest look at where ChatGPT helps a small nonprofit team, where it causes problems, which plan to use, and prompts that work better than the generic ones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23291c36'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23f3eef6' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='3' fill='%236cc596'/%3E%3C/svg%3E">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https://us.i.posthog.com",persistence:"memory",disable_session_recording:true,person_profiles:"identified_only",loaded:function(ph){ph.register({site:"quietsense"})}});
+</script>
+<link rel="canonical" href="https://quietsense.org/guides/chatgpt-for-nonprofits.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietsense">
+<meta property="og:title" content="ChatGPT for nonprofits: what it&#x27;s good at and where it falls short · Quietsense">
+<meta property="og:description" content="An honest look at where ChatGPT helps a small nonprofit team, where it causes problems, which plan to use, and prompts that work better than the generic ones.">
+<meta property="og:url" content="https://quietsense.org/guides/chatgpt-for-nonprofits.html">
+<meta property="og:image" content="https://quietsense.org/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "ChatGPT for nonprofits: what it's good at and where it falls short", "description": "An honest look at where ChatGPT helps a small nonprofit team, where it causes problems, which plan to use, and prompts that work better than the generic ones.", "url": "https://quietsense.org/guides/chatgpt-for-nonprofits.html", "mainEntityOfPage": "https://quietsense.org/guides/chatgpt-for-nonprofits.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "ChatGPT for nonprofits: what it's good at and where it falls short", "item": "https://quietsense.org/guides/chatgpt-for-nonprofits.html"}]}]}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Quietsense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#291c36"/><circle cx="13" cy="16" r="6" fill="none" stroke="#f3eef6" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#6cc596"/></svg>
+      Quietsense
+    </a>
+    <ul>
+      <li><a href="/what-it-does.html">What it does</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/guides/" aria-current="page">Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+    <a class="btn sm" href="/#join">Try it free</a>
+  </div>
+</header>
+
+<main>
+<article class="guide">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> AI basics</p>
+    <h1>ChatGPT for nonprofits: what it&#x27;s good at and where it falls short</h1>
+    <p class="dek">An honest look at where ChatGPT helps a small nonprofit team, where it causes problems, which plan to use, and prompts that work better than the generic ones.</p>
+    <div class="prose">
+<p>ChatGPT is the AI tool most nonprofit staff tried first, and for many it's still the only one they use. It's very good at some jobs and poor at others. Knowing which is which saves time and avoids the mistakes that end up in front of donors or funders.</p>
+<h2>Where ChatGPT helps</h2>
+<h3>Getting past the blank page</h3>
+<p>Appeal letters, thank-you notes, event descriptions, volunteer recruitment posts, board meeting agendas, job descriptions. ChatGPT produces a reasonable first draft in seconds. The draft is rarely good enough to send, but editing is faster than writing from nothing.</p>
+<p>What makes the difference is context. Compare:</p>
+<blockquote>
+<p>Write a thank-you letter to a donor.</p>
+</blockquote>
+<p>with:</p>
+<blockquote>
+<p>Write a 150-word thank-you letter from the executive director of a small food pantry in Dayton, Ohio, to a first-time donor who gave $75 during our November food drive. Mention that $75 provides about 60 meals. Warm but plain, no clichés like "make a difference" or "heartfelt gratitude." Sign off with just the ED's first name.</p>
+</blockquote>
+<p>The second one gets you a letter you can actually use with light edits.</p>
+<h3>Summarizing and explaining</h3>
+<p>Paste in a long RFP, a new regulation, or a funder's strategy document and ask specific questions: "What are the eligibility requirements?" "What does this foundation say it won't fund?" "Summarize the reporting requirements in a checklist." It's fast and usually accurate on documents you give it. Check anything important against the original.</p>
+<h3>Rewriting for a different audience</h3>
+<p>Turn a program report into a donor newsletter paragraph. Turn a board memo into a two-line social post. Simplify a dense paragraph to a sixth-grade reading level for a flyer. ChatGPT does this kind of rewriting well.</p>
+<h3>Spreadsheet help</h3>
+<p>Ask it to write the Excel formula you need ("count unique donor IDs in column A where column C is 2025") or explain one someone else wrote. This is one of the most underrated uses, and it doesn't involve uploading any data.</p>
+<h3>Brainstorming</h3>
+<p>Event names, campaign themes, survey questions, ways to thank volunteers. Ask for 20 ideas, expect 3 good ones.</p>
+<h2>Where it falls short</h2>
+<h3>Facts it wasn't given</h3>
+<p>ChatGPT can state statistics, research findings and quotes that sound right and aren't. If you ask "What percentage of children in Ohio experience food insecurity?" verify the answer against the original source (in this case, Feeding America or USDA data) before using it anywhere. This is the mistake most likely to embarrass you in a grant application.</p>
+<h3>Your organization's specifics</h3>
+<p>It doesn't know your programs, history, donors or voice unless you tell it. Projects and custom instructions help: you can save a description of your organization and writing style so you don't paste it every time.</p>
+<h3>Generic writing</h3>
+<p>Left to itself, it writes in a recognizable style: "make a meaningful impact," "together we can," "we are thrilled to announce." Donors and program officers increasingly recognize this. Ask for plain language, give examples of your own writing, and edit hard.</p>
+<h3>Analysis of your data</h3>
+<p>ChatGPT can analyze spreadsheets you upload, and it's improved a lot. But two problems remain for nonprofits. First, privacy: uploading donor or client records sends them to OpenAI's servers. Second, confidence: it sometimes reports counts and percentages it didn't calculate correctly, and the answer looks the same whether it's right or wrong. Ask it to show the steps, and check key numbers yourself.</p>
+<h2>Which plan to use</h2>
+<table>
+<thead>
+<tr>
+<th>Plan</th>
+<th>Who it suits</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Free</td>
+<td>Trying it out</td>
+<td>Conversations may be used for training unless you turn that off. Usage limits.</td>
+</tr>
+<tr>
+<td>Plus</td>
+<td>One person, personal use</td>
+<td>Same training default as Free. Account belongs to the person, not the organization.</td>
+</tr>
+<tr>
+<td>Business (formerly Team)</td>
+<td>Organizations</td>
+<td>Not used for training by default; admin controls; shared projects.</td>
+</tr>
+<tr>
+<td>Enterprise</td>
+<td>Larger organizations</td>
+<td>Adds security, retention controls and compliance features.</td>
+</tr>
+</tbody>
+</table>
+<p>For any organization using ChatGPT regularly, a Business plan is worth it. OpenAI offers nonprofit pricing through its <a href="https://help.openai.com/en/articles/9359041-chatgpt-for-nonprofits">OpenAI for Nonprofits</a> program, verified through Goodstack. At the time of writing that's $8 per user per month for Business billed annually, with larger discounts available on Enterprise. Check the page for current terms.</p>
+<p>On a personal plan, at minimum turn off "Improve the model for everyone" under Settings, Data Controls.</p>
+<h2>What not to put into ChatGPT</h2>
+<p>Even on a Business plan, think before uploading:</p>
+<ul>
+<li>Donor lists with names, addresses and gift histories (remove names, or use a tool that keeps the data on your computer)</li>
+<li>Anything about clients, patients, students or program participants</li>
+<li>Case notes, intake forms, incident reports</li>
+<li>Staff HR matters</li>
+</ul>
+<p>Your privacy policy and funder agreements may say more than OpenAI's settings do. We cover this in detail in <a href="/guides/donor-data-in-chatgpt.html">Is it safe to put donor data into ChatGPT?</a></p>
+<h2>ChatGPT or something else?</h2>
+<p>ChatGPT isn't the only option. Claude, from Anthropic, has a similar nonprofit discount and is often preferred for longer documents and a less salesy writing style. Gemini comes free with Google Workspace for Nonprofits, and Copilot Chat is included with many Microsoft 365 accounts. For most small organizations, the right choice is whichever one your team will actually use, on an organization account, with a short policy about what goes in.</p>
+<p>For questions about your own donor, program and survey records, where the privacy stakes are highest, a tool that runs on your own computer avoids the upload question entirely. That's the gap Quietsense was built for.</p>
+    </div>
+    <aside class="guide-cta">
+      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <a class="btn sm" href="/#join">Try it free</a>
+    </aside>
+    <nav class="related" aria-label="Related guides">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/donor-data-in-chatgpt.html">Is it safe to put donor data into ChatGPT?</a></li><li><a href="/guides/donor-data-in-claude.html">Is it safe to put donor data into Claude?</a></li><li><a href="/guides/ai-for-small-nonprofits.html">AI for small nonprofits: a practical starting guide</a></li></ul>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f3eef6"/><circle cx="13" cy="16" r="6" fill="none" stroke="#291c36" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#2f7d55"/></svg>Quietsense</a>
+        <p style="max-width:36ch">A private AI assistant for the social sector, made by the team behind <a href="https://compass.karmahq.org" rel="noopener" style="text-decoration:underline">Karma</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="/what-it-does.html">What it does</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#join">Try it free</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+  </div>
+</footer>
+<script>
+/* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
+(function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
+</script>
+</body>
+</html>

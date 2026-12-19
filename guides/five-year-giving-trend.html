@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading a five-year giving trend without a data analyst · Quietsense</title>
+<meta name="description" content="How to build a simple five-year view of your nonprofit&#x27;s giving, which lines to put on it, how to spot what&#x27;s really changing, and what to tell your board.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23291c36'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23f3eef6' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='3' fill='%236cc596'/%3E%3C/svg%3E">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https://us.i.posthog.com",persistence:"memory",disable_session_recording:true,person_profiles:"identified_only",loaded:function(ph){ph.register({site:"quietsense"})}});
+</script>
+<link rel="canonical" href="https://quietsense.org/guides/five-year-giving-trend.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietsense">
+<meta property="og:title" content="Reading a five-year giving trend without a data analyst · Quietsense">
+<meta property="og:description" content="How to build a simple five-year view of your nonprofit&#x27;s giving, which lines to put on it, how to spot what&#x27;s really changing, and what to tell your board.">
+<meta property="og:url" content="https://quietsense.org/guides/five-year-giving-trend.html">
+<meta property="og:image" content="https://quietsense.org/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Reading a five-year giving trend without a data analyst", "description": "How to build a simple five-year view of your nonprofit's giving, which lines to put on it, how to spot what's really changing, and what to tell your board.", "url": "https://quietsense.org/guides/five-year-giving-trend.html", "mainEntityOfPage": "https://quietsense.org/guides/five-year-giving-trend.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Reading a five-year giving trend without a data analyst", "item": "https://quietsense.org/guides/five-year-giving-trend.html"}]}]}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Quietsense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#291c36"/><circle cx="13" cy="16" r="6" fill="none" stroke="#f3eef6" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#6cc596"/></svg>
+      Quietsense
+    </a>
+    <ul>
+      <li><a href="/what-it-does.html">What it does</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/guides/" aria-current="page">Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+    <a class="btn sm" href="/#join">Try it free</a>
+  </div>
+</header>
+
+<main>
+<article class="guide">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Donor analysis</p>
+    <h1>Reading a five-year giving trend without a data analyst</h1>
+    <p class="dek">How to build a simple five-year view of your nonprofit&#x27;s giving, which lines to put on it, how to spot what&#x27;s really changing, and what to tell your board.</p>
+    <div class="prose">
+<p>A single year's results are noisy. A bequest, a viral moment, a canceled gala, a big grant recorded as a donation: any of them can make one year look much better or worse than it really was. A five-year view smooths that out and shows the direction you're actually heading.</p>
+<p>You don't need a data analyst or a dashboard tool. One table and one or two charts from a gift export will do.</p>
+<h2>Step 1: Build the table</h2>
+<p>From a gift export covering five full years, make a pivot table with year in columns and these rows:</p>
+<ul>
+<li>Total raised</li>
+<li>Number of donors (unique donor IDs)</li>
+<li>Number of gifts</li>
+<li>Median gift per donor</li>
+<li>New donors</li>
+<li>Retained donors (gave this year and last year)</li>
+<li>Retention rate</li>
+<li>Monthly donors at year end</li>
+</ul>
+<p>Use the same fiscal year boundaries and the same rules about what counts as a gift for every year.</p>
+<p>A worked example for a small environmental nonprofit:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>2022</th>
+<th>2023</th>
+<th>2024</th>
+<th>2025</th>
+<th>2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total raised</td>
+<td>$281,000</td>
+<td>$318,000</td>
+<td>$296,000</td>
+<td>$342,000</td>
+<td>$351,000</td>
+</tr>
+<tr>
+<td>Donors</td>
+<td>1,820</td>
+<td>1,760</td>
+<td>1,640</td>
+<td>1,590</td>
+<td>1,520</td>
+</tr>
+<tr>
+<td>Median gift per donor</td>
+<td>$60</td>
+<td>$65</td>
+<td>$70</td>
+<td>$75</td>
+<td>$80</td>
+</tr>
+<tr>
+<td>New donors</td>
+<td>610</td>
+<td>540</td>
+<td>470</td>
+<td>480</td>
+<td>430</td>
+</tr>
+<tr>
+<td>Retention</td>
+<td>41%</td>
+<td>42%</td>
+<td>43%</td>
+<td>45%</td>
+<td>46%</td>
+</tr>
+<tr>
+<td>Monthly donors (year end)</td>
+<td>92</td>
+<td>108</td>
+<td>121</td>
+<td>140</td>
+<td>164</td>
+</tr>
+<tr>
+<td>Gifts of $5,000+</td>
+<td>6</td>
+<td>9</td>
+<td>7</td>
+<td>11</td>
+<td>12</td>
+</tr>
+</tbody>
+</table>
+<h2>Step 2: Strip out the one-offs</h2>
+<p>Look for single gifts that distort a year: bequests, unusual major gifts, emergency appeal spikes. Add a line for "total excluding gifts over $25,000" (or whatever threshold makes sense). If 2023's jump was one $30,000 bequest, the board should see that.</p>
+<h2>Step 3: Read it</h2>
+<p>The questions to ask:</p>
+<p><strong>Is revenue growing faster or slower than the donor count?</strong> In the example, revenue is up 25% over five years while donors are down 16%. More money from fewer people. That's a sector-wide pattern, and it's a real risk: the organization is increasingly dependent on fewer, larger donors.</p>
+<p><strong>Is the base being replaced?</strong> New donors dropped from 610 to 430 a year. Retention is improving, which is good, but not fast enough to offset fewer new donors coming in.</p>
+<p><strong>What's carrying growth?</strong> Gifts of $5,000+ doubled, monthly donors nearly doubled, and the median gift rose steadily. Those are three genuine strengths, and they point at where the growth is coming from.</p>
+<p><strong>What would happen if the trend continued?</strong> At this rate, the donor count falls below 1,400 within two years. Revenue might hold if large gifts keep rising, but losing two or three major donors would hurt badly.</p>
+<h2>Step 4: Chart only what matters</h2>
+<p>Two charts usually tell the story:</p>
+<ol>
+<li><strong>Total raised and number of donors on the same chart</strong> (revenue as bars, donors as a line on a second axis, or two small charts side by side). The diverging lines make the "more from fewer" pattern obvious.</li>
+<li><strong>New vs retained donors each year</strong> as stacked bars. Shows whether the base is being replaced.</li>
+</ol>
+<p>Keep charts simple: no 3D, no more than two or three series, clear labels with the actual numbers.</p>
+<h2>Step 5: Write three sentences for the board</h2>
+<blockquote>
+<p>Over five years, giving has grown 25% while the number of donors has fallen 16%. Growth has come from larger gifts and monthly donors: gifts of $5,000 or more doubled, and monthly donors nearly doubled. We're bringing in fewer new donors each year, and that's the trend we most need to reverse.</p>
+</blockquote>
+<p>Then propose one or two actions: an acquisition push, a referral program, a renewed focus on first-time donor retention.</p>
+<h2>Common pitfalls</h2>
+<ul>
+<li><strong>Comparing a partial current year</strong> to full past years. Use completed years, or compare year-to-date against the same date in past years.</li>
+<li><strong>Changes in how gifts were recorded.</strong> If you switched CRMs in 2024 and event tickets started being recorded as gifts, the trend will show a false jump. Note it.</li>
+<li><strong>Duplicates</strong> inflating donor counts in earlier years and deflating them after a cleanup. Clean the whole history at once.</li>
+<li><strong>Inflation.</strong> Over five years, a flat revenue line is a real-terms decline. Worth a footnote.</li>
+</ul>
+<h2>Faster ways</h2>
+<p>Once the pivot is built, you can update it each year by adding the new year's export. Or ask in plain English: Quietsense can answer "How has giving changed over the last five years?" from your export on your own computer, with a chart and a note when the current year isn't finished yet, and follow-ups like "and the number of donors each year?"</p>
+    </div>
+    <aside class="guide-cta">
+      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <a class="btn sm" href="/#join">Try it free</a>
+    </aside>
+    <nav class="related" aria-label="Related guides">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/lybunt-and-sybunt.html">What LYBUNT and SYBUNT mean, and how to find them in your list</a></li><li><a href="/guides/donor-retention-rate.html">How to calculate donor retention rate, with a worked example</a></li><li><a href="/guides/rfm-analysis-for-nonprofits.html">RFM analysis for nonprofits, step by step</a></li></ul>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f3eef6"/><circle cx="13" cy="16" r="6" fill="none" stroke="#291c36" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#2f7d55"/></svg>Quietsense</a>
+        <p style="max-width:36ch">A private AI assistant for the social sector, made by the team behind <a href="https://compass.karmahq.org" rel="noopener" style="text-decoration:underline">Karma</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="/what-it-does.html">What it does</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#join">Try it free</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+  </div>
+</footer>
+<script>
+/* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
+(function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
+</script>
+</body>
+</html>

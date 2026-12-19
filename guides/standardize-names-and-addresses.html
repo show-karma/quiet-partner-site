@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Standardizing names, addresses and salutations in a donor list · Quietsense</title>
+<meta name="description" content="Simple conventions for names, households, addresses and salutations that make a donor list easier to mail, merge and report on, plus spreadsheet fixes for each.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23291c36'/%3E%3Ccircle cx='13' cy='16' r='6' fill='none' stroke='%23f3eef6' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='16' r='3' fill='%236cc596'/%3E%3C/svg%3E">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https://us.i.posthog.com",persistence:"memory",disable_session_recording:true,person_profiles:"identified_only",loaded:function(ph){ph.register({site:"quietsense"})}});
+</script>
+<link rel="canonical" href="https://quietsense.org/guides/standardize-names-and-addresses.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietsense">
+<meta property="og:title" content="Standardizing names, addresses and salutations in a donor list · Quietsense">
+<meta property="og:description" content="Simple conventions for names, households, addresses and salutations that make a donor list easier to mail, merge and report on, plus spreadsheet fixes for each.">
+<meta property="og:url" content="https://quietsense.org/guides/standardize-names-and-addresses.html">
+<meta property="og:image" content="https://quietsense.org/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Standardizing names, addresses and salutations in a donor list", "description": "Simple conventions for names, households, addresses and salutations that make a donor list easier to mail, merge and report on, plus spreadsheet fixes for each.", "url": "https://quietsense.org/guides/standardize-names-and-addresses.html", "mainEntityOfPage": "https://quietsense.org/guides/standardize-names-and-addresses.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Standardizing names, addresses and salutations in a donor list", "item": "https://quietsense.org/guides/standardize-names-and-addresses.html"}]}]}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Quietsense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#291c36"/><circle cx="13" cy="16" r="6" fill="none" stroke="#f3eef6" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#6cc596"/></svg>
+      Quietsense
+    </a>
+    <ul>
+      <li><a href="/what-it-does.html">What it does</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/guides/" aria-current="page">Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+    <a class="btn sm" href="/#join">Try it free</a>
+  </div>
+</header>
+
+<main>
+<article class="guide">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Data cleanup</p>
+    <h1>Standardizing names, addresses and salutations in a donor list</h1>
+    <p class="dek">Simple conventions for names, households, addresses and salutations that make a donor list easier to mail, merge and report on, plus spreadsheet fixes for each.</p>
+    <div class="prose">
+<p>Most donor databases don't have a data problem so much as a conventions problem. Five people have entered records over ten years, each with their own habits. One types "St.", another "Street." One puts the spouse in the first name field, another in a separate field. Nothing is exactly wrong, but nothing lines up, and every mailing becomes a cleanup project.</p>
+<p>This guide covers simple conventions that fix most of it, and how to bring an existing list into line.</p>
+<h2>Agree on the conventions first</h2>
+<p>Write down a short data entry guide. One page is enough. Here's a starting point most small organizations can adopt.</p>
+<h3>Names</h3>
+<ul>
+<li><strong>First name field:</strong> the legal or preferred first name, one person only. "Robert," not "Bob and Linda."</li>
+<li><strong>Nickname or preferred name:</strong> a separate field if your CRM has one. This is what goes in "Dear ___."</li>
+<li><strong>Last name:</strong> as the person writes it, including particles like "van der" or "de la." Respect capitalization: McDonald, DeShawn, MacKenzie.</li>
+<li><strong>Titles and suffixes:</strong> separate fields (Dr., Rev., Jr., III), not stuffed into the name.</li>
+<li><strong>Organizations:</strong> a separate organization record or field, not entered as a person's last name.</li>
+</ul>
+<h3>Households</h3>
+<p>Most CRMs have a way to link two people as a household and set a joint addressee ("Robert and Linda Chen") and joint salutation ("Robert and Linda"). Use it. Typing "Robert and Linda" into a first name field breaks duplicate matching, mail merges and gender-neutral salutations.</p>
+<h3>Addresses</h3>
+<p>Follow USPS standards for US addresses. The short version:</p>
+<ul>
+<li>Abbreviate street types the USPS way: ST, AVE, RD, BLVD, DR, LN, CT. Mixed case is fine ("123 Oak St").</li>
+<li>Apartment or unit on the same line as the street, after it: "450 Main St Apt 3B."</li>
+<li>Two-letter state codes.</li>
+<li>ZIP codes stored as text, so leading zeros survive.</li>
+<li>No punctuation except the hyphen in ZIP+4.</li>
+</ul>
+<h3>Salutations</h3>
+<p>Decide on a default (first name for most organizations, "Dr. Lastname" for those who prefer it) and record exceptions. A donor who has asked to be called "Mrs. Patterson" should never get "Dear Eleanor."</p>
+<h2>Fixing an existing list</h2>
+<p>Work on a copy of the export. Make the changes in your CRM afterward, or they'll be back in the next export.</p>
+<h3>Street types</h3>
+<p>Plain Find and Replace is risky here: replacing "Street" with "St" everywhere turns "Streeter Ave" into "Ster Ave." A safer formula for the most common cases:</p>
+<p><code>=TRIM(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(" "&amp;A2&amp;" "," Street "," St ")," Avenue "," Ave ")," Road "," Rd "))</code></p>
+<p>The spaces around each word mean "Streeter" is left alone. Extend the pattern for Drive, Lane, Court and Boulevard. Check the results before pasting over the original.</p>
+<h3>Apartment numbers in their own column</h3>
+<p>If some records have the unit in Address 2 and some in Address 1, decide on one and combine: <code>=TRIM(B2&amp;" "&amp;C2)</code> where B is the street and C the unit. Check a sample, because Address 2 sometimes holds "c/o" lines or company names.</p>
+<h3>Capitalization</h3>
+<p><code>=PROPER(A2)</code> for names and street addresses, then fix the exceptions it creates: Mc and Mac names, "Po Box" (should be "PO Box"), Roman numerals in suffixes ("Iii" should be "III"), and directionals ("Ne" should be "NE").</p>
+<h3>States</h3>
+<p>Spelled-out states and odd abbreviations ("Calif.", "Penn") can be mapped with a small lookup table: one column of what you have, one of the two-letter code, and <code>=XLOOKUP(E2, States!A:A, States!B:B, E2)</code>.</p>
+<h3>Salutations from combined names</h3>
+<p>Records with "John and Mary Smith" in the name field need a person to look at them. Flag them:</p>
+<p><code>=OR(ISNUMBER(SEARCH(" and ",B2)),ISNUMBER(SEARCH("&amp;",B2)))</code></p>
+<p>and fix them in the CRM by creating a household. It's slow, but it only needs doing once.</p>
+<h2>A worked example</h2>
+<p>A historical society cleans its 4,200-record mailing list before the annual appeal:</p>
+<table>
+<thead>
+<tr>
+<th>Fix</th>
+<th>Records changed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Street types standardized</td>
+<td>1,610</td>
+</tr>
+<tr>
+<td>All-caps or all-lowercase names</td>
+<td>388</td>
+</tr>
+<tr>
+<td>ZIP codes with lost leading zero</td>
+<td>0 (they're in Oregon)</td>
+</tr>
+<tr>
+<td>State names spelled out</td>
+<td>92</td>
+</tr>
+<tr>
+<td>Combined couple names flagged for review</td>
+<td>214</td>
+</tr>
+<tr>
+<td>Apartment numbers moved to the street line</td>
+<td>156</td>
+</tr>
+</tbody>
+</table>
+<p>None of these changes would have stopped mail from arriving. But after cleanup, the duplicate check found 63 more matches than before, because "45 Elm Street" and "45 Elm St" finally looked the same. That's 63 fewer duplicate appeals and 63 donors whose giving history is now in one place.</p>
+<h2>Let the mail house do the heavy lifting</h2>
+<p>For any sizeable mailing, your mail house or printer will run addresses through CASS certification (USPS address standardization) and NCOA (National Change of Address). That catches moves, bad ZIP codes and undeliverable addresses far better than spreadsheet work. Ask them to return the corrected file and a list of changes, and update your CRM from it.</p>
+<p>Quietsense handles much of this automatically on your own computer: it flags all-caps names, ZIP codes missing zeros, filler values and likely duplicates, and lets you approve each change. The list of approved changes can be saved so you can make the same fixes in your CRM.</p>
+    </div>
+    <aside class="guide-cta">
+      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <a class="btn sm" href="/#join">Try it free</a>
+    </aside>
+    <nav class="related" aria-label="Related guides">
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/find-duplicate-donors.html">How to find and merge duplicate donors</a></li><li><a href="/guides/cleaning-a-donor-spreadsheet.html">Cleaning a donor spreadsheet: the common mistakes and how to fix them</a></li><li><a href="/guides/combine-donor-exports.html">Combining donor exports from your CRM, payment processor and spreadsheets</a></li></ul>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f3eef6"/><circle cx="13" cy="16" r="6" fill="none" stroke="#291c36" stroke-width="2.5"/><circle cx="21" cy="16" r="3" fill="#2f7d55"/></svg>Quietsense</a>
+        <p style="max-width:36ch">A private AI assistant for the social sector, made by the team behind <a href="https://compass.karmahq.org" rel="noopener" style="text-decoration:underline">Karma</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="/what-it-does.html">What it does</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/guides/">Guides</a></li><li><a href="/#join">Try it free</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+  </div>
+</footer>
+<script>
+/* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
+(function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
+</script>
+</body>
+</html>
