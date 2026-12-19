@@ -1,0 +1,21 @@
+# Quietsense
+
+> Quietsense is a private AI assistant for nonprofits and others in the social sector. It's a desktop app for Windows and Mac. Staff ask questions about donor, program and survey data in plain English, and the AI model runs on their own computer, so the data is never uploaded. Free one-week trial; sign up on the home page to get a download link by email.
+
+Key facts:
+- Runs fully on the user's computer; works offline after setup. It only goes online for license checks and updates, and those never include the user's data.
+- Does today: donor analysis (retention, lapsed donors/LYBUNT, giving trends, campaign and fund totals), donor list cleanup (duplicates, typos, formatting, with approval and undo), and survey analysis (percentages by group, Net Promoter Score, comments word for word).
+- Reads CSV or Excel exports from any CRM, spreadsheet or survey tool, e.g. Little Green Light, Bloomerang, Google Forms, SurveyMonkey, Typeform, Qualtrics, Microsoft Forms.
+- Needs a Windows PC or Mac with 8 GB of memory or more (12 GB+ uses a larger model) and a 2.5 to 5 GB one-time model download.
+- Made by the team behind Karma (https://compass.karmahq.org).
+
+## Pages
+
+- [Home](https://quietsense.org/): what Quietsense is, real app screenshots, example questions, FAQ, and the free-trial signup form
+- [What it does](https://quietsense.org/what-it-does.html): features in detail and system requirements
+- [Privacy](https://quietsense.org/privacy.html): where data lives, exactly what the app sends over the internet, and how it compares with ChatGPT
+- [About](https://quietsense.org/about.html): who builds Quietsense and why
+
+## Optional
+
+- [Full site text](https://quietsense.org/llms-full.txt): all page content in one plain-text file

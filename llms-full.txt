@@ -1,0 +1,131 @@
+# Quietsense: full site text
+
+Source: https://quietsense.org
+
+
+---
+Page: https://quietsense.org/
+
+# Ask your donor and survey data questions. Nothing gets uploaded.
+Ask about your donors, programs and survey results in plain English, and get answers in seconds. Quietsense is a desktop app, and the AI runs on your computer, not on a server.
+Free for a week. Runs on Windows and Mac. Works with the Wi-Fi off.
+If you get stuck installing it, reply to the email and we'll set it up with you on a call.
+A real answer from the app, on an ordinary laptop. The food bank and its donors are made up.
+## Who it's for
+Small nonprofits usually have years of donor and program data, and nobody whose job is to analyze it.
+- Development directors: Who stopped giving? Who gave more? How did the spring appeal do against last year's?
+- Program managers: What share of families rated the program 4 or 5? What did people write in the comments?
+- Executive directors: Help with the numbers when your policy says donor records can't go into ChatGPT.
+## The real app, not a mock-up
+Every screenshot here is Quietsense running on an ordinary computer and answering with its own model. Only the organization and its records are invented.
+Giving over time. "How has giving changed over the years?" comes back with totals, a chart, and a note that this year isn't over yet.
+Cleaning up a donor list. Duplicates and typos found across every record, changed only when you approve.
+Survey results. Percentages are out of the people who answered, for the group you asked about.
+## Questions people ask it
+Bring the exports you already have: a donor list from Little Green Light, Bloomerang or a spreadsheet, a survey from Google Forms or SurveyMonkey. You don't need to reformat them first.
+- How did donor retention change from 2023 to 2024? (Donors)
+- Which donors gave to the gala but never to the year-end appeal? (Donors)
+- Do we have the same person in here twice? (Data cleanup)
+- What share of parents at the Eastside site rated tutoring 4 or 5? (Surveys)
+- Show me every comment that mentions transportation. (Surveys)
+## Your data stays where it is
+Quietsense is an app you install. The AI model comes with it and runs on your computer.
+The AI runs on your computer
+Your donor and program data is never uploaded, to us or anyone else.
+It works with the Wi-Fi off
+Once it's set up, questions keep working offline.
+Every connection is logged
+It goes online only to confirm your license and check for updates, and says so.
+Read exactly what is and isn't sent
+The privacy log, open in the app. Imports and questions: "Nothing" left this device.
+Free trial
+## How the free week works
+You can use Quietsense free for a week on your own data. Here's how it works.
+- Get the download link: Enter your name and email below and the link to download Quietsense lands in your inbox.
+- Install it and bring a file: It runs on a Windows PC or a Mac. Open a donor export or survey file you already have and start asking questions.
+- Ask us anything: Stuck, or not sure an answer is right? Reply to the email and you'll hear back from the people who built it. We're happy to get on a call.
+- Tell us what's missing: If it got something wrong or can't do what you need, let us know. What people tell us decides what we build next.
+## Questions
+### Can nonprofits put donor data into ChatGPT?
+It depends on your organization's policies and what your donors agreed to. ChatGPT runs on OpenAI's servers, so using it means uploading the data. Many nonprofits' boards, funders or privacy policies don't allow that. Quietsense runs the AI on your own computer, so the data isn't uploaded anywhere.
+### Does Quietsense need an internet connection?
+Only for setup, license checks and updates. Once it's installed, you can ask questions with the Wi-Fi off.
+### What computer do I need?
+A Windows PC or a Mac with 8 GB of memory or more. With 12 GB or more it uses a larger, more accurate model. The AI model is a one-time download of 2.5 to 5 GB.
+### Which files can it read?
+CSV or Excel exports from any CRM, spreadsheet or survey tool, including Little Green Light, Bloomerang, Google Forms and SurveyMonkey. You don't need to reformat them first.
+### How does the free trial work?
+Enter your name and email on this page and we'll send you a download link. You can use Quietsense free for a week on your own data.
+## Try Quietsense free for a week
+Enter your name and email and we'll send you the download link. We won't add you to a mailing list.
+Works on Windows PCs and Macs.
+
+---
+Page: https://quietsense.org/what-it-does.html
+
+# What Quietsense does today
+Right now it does three things: answers questions about your donors, cleans up donor lists, and analyzes survey responses.
+## Answers about your donors
+Import a donor and gift export from your CRM or a spreadsheet, in whatever layout it comes in. Mixed date formats, title rows and odd amount columns are all handled. Then ask in your own words.
+- Who stopped giving, who gave more, who gave for the first time
+- Retention, average gift and totals by year, fund, campaign or appeal
+- Follow-ups like "and just for the gala?" or "by month"
+- Answers you can export to a spreadsheet for your board packet
+Every answer is checked before you see it. If a question can't be answered from your data, it tells you so instead of guessing.
+## Cleaner donor lists
+Most donor lists have been typed into by many hands over many years. Quietsense reads every record, tells you what it found, and changes only what you approve.
+- Finds likely duplicates (Bob and Robert at the same address) and lets you merge them one set at a time
+- Fixes names typed in all capitals, emails like "gmial.com", ZIP codes that lost their first zero, and filler like "N/A"
+- Never merges a couple who share an address, and never changes a gift
+- Every change can be undone, and you can save the list of changes to make in your CRM too
+## Survey analysis
+Bring in responses from Google Forms, SurveyMonkey, Typeform, Qualtrics, Microsoft Forms or a spreadsheet. Every question and every response is kept, and you can ask questions about them in plain English.
+- Percentages of the people who answered each question, for any group you name
+- Net Promoter Score worked out from a "would you recommend" question
+- Comments shown word for word, not summarized
+## What comes next
+We want it to help with more than fundraising. Program records, case notes and grant reporting are next on the list. Which one comes first depends on what people ask for.
+## What you need
+ComputerA Windows PC or a Mac.
+Memory8 GB or more. With 12 GB or more it uses a larger, more accurate model.
+Disk spaceA one-time download of 2.5 to 5 GB for the AI model, depending on your computer.
+InternetOnly for setup, license checks and updates. Questions work offline.
+Your dataCSV or Excel exports from any CRM, spreadsheet or survey tool.
+
+---
+Page: https://quietsense.org/privacy.html
+
+# Privacy
+Your donors trusted you with their information. When you use Quietsense, that information stays on your computer. This page explains what the app does send over the internet, and why.
+## Where your data lives
+Everything you import is stored in a folder on your own computer. The AI model that answers your questions is a file on that same computer, and it runs there. When you ask a question, the question, your data and the answer never leave the machine.
+We don't have a copy of your data, and we have no way to access it.
+## What the app sends over the internet
+Only two things, and neither includes your data. When the app starts and every few hours while it's open, it confirms your license with us. That check contains:
+- Your license key
+- A code that identifies this computer, and the computer's name
+- The version of the app
+It also checks whether a newer version is available, sending only the app version. Updates install when you choose. Neither check ever contains names, emails, gifts, survey answers, your questions or the answers.
+You can check this yourself. The app keeps a privacy log you can open at any time. It lists every task, where it ran, and exactly what left the computer.
+## If you're offline or your plan ends
+The app keeps working for seven days without an internet connection. If your license can't be confirmed after that, or your plan ends, nothing is locked or deleted. Your data and past answers stay open and you can export them. Only new questions and new imports pause.
+## Why not just use ChatGPT?
+Tools like ChatGPT and Claude run on the provider's servers. To ask about your donor list, you have to upload it. Many boards, funders and privacy policies don't allow that, and many donors wouldn't expect it.
+Quietsense uses a smaller model than those services, so it's less capable at open-ended writing. For questions about your own records it works well, and the data never leaves your computer.
+
+---
+Page: https://quietsense.org/about.html
+
+# Hi, I'm Mahesh.
+I'm building Quietsense, and I'll be the person you talk to when you try it.
+Find me on LinkedIn
+## Why I'm making this
+At Karma, my team and I build software for nonprofits, funders and grant programs. We keep meeting small teams with years of data and no one with time to analyze it. They can't afford a consultant, and many aren't allowed to upload donor records to an AI service.
+AI models are now small enough to run well on an ordinary office computer. So a small organization can now get help with its data without sending that data anywhere. Quietsense is an app that makes that easy to set up.
+## What I'll do when you try it
+- Send you the download link, and read every reply myself
+- Get on a call to install it with you if you'd like, and stay until it's answering questions on your data
+- Answer your questions directly, whenever they come up
+- Check in during your free week, listen to what isn't working, and fix it
+## Who's behind it
+Quietsense is made by the team behind Karma. You can reach me at mahesh@karmahq.org.
