@@ -105,4 +105,4 @@ Without removing duplicates, the museum would have overstated giving by more tha
 - Retire old donation buttons (that PayPal button on a page nobody remembers).
 - Enter major gifts in the CRM, not a side spreadsheet.
 
-Quietsense can import several exports in whatever layout they come in, line up the columns, and answer questions across all of them on your own computer, so you can check the combined totals without sending the files anywhere.
+Quietsense imports exports in whatever layout they come in (title rows, mixed date formats, odd amount columns) and answers questions about them on your own computer, so you can check totals without sending the files anywhere.
