@@ -36,6 +36,10 @@
     }
   });
 
+  /* Newer gtag also writes _ga_<id> through the Cookie Store API, which the shim above
+     can't see. Hiding it makes gtag fall back to document.cookie. Nothing else here uses it. */
+  try { Object.defineProperty(window, "cookieStore", { value: undefined, configurable: true }); } catch (_) {}
+
   window.dataLayer = window.dataLayer || [];
   function gtag() { dataLayer.push(arguments); }
   window.gtag = gtag;
