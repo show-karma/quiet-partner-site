@@ -4,7 +4,7 @@
    - Google signals and ad personalization are off.
    Paste the GA4 Measurement ID below (Admin > Data streams > Web). Empty means GA stays off. */
 (function () {
-  var GA_ID = "";
+  var GA_ID = "G-DXWCS3XXNY";
   if (!/^G-[A-Z0-9]+$/.test(GA_ID)) return;
 
   var cid;
