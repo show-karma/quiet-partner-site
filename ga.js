@@ -1,26 +1,46 @@
-/* Google Analytics 4 for quietsense.org, set up to store nothing on the visitor's device.
-   - client_storage "none": GA sets no cookies.
-   - The visitor ID lives in memory/sessionStorage for this tab only, so one visit reads as one user.
-   - Google signals and ad personalization are off.
-   Paste the GA4 Measurement ID below (Admin > Data streams > Web). Empty means GA stays off. */
+/* Google Analytics 4 for quietsense.org, set up so GA stores no cookies.
+   gtag ignores "no cookies" settings, so GA's own cookies (_ga, _ga_<id>) are caught
+   before they reach the browser and kept in sessionStorage for this tab only.
+   Closing the tab forgets the visitor. Other cookies pass through untouched.
+   Google signals and ad personalization are off. Empty GA_ID means GA stays off. */
 (function () {
   var GA_ID = "G-DXWCS3XXNY";
   if (!/^G-[A-Z0-9]+$/.test(GA_ID)) return;
 
-  var cid;
-  try { cid = sessionStorage.getItem("qs_cid"); } catch (_) {}
-  if (!cid) {
-    cid = Math.floor(Math.random() * 2147483647) + "." + Math.floor(Date.now() / 1000);
-    try { sessionStorage.setItem("qs_cid", cid); } catch (_) {}
-  }
+  var KEY = "qs_ga_jar";
+  var native = Object.getOwnPropertyDescriptor(Document.prototype, "cookie");
+  if (!native || !native.configurable) return;
+  var jar = {};
+  try { jar = JSON.parse(sessionStorage.getItem(KEY) || "{}") || {}; } catch (_) { jar = {}; }
+  function save() { try { sessionStorage.setItem(KEY, JSON.stringify(jar)); } catch (_) {} }
+  function isGA(name) { return name === "_ga" || name.indexOf("_ga_") === 0 || name === "_gid" || name.indexOf("_gat") === 0; }
+
+  Object.defineProperty(document, "cookie", {
+    configurable: true,
+    get: function () {
+      var real = native.get.call(document);
+      var mine = Object.keys(jar).map(function (k) { return k + "=" + jar[k]; }).join("; ");
+      return real && mine ? real + "; " + mine : real || mine;
+    },
+    set: function (v) {
+      var first = String(v).split(";")[0];
+      var eq = first.indexOf("=");
+      var name = (eq < 0 ? first : first.slice(0, eq)).trim();
+      if (!isGA(name)) return native.set.call(document, v);
+      var val = eq < 0 ? "" : first.slice(eq + 1).trim();
+      var expired = /expires=([^;]+)/i.exec(v);
+      var maxAge = /max-age=(-?\d+)/i.exec(v);
+      if (!val || (maxAge && +maxAge[1] <= 0) || (expired && new Date(expired[1]) < new Date())) delete jar[name];
+      else jar[name] = val;
+      save();
+    }
+  });
 
   window.dataLayer = window.dataLayer || [];
   function gtag() { dataLayer.push(arguments); }
   window.gtag = gtag;
   gtag("js", new Date());
   gtag("config", GA_ID, {
-    client_storage: "none",
-    client_id: cid,
     allow_google_signals: false,
     allow_ad_personalization_signals: false
   });
