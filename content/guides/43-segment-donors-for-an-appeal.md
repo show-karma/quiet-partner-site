@@ -1,6 +1,6 @@
 ---
 title: How to segment donors for an appeal
-description: A practical segmentation plan for a small nonprofit's mail or email appeal, the spreadsheet steps to build each segment, and what to say differently to each group.
+description: A one-table donor segmentation cheat sheet for a small nonprofit's mail or email appeal, the spreadsheet steps to build each segment, and what to say differently to each group.
 section: Donor analysis
 ---
 Sending the same letter to everyone is the simplest approach, and for a very small list it's fine. Once you have more than a few hundred donors, a few segments with slightly different messages usually raise more money, because the letter can speak to where each person actually is with you.
