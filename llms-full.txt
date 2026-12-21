@@ -1092,6 +1092,85 @@ Volunteers often bring AI skills of their own. A volunteer who uses these tools 
 Training will make clear that donor records and client data don't go into cloud AI. Staff still need to answer questions about that data. Show them the approved way: CRM reports, a spreadsheet, or a local tool. Quietsense is built for that gap: it runs on the staff member's own computer, so donor and survey files can be analyzed with AI help without uploading them.
 
 ---
+Page: https://quietsense.org/guides/private-ai-tools-for-nonprofits.html
+
+# Private AI tools for nonprofits: the options that keep data on your computer
+A plain comparison of the AI tools a nonprofit can use without uploading donor or client records, from free open-source apps to Quietsense, with who each one suits.
+
+A lot of nonprofit staff reach the same point. ChatGPT or Claude is useful for writing, and someone asks, "Could it look at our donor list?" Then the second question: "Are we allowed to upload that?"
+
+Often the honest answer is no, or not without a conversation with your board, your funders or your privacy policy. You can read why in our guide on putting donor data into ChatGPT. This guide is about the other route: AI that runs on your own computer, so the file never leaves it.
+
+There are more choices than most people realize, and they suit very different people. Here they are, with what each is like to actually use.
+
+## The short version
+
+| Tool | Cost | Who it suits | What you'd do with it |
+|---|---|---|---|
+| LM Studio | Free, including for work | Comfortable with software, likes to tinker | Chat with open models; try different ones |
+| Ollama | Free | Technical staff or a volunteer developer | Run models in the background for other apps |
+| GPT4All | Free | Wants to ask questions about a folder of documents | Chat with PDFs and Word files on your drive |
+| Jan | Free, open source | Wants a ChatGPT-style window that works offline | General chat without an account |
+| Quietsense | One-week free trial, then paid | Fundraising and program staff with spreadsheets | Ask questions about donor, program and survey data |
+| A cloud plan with stricter terms | Discounted for nonprofits | Organizations happy to upload once the contract is right | Everything ChatGPT or Claude does, under an organization agreement |
+
+The first five run the AI model on your own machine. The last one doesn't, but it belongs on the list because it's what many organizations choose in the end, and you should compare against it.
+
+## General-purpose local AI apps
+
+These four are free and well regarded. They all do the same basic thing: download an open model (from Google, Meta, Microsoft, Mistral or others) and let you chat with it on your own computer.
+
+LM Studio. The most polished of the group. You browse models from inside the app, download one, and chat. It shows you how much memory each model needs before you download it, which saves a lot of trial and error. Since mid-2025 it has been free for use at work, not only for personal use. Good for someone curious who wants to see what local models can do.
+
+Ollama. Started as a command-line tool for developers and now has a simple desktop app for Windows and Mac. Its real strength is running a model quietly in the background so that other software can use it. If a volunteer developer is building something for you, they'll probably reach for Ollama. One caution: Ollama also offers cloud-hosted models now. Those send your prompts to Ollama's servers, so if privacy is the point, stick to the models that download to your machine.
+
+GPT4All. Made by Nomic. Its LocalDocs feature lets you point it at a folder of PDFs, Word files and text files and ask questions about them. That's handy for policies, past grant applications and board packets. It's less suited to spreadsheets, because finding text that matches a question is a different job from adding up a column of gifts.
+
+Jan. Open source, and built to feel like ChatGPT with the network unplugged. Clean, simple and free. A reasonable choice for staff who mostly want help drafting and rewriting without an online account.
+
+What they have in common. They're general tools. None of them knows what a gift date or a LYBUNT donor is. If you load a donor export and ask "who gave last year but not this year?", a general chat model will read some of the rows and make its best guess. On a file with a few thousand rows, that guess is often wrong, and it won't tell you so. That's a limit of how chat models handle tables, not of any one app.
+
+## Quietsense: built for nonprofit data
+
+Quietsense is our product, so weigh this section accordingly.
+
+We built it for the gap above. It runs a local model on your computer like the tools above, but instead of asking the model to read your spreadsheet and guess, it has the model write a query, runs that query on the actual data, and shows you the result alongside how it got there. So "who gave $500 or more last year and nothing this year?" comes back as a real list with a count you can check.
+
+It also handles the dull parts: importing messy CSV and Excel exports from donor systems and survey tools, finding duplicates, and cleaning up names and addresses, with your approval before anything changes.
+
+What it isn't: a writing assistant for grant narratives, or a replacement for your donor database. It needs a Windows PC or Mac with at least 8 GB of memory and a one-time model download of 2.5 to 5 GB. There's a one-week free trial, and what it does has the full feature list.
+
+## The cloud option, done properly
+
+Sometimes the right answer isn't local AI at all. ChatGPT Business, Claude Team and Gemini in Google Workspace all come with organization agreements that say your data isn't used for training, and all have nonprofit pricing. Our guide to free and discounted AI tools has the current offers.
+
+This is a good fit if your privacy policy allows sharing data with service providers, your funders don't restrict it, and you mainly want help with writing. It's a poorer fit for client records in health, housing, immigration or domestic violence work, where the safest copy of the data is the one that never moves.
+
+## How to choose
+
+Ask three questions.
+
+1. What's in the file? Names with gift amounts, case notes, or survey answers with personal details point toward local. Totals and de-identified data are fine in a cloud tool on an organization plan.
+2. Who will use it? A development director with a spreadsheet and fifteen minutes needs something that works on the first try. A technical volunteer will enjoy LM Studio or Ollama.
+3. What's the job? Drafting and rewriting: any of the general tools, local or cloud. Questions about documents: GPT4All. Counting, comparing and listing from donor or survey data: a tool that calculates rather than reads, such as Quietsense, or a spreadsheet and some patience.
+
+Many organizations end up with two tools: a cloud assistant on an organization plan for writing, and a local tool for anything with names in it. That way nobody has to make a judgment call every time they open the donor file.
+
+## Common questions
+
+Do I need a powerful computer?
+
+Not especially. A Windows laptop or Mac from the last four or five years with 8 GB of memory will run a small model. 16 GB is more comfortable. Our guide to AI on your own computer explains how to check yours.
+
+Are local models as good as ChatGPT?
+
+For open-ended writing and general knowledge, no. The largest cloud models are better. For focused tasks on a file you provide, a small model in well-designed software can be just as accurate, and in data questions more so, because the answer is calculated instead of remembered.
+
+How do I know a "local" app isn't sending my data anyway?
+
+Turn off your Wi-Fi and use it. If it still works, the AI is local. Then read what the app says it sends for updates, licensing and crash reports. Our privacy page lists exactly what Quietsense sends, which is never your data.
+
+---
 Page: https://quietsense.org/guides/lybunt-and-sybunt.html
 
 # What LYBUNT and SYBUNT mean, and how to find them in your list
@@ -2285,6 +2364,80 @@ Then propose one or two actions: an acquisition push, a referral program, a rene
 ## Faster ways
 
 Once the pivot is built, you can update it each year by adding the new year's export. Or ask in plain English: Quietsense can answer "How has giving changed over the last five years?" from your export on your own computer, with a chart and a note when the current year isn't finished yet, and follow-ups like "and the number of donors each year?"
+
+---
+Page: https://quietsense.org/guides/ai-tools-for-donor-data-analysis.html
+
+# AI tools for analyzing donor data: what works for a small nonprofit
+The four realistic ways a small nonprofit can use AI on donor data, from your CRM's own tools to ChatGPT to software that runs on your computer, with what each gets right and wrong.
+
+Most small development teams have the same list of questions and not enough time to answer them. How many donors did we keep from last year? Who lapsed? Which of our $100 donors gave more than once? Is the spring appeal up or down?
+
+The answers are all sitting in the donor database. Getting them out usually means an export, an afternoon in Excel, and a nagging worry that a formula is off somewhere. AI tools promise to shorten that afternoon. Some do. Here's an honest look at the four routes open to a small nonprofit, and how to pick.
+
+## 1. Your donor database's own tools
+
+Start here, because it costs nothing extra and the data is already inside.
+
+Most donor CRMs have standard reports for retention, lapsed donors, giving by fund and campaign results. Many have added AI features in the last two years: suggested asks, likely-to-lapse scores, written summaries of a donor's history. Check your plan; some of these sit in higher tiers.
+
+Good at: the standard reports, kept up to date with no exporting.
+Weak at: questions the report builder didn't anticipate. "Donors who gave to the gala in 2024 but only online in 2025" is often three reports and a spreadsheet.
+Privacy: no new exposure. The data is already with that vendor.
+
+## 2. AI inside your spreadsheet
+
+If you export to Excel or Google Sheets anyway, the AI built into them can help. Copilot in Excel and Gemini in Google Sheets can write formulas, build pivot tables and explain what a column of numbers shows. For many nonprofits on Google Workspace, Gemini is already included at no extra cost. Copilot in Excel needs a paid Copilot license on most work accounts.
+
+Good at: writing the formula you couldn't remember. Building a pivot table from a plain-English description.
+Weak at: messy exports. If the same donor appears as "Bob Smith" and "Robert Smith," or dates come in three formats, the answer will be wrong in ways that are hard to spot. Our guide to cleaning a donor spreadsheet covers the fixes.
+Privacy: the file goes to Microsoft's or Google's AI service under your organization's agreement with them. For most organizations already using Microsoft 365 or Workspace, that's the same place the file was stored anyway.
+
+## 3. ChatGPT or Claude with an uploaded file
+
+Upload a CSV, ask a question, get an answer and often a chart. ChatGPT writes and runs code on the file to answer data questions, so the arithmetic is genuinely calculated, not guessed. Claude can do the same with its analysis tool. For a de-identified file, this is fast and quite good.
+
+Good at: quick exploration. "What's the median gift by year?" "Plot first-time donors by month."
+Weak at: checking its own assumptions. It will pick a definition of "retained donor" without asking, and if your export has refunds or soft credits mixed in, it may count them without telling you. Always ask it to show the steps, and spot-check one number by hand.
+Privacy: this is the real issue. The file is uploaded to OpenAI or Anthropic. On a free or personal plan, conversations may be used for training unless you turn that off. On an organization plan, they aren't, but the data still sits on someone else's servers, which may conflict with what your privacy policy told donors. Our guides on donor data in ChatGPT and donor data in Claude go through the details.
+
+A workable compromise: strip names, emails, addresses and notes before uploading, and keep only a donor ID, dates and amounts. You can do most retention and trend analysis on that. You'll need to match IDs back to names yourself afterward.
+
+## 4. AI that runs on your own computer
+
+The fourth option keeps the whole file on your machine. The AI model is downloaded once and runs locally, so names and gift histories never travel anywhere.
+
+General local apps such as LM Studio and GPT4All are free, but they're built for chatting, not for tables. Ask one about a 3,000-row export and it will read part of the file and guess. Our comparison of private AI tools for nonprofits covers those apps in more detail.
+
+Quietsense, which we make, is built for this job. It imports messy exports, cleans them with your approval, and answers questions by running a query on the full data instead of reading it, then shows the result and how it got there. It covers the usual fundraising questions (retention, LYBUNT and SYBUNT, upgrades and downgrades, campaign totals) and survey analysis too.
+
+Good at: sensitive data, repeat questions, and messy exports from any CRM.
+Weak at: open-ended writing. A small local model won't draft an appeal letter as well as ChatGPT. It also needs a reasonably recent computer with at least 8 GB of memory.
+Privacy: the data stays on your computer.
+
+## A worked example
+
+Say you want your donor retention rate for 2025: of the people who gave in 2024, what share gave again in 2025?
+
+Your export has 1,840 donors who gave in 2024. Of those, 772 gave again in 2025. The retention rate is 772 divided by 1,840, which is 42.0%.
+
+Each route gets there differently:
+
+- CRM report: one click, if the report exists and you trust how it treats soft credits.
+- Spreadsheet AI: ask for a formula that flags donors with a gift in both years, then count. Correct, if the donor IDs are clean.
+- ChatGPT: upload, ask, get 42% back in under a minute. Then check whether it counted households or individuals.
+- Local tool: ask the same question, get the count of 772 and the list behind it, on your own machine.
+
+If a tool gives you a number with no way to see the 772 people behind it, be cautious about putting it in a board report. Our donor retention guide explains the common ways this number goes wrong.
+
+## Which should you use?
+
+- Already on a CRM with good reports? Use them first. Add another tool only for the questions they can't answer.
+- Data is de-identified or the question is about totals? A spreadsheet AI or ChatGPT on an organization plan is fine.
+- The file has names, gift histories or notes, and your privacy policy promised discretion? Keep it local.
+- No time to clean exports? Pick something that handles messy data for you, or budget an hour for cleanup before any AI tool sees it.
+
+Whatever you choose, keep one habit: check one number by hand before you share any result. AI tools are fast. The board meeting is where a wrong number gets expensive.
 
 ---
 Page: https://quietsense.org/guides/find-duplicate-donors.html

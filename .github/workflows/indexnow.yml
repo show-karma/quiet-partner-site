@@ -1,0 +1,57 @@
+name: IndexNow
+
+# Tells Bing (which ChatGPT search and Copilot draw on), Yandex, Seznam and Naver
+# about changed pages, so new guides get crawled in hours instead of weeks.
+# The key file 25bb6c6c858e50afcbc514ddbef657f5.txt at the site root proves we own the domain.
+on:
+  push:
+    branches: [main]
+    paths: ["**.html"]
+  workflow_run:
+    workflows: ["Publish guides"]
+    types: [completed]
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Work out which URLs changed
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            files=$(git diff --name-only HEAD~1 HEAD -- '*.html' | grep -v '^404.html$' || true)
+            urls=$(for f in $files; do
+              [ -f "$f" ] || continue
+              case "$f" in
+                index.html) echo "https://quietsense.org/";;
+                */index.html) echo "https://quietsense.org/${f%index.html}";;
+                *) echo "https://quietsense.org/$f";;
+              esac
+            done)
+          else
+            urls=$(grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//')
+          fi
+          echo "$urls" | sed '/^$/d' > urls.txt
+          cat urls.txt
+      - name: Wait for GitHub Pages to deploy
+        run: sleep 90
+      - name: Submit to IndexNow
+        run: |
+          [ -s urls.txt ] || { echo "No pages changed"; exit 0; }
+          python3 - <<'PY'
+          import json, urllib.request
+          urls = [u for u in open("urls.txt").read().split() if u]
+          body = json.dumps({
+              "host": "quietsense.org",
+              "key": "25bb6c6c858e50afcbc514ddbef657f5",
+              "keyLocation": "https://quietsense.org/25bb6c6c858e50afcbc514ddbef657f5.txt",
+              "urlList": urls,
+          }).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(req) as r:
+              print(r.status, len(urls), "URLs submitted")
+          PY
