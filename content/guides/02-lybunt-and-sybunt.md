@@ -70,6 +70,20 @@ Generic "we miss you" letters tend to underperform. A few approaches that work b
 - **Lapsed two to three years:** acknowledge the gap. Tell them what has changed since they last gave.
 - **Long lapsed:** a low-cost email or postcard, or leave them out of expensive mailings entirely.
 
+### A SYBUNT appeal that doesn't read like a form letter
+
+A SYBUNT donor gave at some point but not last year or this year, so the usual "thank you for your continued support" is wrong on its face. Three things make the letter work:
+
+1. **Open with their last gift, not your need.** Use the year and amount from the export: "In 2022 you gave $75 to our summer reading program."
+2. **Say what has happened since.** One concrete change, in a sentence or two: a new site, a waiting list cleared, a program that grew because people like them started it.
+3. **Make a small, specific ask.** Ask for the same amount they last gave, or a little less. Asking a $75 donor for $250 after three quiet years is how you lose them for good.
+
+A short version:
+
+> Two years ago you gave $75 to help kids keep reading over the summer. That year 140 children took part. This summer it was 210, and we added a second library site in Eastside. Would you help us keep it going with a gift of $75 again this year?
+
+Pull the year and amount into a mail merge from the same spreadsheet you used to find the list. Every SYBUNT letter then names a real gift, which is most of what makes it feel personal.
+
 ## Common mistakes
 
 - **Running the report too early.** LYBUNT in March is mostly people who simply give in December. It's most useful from September on, or compared against the same date last year.

@@ -1,6 +1,6 @@
 ---
-title: "Claude for nonprofits: what it's good at, what it costs, and how to set it up"
-description: A practical look at Anthropic's Claude for small nonprofit teams, including the Claude for Nonprofits discount, which jobs it handles well, and what to keep out of it.
+title: "Claude for Nonprofits: the $8 Team plan, who qualifies, and how to set it up"
+description: What Anthropic's Claude for Nonprofits program costs, which organizations qualify (and which don't, like most associations), what Claude is good at for a small team, and what to keep out of it.
 section: AI basics
 ---
 Claude is an AI assistant made by Anthropic. It does many of the same things as ChatGPT: drafting, summarizing, answering questions, working with documents. Many nonprofit staff who try both end up preferring Claude for writing and long documents. Anthropic also runs a dedicated nonprofit program with steep discounts, which makes it one of the cheaper ways for a small team to get an organization account.
@@ -40,10 +40,22 @@ Anthropic's [Claude for Nonprofits](https://claude.com/nonprofits) program offer
 
 - **$8 per user per month** for the Team plan for nonprofits
 - **$3 per user per month** for nonprofits based in low- and middle-income countries
-- A minimum of two seats
+- Two to 150 seats on the self-serve Team plan; larger organizations go to Enterprise
 - Enterprise plans through Anthropic's nonprofit sales team
 
-Eligibility covers registered 501(c)(3) organizations and international equivalents, plus some schools and mission-based healthcare providers. Verification is done through Goodstack and takes a few minutes. Prices and terms change, so check the current page.
+Verification is done through Goodstack and takes a few minutes. Prices and terms change, so check the current page.
+
+### Who qualifies, and who doesn't
+
+Anthropic lists three groups:
+
+- Registered 501(c)(3) organizations and their equivalents in other countries
+- K-12 public and private schools
+- Some mission-based healthcare providers, such as Critical Access Hospitals, Rural Emergency Hospitals and Federally Qualified Health Centers
+
+Plenty of organizations people think of as nonprofits aren't on that list. Trade and professional associations and chambers of commerce are usually 501(c)(6), and social welfare groups are 501(c)(4). Neither is named, so expect to pay the standard Team price unless Anthropic's sales team tells you otherwise. If you're an association that runs a separate 501(c)(3) foundation, the foundation may qualify on its own, but seats bought that way are for the foundation's work.
+
+Fiscally sponsored projects are a gray area. Goodstack checks the legal name against official records, and a project's name usually won't match. Ask your sponsor whether it already has seats you can join.
 
 The program also includes connectors for nonprofit systems such as Blackbaud, Candid and Benevity, a nonprofit add-on with ready-made skills for common nonprofit tasks, and free training courses on AI fluency for nonprofit staff.
 
