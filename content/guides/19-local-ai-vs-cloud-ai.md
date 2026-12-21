@@ -49,7 +49,7 @@ To check memory on Windows, open Settings, System, About, and look at "Installed
 
 ## Ways to run local AI
 
-- **General-purpose tools** like LM Studio, Ollama or GPT4All let you download open models (from Google, Meta, Microsoft, Mistral and others) and chat with them. They're free, flexible, and aimed at technically comfortable users. You'll need to figure out which model to use and how to get your files into it.
+- **General-purpose tools** like LM Studio, Ollama or GPT4All let you download open models (from Google, Meta, Microsoft, Mistral and others) and chat with them. They're free, flexible, and aimed at technically comfortable users. You'll need to figure out which model to use and how to get your files into it. Our [comparison of private AI tools](/guides/private-ai-tools-for-nonprofits.html) goes through each one.
 - **Purpose-built apps** wrap a local model in software designed for a specific job. Quietsense is one of these: it's built for nonprofit donor, program and survey data, handles importing messy exports, checks its own answers, and never sends your data anywhere.
 
 ## Common questions

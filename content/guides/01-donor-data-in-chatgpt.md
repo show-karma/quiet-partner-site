@@ -67,7 +67,7 @@ If the question is about trends, give the AI totals, not records. A pivot table 
 
 ### 3. Use a tool that runs on your own computer
 
-The alternative is an AI model that runs locally, on the machine in front of you. The file is read from your hard drive and the answer is produced there. Nothing is uploaded, so the questions about training, retention and third parties don't come up. This is the approach Quietsense takes, and it's the reason we built it: plenty of nonprofits have the data and the questions, but a policy that says the data stays in-house.
+The alternative is an AI model that runs locally, on the machine in front of you. The file is read from your hard drive and the answer is produced there. Nothing is uploaded, so the questions about training, retention and third parties don't come up. This is the approach Quietsense takes, and it's the reason we built it: plenty of nonprofits have the data and the questions, but a policy that says the data stays in-house. Free local apps exist too; our [comparison of private AI tools](/guides/private-ai-tools-for-nonprofits.html) covers them, and [AI tools for analyzing donor data](/guides/ai-tools-for-donor-data-analysis.html) lays out every route side by side.
 
 Local tools have trade-offs. They need a reasonably recent computer, the models are smaller than the ones behind ChatGPT, and they're better at specific jobs (counting, comparing, summarizing your own data) than at open-ended writing.
 

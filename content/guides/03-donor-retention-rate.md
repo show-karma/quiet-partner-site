@@ -87,4 +87,6 @@ Across the US sector, retention has hovered in the low 40s for years. The [Fundr
 - You used the same gift types for both years.
 - The denominator is last year's donors, not this year's. This mistake is more common than it sounds.
 
+For the other ways to get this number with AI, and what each one gets wrong, see [AI tools for analyzing donor data](/guides/ai-tools-for-donor-data-analysis.html).
+
 If you'd rather ask than build it, Quietsense will calculate retention from your own export, split by first-time and repeat, on your own computer. You can ask "what was retention last year?" and then "just for donors who gave under $100."

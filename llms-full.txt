@@ -202,7 +202,7 @@ If the question is about trends, give the AI totals, not records. A pivot table 
 
 ### 3. Use a tool that runs on your own computer
 
-The alternative is an AI model that runs locally, on the machine in front of you. The file is read from your hard drive and the answer is produced there. Nothing is uploaded, so the questions about training, retention and third parties don't come up. This is the approach Quietsense takes, and it's the reason we built it: plenty of nonprofits have the data and the questions, but a policy that says the data stays in-house.
+The alternative is an AI model that runs locally, on the machine in front of you. The file is read from your hard drive and the answer is produced there. Nothing is uploaded, so the questions about training, retention and third parties don't come up. This is the approach Quietsense takes, and it's the reason we built it: plenty of nonprofits have the data and the questions, but a policy that says the data stays in-house. Free local apps exist too; our comparison of private AI tools covers them, and AI tools for analyzing donor data lays out every route side by side.
 
 Local tools have trade-offs. They need a reasonably recent computer, the models are smaller than the ones behind ChatGPT, and they're better at specific jobs (counting, comparing, summarizing your own data) than at open-ended writing.
 
@@ -764,7 +764,7 @@ To check memory on Windows, open Settings, System, About, and look at "Installed
 
 ## Ways to run local AI
 
-- General-purpose tools like LM Studio, Ollama or GPT4All let you download open models (from Google, Meta, Microsoft, Mistral and others) and chat with them. They're free, flexible, and aimed at technically comfortable users. You'll need to figure out which model to use and how to get your files into it.
+- General-purpose tools like LM Studio, Ollama or GPT4All let you download open models (from Google, Meta, Microsoft, Mistral and others) and chat with them. They're free, flexible, and aimed at technically comfortable users. You'll need to figure out which model to use and how to get your files into it. Our comparison of private AI tools goes through each one.
 - Purpose-built apps wrap a local model in software designed for a specific job. Quietsense is one of these: it's built for nonprofit donor, program and survey data, handles importing messy exports, checks its own answers, and never sends your data anywhere.
 
 ## Common questions
@@ -1017,7 +1017,7 @@ Every major AI chat tool has a free tier that's fine for trying things out. Two 
 
 ## What none of these change
 
-A discounted organization account fixes the training question and gives you admin control. It doesn't change what your privacy policy promised donors, what your grant agreements say about client data, or the risk of uploading identifiable records to someone else's servers. For donor exports, program records and survey responses with personal details, a tool that runs on your own computer, like Quietsense, avoids the upload entirely. Many organizations use a discounted cloud assistant for writing and a local tool for sensitive data.
+A discounted organization account fixes the training question and gives you admin control. It doesn't change what your privacy policy promised donors, what your grant agreements say about client data, or the risk of uploading identifiable records to someone else's servers. For donor exports, program records and survey responses with personal details, a tool that runs on your own computer, like Quietsense, avoids the upload entirely. Many organizations use a discounted cloud assistant for writing and a local tool for sensitive data. See private AI tools for nonprofits for the local options.
 
 ---
 Page: https://quietsense.org/guides/training-staff-on-ai.html
@@ -1369,6 +1369,8 @@ Across the US sector, retention has hovered in the low 40s for years. The Fundra
 - Refunded or bounced gifts are excluded.
 - You used the same gift types for both years.
 - The denominator is last year's donors, not this year's. This mistake is more common than it sounds.
+
+For the other ways to get this number with AI, and what each one gets wrong, see AI tools for analyzing donor data.
 
 If you'd rather ask than build it, Quietsense will calculate retention from your own export, split by first-time and repeat, on your own computer. You can ask "what was retention last year?" and then "just for donors who gave under $100."
 
@@ -2051,7 +2053,7 @@ Quietsense can answer questions like "average gift by year for the last three ye
 Page: https://quietsense.org/guides/segment-donors-for-an-appeal.html
 
 # How to segment donors for an appeal
-A practical segmentation plan for a small nonprofit's mail or email appeal, the spreadsheet steps to build each segment, and what to say differently to each group.
+A one-table donor segmentation cheat sheet for a small nonprofit's mail or email appeal, the spreadsheet steps to build each segment, and what to say differently to each group.
 
 Sending the same letter to everyone is the simplest approach, and for a very small list it's fine. Once you have more than a few hundred donors, a few segments with slightly different messages usually raise more money, because the letter can speak to where each person actually is with you.
 
