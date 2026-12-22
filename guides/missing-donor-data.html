@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What to do about missing emails, addresses and dates in donor records · Quietsense</title>
-<meta name="description" content="How to measure gaps in a donor database, which ones are worth fixing, practical ways to fill them, and how to report honestly when data is incomplete.">
+<title>Missing donor phone numbers, emails and addresses: how to find and fill them · Quietsense</title>
+<meta name="description" content="A quick way to list donors with missing or broken phone numbers and emails, which gaps are worth fixing, where to find the missing details, and how to report honestly when data is incomplete.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -18,12 +18,12 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <link rel="canonical" href="https://quietsense.org/guides/missing-donor-data.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Quietsense">
-<meta property="og:title" content="What to do about missing emails, addresses and dates in donor records · Quietsense">
-<meta property="og:description" content="How to measure gaps in a donor database, which ones are worth fixing, practical ways to fill them, and how to report honestly when data is incomplete.">
+<meta property="og:title" content="Missing donor phone numbers, emails and addresses: how to find and fill them · Quietsense">
+<meta property="og:description" content="A quick way to list donors with missing or broken phone numbers and emails, which gaps are worth fixing, where to find the missing details, and how to report honestly when data is incomplete.">
 <meta property="og:url" content="https://quietsense.org/guides/missing-donor-data.html">
 <meta property="og:image" content="https://quietsense.org/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "What to do about missing emails, addresses and dates in donor records", "description": "How to measure gaps in a donor database, which ones are worth fixing, practical ways to fill them, and how to report honestly when data is incomplete.", "url": "https://quietsense.org/guides/missing-donor-data.html", "mainEntityOfPage": "https://quietsense.org/guides/missing-donor-data.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "What to do about missing emails, addresses and dates in donor records", "item": "https://quietsense.org/guides/missing-donor-data.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Missing donor phone numbers, emails and addresses: how to find and fill them", "description": "A quick way to list donors with missing or broken phone numbers and emails, which gaps are worth fixing, where to find the missing details, and how to report honestly when data is incomplete.", "url": "https://quietsense.org/guides/missing-donor-data.html", "mainEntityOfPage": "https://quietsense.org/guides/missing-donor-data.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Missing donor phone numbers, emails and addresses: how to find and fill them", "item": "https://quietsense.org/guides/missing-donor-data.html"}]}]}</script>
 </head>
 <body>
 
@@ -47,8 +47,8 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <article class="guide">
   <div class="wrap">
     <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Data cleanup</p>
-    <h1>What to do about missing emails, addresses and dates in donor records</h1>
-    <p class="dek">How to measure gaps in a donor database, which ones are worth fixing, practical ways to fill them, and how to report honestly when data is incomplete.</p>
+    <h1>Missing donor phone numbers, emails and addresses: how to find and fill them</h1>
+    <p class="dek">A quick way to list donors with missing or broken phone numbers and emails, which gaps are worth fixing, where to find the missing details, and how to report honestly when data is incomplete.</p>
     <div class="prose">
 <p>Every donor database has holes. Donors without an email address. Gifts without a campaign code. Records with a city but no street. Event attendees with a name and nothing else. Some gaps matter a lot and some barely at all. The trick is knowing which is which, and not spending a week filling in fields nobody uses.</p>
 <h2>Step 1: Measure the gaps</h2>
@@ -91,6 +91,23 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 </tr>
 </tbody>
 </table>
+<h2>If you need phone numbers this week</h2>
+<p>A common version of this problem is narrow and urgent: you're planning thank-you calls or a phone push before year end, and half the call list has no number. You don't need to fix the whole database for that. You need one list.</p>
+<p><strong>1. Start with the people you'd actually call.</strong> Filter your export to donors who gave in the last two years and whose largest gift is above your call threshold, say $250. For most small organizations that's a few hundred rows, not thousands.</p>
+<p><strong>2. Flag the blanks and the junk.</strong> A phone column hides more problems than blanks: "N/A," "0000000000," a number with seven digits and no area code, or an email address typed into the wrong field. Add a helper column that counts the digits and flags anything that isn't a usable US number:</p>
+<p><code>=IF(E2="","fix",LET(d,TEXTJOIN("",TRUE,IFERROR(MID(E2,SEQUENCE(LEN(E2)),1)*1,"")),IF(OR(LEN(d)=10,AND(LEN(d)=11,LEFT(d,1)="1")),"ok","fix")))</code></p>
+<p>Here E is the phone column. It marks blanks, strips everything except digits, then checks for 10 digits, or 11 starting with 1. Filter the helper column to "fix." The formula can't spot a well-formed fake like 0000000000 or 555-555-5555, so sort the "ok" rows too and glance at the top and bottom. Older versions of Excel don't have <code>LET</code> and <code>SEQUENCE</code>; in that case sort the phone column and scan it, since the junk clusters at the top and bottom.</p>
+<p><strong>3. Look where the number probably already is.</strong> In rough order of payoff:</p>
+<ul>
+<li>Your online giving platform's export, because most donation forms ask for a phone number even when it never makes it into the CRM</li>
+<li>Event registration and ticketing exports</li>
+<li>Volunteer sign-up forms</li>
+<li>Scanned checks or reply cards, since many personal checks have a phone number printed on them</li>
+<li>Your board and staff, for the top 25 names</li>
+</ul>
+<p>Match on email first, because it's the most reliable key, then on name plus ZIP code. Review each match before you paste it in. Two Mary Johnsons in the same ZIP are more common than you'd think.</p>
+<p><strong>4. Write back what you found.</strong> Update the CRM as well as the call sheet, or you'll be doing this again next December.</p>
+<p>If you're done in an hour and still have 40 donors with no number, that's normal. Send those 40 a handwritten note instead.</p>
 <h2>Step 2: Decide which gaps matter</h2>
 <p>Ask what each field is used for:</p>
 <ul>

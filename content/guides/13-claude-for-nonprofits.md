@@ -45,7 +45,7 @@ Anthropic's [Claude for Nonprofits](https://claude.com/nonprofits) program offer
 
 Verification is done through Goodstack and takes a few minutes. Prices and terms change, so check the current page.
 
-### Who qualifies, and who doesn't
+### Who qualifies, and what about associations?
 
 Anthropic lists three groups:
 
