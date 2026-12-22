@@ -592,7 +592,7 @@ Anthropic's Claude for Nonprofits program offers the Team plan to eligible organ
 
 Verification is done through Goodstack and takes a few minutes. Prices and terms change, so check the current page.
 
-### Who qualifies, and who doesn't
+### Who qualifies, and what about associations?
 
 Anthropic lists three groups:
 
@@ -2960,8 +2960,8 @@ Quietsense can run most of the cleanup checks on your own computer: blank and fi
 ---
 Page: https://quietsense.org/guides/missing-donor-data.html
 
-# What to do about missing emails, addresses and dates in donor records
-How to measure gaps in a donor database, which ones are worth fixing, practical ways to fill them, and how to report honestly when data is incomplete.
+# Missing donor phone numbers, emails and addresses: how to find and fill them
+A quick way to list donors with missing or broken phone numbers and emails, which gaps are worth fixing, where to find the missing details, and how to report honestly when data is incomplete.
 
 Every donor database has holes. Donors without an email address. Gifts without a campaign code. Records with a city but no street. Event attendees with a name and nothing else. Some gaps matter a lot and some barely at all. The trick is knowing which is which, and not spending a week filling in fields nobody uses.
 
@@ -2985,6 +2985,32 @@ Put it in a table, as a share of active donors (those who gave in the last three
 | First name (organization records excluded) | 2% |
 | Gift campaign/appeal code | 24% of gifts |
 | Gift date | 0.3% of gifts |
+
+## If you need phone numbers this week
+
+A common version of this problem is narrow and urgent: you're planning thank-you calls or a phone push before year end, and half the call list has no number. You don't need to fix the whole database for that. You need one list.
+
+1. Start with the people you'd actually call. Filter your export to donors who gave in the last two years and whose largest gift is above your call threshold, say $250. For most small organizations that's a few hundred rows, not thousands.
+
+2. Flag the blanks and the junk. A phone column hides more problems than blanks: "N/A," "0000000000," a number with seven digits and no area code, or an email address typed into the wrong field. Add a helper column that counts the digits and flags anything that isn't a usable US number:
+
+=IF(E2="","fix",LET(d,TEXTJOIN("",TRUE,IFERROR(MID(E2,SEQUENCE(LEN(E2)),1)*1,"")),IF(OR(LEN(d)=10,AND(LEN(d)=11,LEFT(d,1)="1")),"ok","fix")))
+
+Here E is the phone column. It marks blanks, strips everything except digits, then checks for 10 digits, or 11 starting with 1. Filter the helper column to "fix." The formula can't spot a well-formed fake like 0000000000 or 555-555-5555, so sort the "ok" rows too and glance at the top and bottom. Older versions of Excel don't have LET and SEQUENCE; in that case sort the phone column and scan it, since the junk clusters at the top and bottom.
+
+3. Look where the number probably already is. In rough order of payoff:
+
+- Your online giving platform's export, because most donation forms ask for a phone number even when it never makes it into the CRM
+- Event registration and ticketing exports
+- Volunteer sign-up forms
+- Scanned checks or reply cards, since many personal checks have a phone number printed on them
+- Your board and staff, for the top 25 names
+
+Match on email first, because it's the most reliable key, then on name plus ZIP code. Review each match before you paste it in. Two Mary Johnsons in the same ZIP are more common than you'd think.
+
+4. Write back what you found. Update the CRM as well as the call sheet, or you'll be doing this again next December.
+
+If you're done in an hour and still have 40 donors with no number, that's normal. Send those 40 a handwritten note instead.
 
 ## Step 2: Decide which gaps matter
 
