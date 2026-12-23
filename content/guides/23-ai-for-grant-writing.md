@@ -1,5 +1,5 @@
 ---
-title: "Using AI for grant writing: what works and what to watch"
+title: "AI grant writing tools: what works, what to watch, and which kind to use"
 description: Where ChatGPT, Claude and other AI tools genuinely help with grant proposals, where they hurt, how funders view AI-written applications, and a workflow that keeps your voice.
 section: Writing with your data
 ---
@@ -53,6 +53,23 @@ AI will happily write "participants will achieve measurable improvements in acad
 ### Losing your voice
 
 Funders who know you will notice if your proposals suddenly read differently. Feed the AI examples of your past writing and edit the drafts until they sound like you.
+
+## Which kind of tool to use
+
+Search for "AI grant writing tools" and you'll mostly find lists written by companies that sell one. They're useful, but it helps to know there are really three kinds of tool, and most small shops need only one or two.
+
+| Kind | Examples | What it's for | Worth paying for if |
+|---|---|---|---|
+| General AI assistant | ChatGPT, Claude, Gemini | Drafting, editing, summarizing an RFP, critiquing a draft | You write a few proposals a year. Most small teams start and stop here. |
+| Grant-specific writing tool | Grantable, Granted AI | Drafting from a library of your past proposals and boilerplate, organized by funder and section | You submit many applications a year and keep rewriting the same sections |
+| Funder research database with AI features | Instrumentl, Candid's Foundation Directory | Finding funders that match your work, tracking deadlines | Your problem is finding funders, not writing for them |
+
+A few honest notes:
+
+- **The general assistants do most of the writing work.** A grant-specific tool's real advantage is organization: it remembers your past answers and keeps them tied to funders and deadlines. If your boilerplate lives in one tidy folder, ChatGPT or Claude with a Project or custom instructions gets you most of the way.
+- **Research and writing are different problems.** A writing tool won't find you new funders, and a funder database won't fix a weak narrative. Work out which one is actually holding you back.
+- **Try before you commit.** Most of these tools have trials. Run one real application through it, start to finish, before signing an annual contract.
+- **Check where your files go.** Every tool in the table runs in the cloud. Uploading past proposals is usually fine. Uploading participant data or case notes to support an outcomes section usually isn't. The section below covers that.
 
 ## How funders view AI-written proposals
 
