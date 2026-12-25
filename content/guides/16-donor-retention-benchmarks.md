@@ -30,6 +30,8 @@ These are the numbers [Bloomerang](https://bloomerang.com/blog/donor-retention) 
 
 FEP's quarterly reports also show **year-to-date** figures. A Q2 report covers January to June. Retention year-to-date means "donors who gave last year and have also given in the first half of this year." Since many donors give in November and December, the year-to-date figure in mid-year is much lower. The Q2 2026 figures cited by Bloomerang were 26.4% overall, 11.3% for new donors and 37.5% for repeat donors.
 
+The most recent report, covering through Q3 2026 and [released in December](https://www.pr.com/press-release/987556), showed year-to-date retention down half a percentage point from a year earlier. That was the first decline after three years of small gains, and it showed up in every gift-size band. Over the same period dollars rose 6.0% while the number of donors fell 1.4%. That's the pattern of the last few years in one line: fewer people giving, the ones who stay giving more.
+
 Those are not worse organizations. They're the same organizations, measured halfway through the year. When you compare yourself to a benchmark, check whether it's full-year or year-to-date, and compare like with like.
 
 ## Retention by how often someone has given
