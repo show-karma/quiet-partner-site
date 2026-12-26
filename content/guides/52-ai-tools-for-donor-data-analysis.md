@@ -47,6 +47,8 @@ Quietsense, which we make, is built for this job. It imports messy exports, clea
 **Weak at:** open-ended writing. A small local model won't draft an appeal letter as well as ChatGPT. It also needs a reasonably recent computer with at least 8 GB of memory.
 **Privacy:** the data stays on your computer.
 
+For a direct comparison with uploading to ChatGPT, see [Quietsense vs ChatGPT for donor data](/guides/quietsense-vs-chatgpt-for-donor-data.html).
+
 ## A worked example
 
 Say you want your donor retention rate for 2025: of the people who gave in 2024, what share gave again in 2025?
