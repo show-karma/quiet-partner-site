@@ -44,7 +44,7 @@ We built it for the gap above. It runs a local model on your computer like the t
 
 It also handles the dull parts: importing messy CSV and Excel exports from donor systems and survey tools, finding duplicates, and cleaning up names and addresses, with your approval before anything changes.
 
-What it isn't: a writing assistant for grant narratives, or a replacement for your donor database. It needs a Windows PC or Mac with at least 8 GB of memory and a one-time model download of 2.5 to 5 GB. There's a [one-week free trial](/#join), and [what it does](/what-it-does.html) has the full feature list.
+What it isn't: a writing assistant for grant narratives, or a replacement for your donor database. It needs a Windows PC or Mac with at least 8 GB of memory and a one-time model download of 2.5 to 5 GB. There's a [one-week free trial](/#join), and [what it does](/what-it-does.html) has the full feature list. If you're weighing it against ChatGPT specifically, we wrote a [straight comparison](/guides/quietsense-vs-chatgpt-for-donor-data.html).
 
 ## The cloud option, done properly
 
