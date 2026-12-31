@@ -1,5 +1,5 @@
 ---
-title: ChatGPT vs Claude for nonprofit work
+title: "ChatGPT vs Claude for nonprofits: features and nonprofit pricing compared"
 description: A side-by-side comparison of ChatGPT and Claude for small nonprofit teams, covering writing, long documents, data, privacy, nonprofit pricing and which to pick.
 section: AI basics
 ---
@@ -57,13 +57,18 @@ Neither tool runs on your computer. Anything you upload goes to the vendor's ser
 | | ChatGPT | Claude |
 |---|---|---|
 | Program | OpenAI for Nonprofits | Claude for Nonprofits |
-| Team plan price for nonprofits | $8 per user per month for Business, billed annually | $8 per user per month for Team |
+| Team plan price for nonprofits | ChatGPT Business, standard seats: $8 per user per month billed annually, $10 billed monthly | Claude Team: $8 per user per month |
+| Premium seats | Not discounted | Check the current page |
+| Seat limits on the self-serve plan | Not stated | 2 to 150 |
 | Larger organizations | Enterprise, up to 75% off via sales | Enterprise via nonprofit sales |
 | Lower-income countries | Not listed separately | $3 per user per month |
 | Verification | Goodstack | Goodstack |
+| HIPAA BAA | Not on Business; Enterprise only, via sales | Ask Anthropic's sales team |
 | Extras for nonprofits | | Connectors for Blackbaud, Candid and Benevity; nonprofit training courses |
 
-Sources: [OpenAI for Nonprofits](https://help.openai.com/en/articles/9359041-chatgpt-for-nonprofits) and [Claude for Nonprofits](https://claude.com/nonprofits). Prices change, so check both pages before deciding.
+For a five-person team on annual billing, either one comes to $40 a month, or $480 a year. On price alone it's a tie, so choose on how each one handles your work.
+
+Sources: [OpenAI for Nonprofits](https://help.openai.com/en/articles/9359041-openai-for-nonprofits) and [Claude for Nonprofits](https://claude.com/nonprofits). Prices change, so check both pages before deciding.
 
 ## Other options to consider
 
