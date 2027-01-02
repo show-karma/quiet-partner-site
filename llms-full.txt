@@ -523,7 +523,7 @@ ChatGPT can analyze spreadsheets you upload, and it's improved a lot. But two pr
 | Business (formerly Team) | Organizations | Not used for training by default; admin controls; shared projects. |
 | Enterprise | Larger organizations | Adds security, retention controls and compliance features. |
 
-For any organization using ChatGPT regularly, a Business plan is worth it. OpenAI offers nonprofit pricing through its OpenAI for Nonprofits program, verified through Goodstack. At the time of writing that's $8 per user per month for Business billed annually, with larger discounts available on Enterprise. Check the page for current terms.
+For any organization using ChatGPT regularly, a Business plan is worth it. OpenAI offers nonprofit pricing through its OpenAI for Nonprofits program, verified through Goodstack. When we last checked, standard Business seats were $8 per user per month billed annually or $10 billed monthly. Premium seats aren't discounted, and Enterprise is up to 75% off through sales. Business doesn't come with a HIPAA Business Associate Agreement; for that OpenAI points nonprofits to Enterprise. Check the page for current terms.
 
 On a personal plan, at minimum turn off "Improve the model for everyone" under Settings, Data Controls.
 
@@ -543,6 +543,20 @@ Your privacy policy and funder agreements may say more than OpenAI's settings do
 ChatGPT isn't the only option. Claude, from Anthropic, has a similar nonprofit discount and is often preferred for longer documents and a less salesy writing style. Gemini comes free with Google Workspace for Nonprofits, and Copilot Chat is included with many Microsoft 365 accounts. For most small organizations, the right choice is whichever one your team will actually use, on an organization account, with a short policy about what goes in.
 
 For questions about your own donor, program and survey records, where the privacy stakes are highest, a tool that runs on your own computer avoids the upload question entirely. That's the gap Quietsense was built for.
+
+## Common questions
+
+Is ChatGPT a nonprofit?
+
+No, though the company behind it has a nonprofit at the top. ChatGPT is run by OpenAI Group PBC, a for-profit public benefit corporation. It's controlled by a nonprofit, the OpenAI Foundation, which appoints its board and holds a minority stake. For a nonprofit using ChatGPT, this changes nothing practical. You're a customer of a company, under its commercial terms, the same as any business.
+
+Is there a free version of ChatGPT for nonprofits?
+
+There's no free organization plan. Nonprofits get a discount on ChatGPT Business, described above. The free personal tier is fine for trying things out, but it's a personal account and shouldn't hold donor or client information.
+
+Does OpenAI train on what nonprofits put into ChatGPT Business?
+
+Not by default. OpenAI says it doesn't use Business or Enterprise content for training unless the organization opts in. That's a training setting. Your data is still stored and processed on OpenAI's systems.
 
 ---
 Page: https://quietsense.org/guides/claude-for-nonprofits.html
