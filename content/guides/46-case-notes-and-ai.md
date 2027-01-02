@@ -43,7 +43,7 @@ Even without a name, the details can identify someone: a rare diagnosis, a speci
 
 ## Where AI can safely save time
 
-- **Templates.** Draft a referral letter, service plan or progress note template with placeholders. Fill in the client details yourself in your case management system.
+- **Templates.** Draft a referral letter, service plan or progress note template with placeholders. Fill in the client details yourself in your case management system. Our [electronic case notes guide](/guides/electronic-case-notes-for-social-workers.html) compares DAP, SOAP and BIRP formats.
 - **General knowledge.** "What are the eligibility requirements for SNAP in Ohio?" (and then check the official source, because the answer may be outdated or wrong).
 - **Writing help with no client details.** "Make this paragraph about our program clearer for a client handout."
 - **Your own learning.** Explaining a concept, summarizing public research, preparing for a training.
