@@ -64,4 +64,4 @@ People can ask to see their data, correct it, or have it deleted. If you've uplo
 
 ## Where local AI fits
 
-An AI model that runs on your own computer doesn't send personal data to a provider, so the contract and international transfer questions don't arise for that processing. You're still the controller and still need a lawful basis, transparency and security, as with any data you process in-house. Quietsense works this way: it runs on Windows, reads exports from your own disk, and our [privacy page](/privacy.html) lists exactly what the app sends over the internet, which never includes your data.
+An AI model that runs on your own computer doesn't send personal data to a provider, so the contract and international transfer questions don't arise for that processing. You're still the controller and still need a lawful basis, transparency and security, as with any data you process in-house. Quietsense works this way: it runs on Windows and Mac, reads exports from your own disk, and our [privacy page](/privacy.html) lists exactly what the app sends over the internet, which never includes your data.

@@ -8,8 +8,8 @@ Page: https://quietsense.org/
 
 # Ask your donor and survey data questions. Nothing gets uploaded.
 Ask about your donors, programs and survey results in plain English, and get answers in seconds. Quietsense is a desktop app, and the AI runs on your computer, not on a server.
-Free for a week. Runs on Windows. Works with the Wi-Fi off.
-If you get stuck installing it, write to support@karmahq.org and we'll set it up with you on a call.
+Fill in a short form, then download the app. Free for a week, on Windows and Mac.
+If you get stuck installing it, reply to the email and we'll set it up with you on a call.
 A real answer from the app, on an ordinary laptop. The food bank and its donors are made up.
 ## Who it's for
 Small nonprofits usually have years of donor and program data, and nobody whose job is to analyze it.
@@ -41,9 +41,9 @@ The privacy log, open in the app. Imports and questions: "Nothing" left this dev
 Free trial
 ## How the free week works
 You can use Quietsense free for a week on your own data. Here's how it works.
-- Get the download link: Enter your name and email below and the download page opens.
-- Install it and bring a file: It runs on a Windows PC. Open a donor export or survey file you already have and start asking questions.
-- Ask us anything: Stuck, or not sure an answer is right? Write to support@karmahq.org and you'll hear back from the people who built it. We're happy to get on a call.
+- Fill in the form: Enter your name and email below. The download page opens as soon as you submit it.
+- Download and install it: Download the Windows app from that page. On a Mac, ask us there and we'll email it to you. Then open a donor export or survey file you already have and start asking questions.
+- Ask us anything: Stuck, or not sure an answer is right? Reply to the email and you'll hear back from the people who built it. We're happy to get on a call.
 - Tell us what's missing: If it got something wrong or can't do what you need, let us know. What people tell us decides what we build next.
 ## Questions
 ### Can nonprofits put donor data into ChatGPT?
@@ -51,14 +51,14 @@ It depends on your organization's policies and what your donors agreed to. ChatG
 ### Does Quietsense need an internet connection?
 Only for setup, license checks and updates. Once it's installed, you can ask questions with the Wi-Fi off.
 ### What computer do I need?
-A Windows PC with 8 GB of memory or more. With 12 GB or more it uses a larger, more accurate model. The AI model is a one-time download of 2.5 to 5 GB.
+A Windows PC or a Mac with 8 GB of memory or more. With 12 GB or more it uses a larger, more accurate model. The AI model is a one-time download of 2.5 to 5 GB.
 ### Which files can it read?
 CSV or Excel exports from any CRM, spreadsheet or survey tool, including Little Green Light, Bloomerang, Google Forms and SurveyMonkey. You don't need to reformat them first.
 ### How does the free trial work?
-Enter your name and email on this page and the download page opens. You can use Quietsense free for a week on your own data.
+Fill in the form on this page and the download page opens. You can use Quietsense free for a week on your own data.
 ## Try Quietsense free for a week
-Enter your name and email and the download page opens. We won't add you to a mailing list.
-Works on Windows PCs.
+The download page opens as soon as you submit the form. It's free for a week, and we won't add you to a mailing list.
+Windows downloads right away. On a Mac, ask on the next page and we'll email it to you.
 
 ---
 Page: https://quietsense.org/what-it-does.html
@@ -86,7 +86,7 @@ Bring in responses from Google Forms, SurveyMonkey, Typeform, Qualtrics, Microso
 ## What comes next
 We want it to help with more than fundraising. Program records, case notes and grant reporting are next on the list. Which one comes first depends on what people ask for.
 ## What you need
-ComputerA Windows PC.
+Computer: A Windows PC or a Mac. Windows downloads right away. We send the Mac version by email.
 Memory8 GB or more. With 12 GB or more it uses a larger, more accurate model.
 Disk spaceA one-time download of 2.5 to 5 GB for the AI model, depending on your computer.
 InternetOnly for setup, license checks and updates. Questions work offline.
@@ -972,7 +972,7 @@ If your organization is replacing computers anyway, 16 GB of memory is a good ta
 
 ## How Quietsense uses this
 
-Quietsense is a desktop app for Windows that runs its AI model on your computer. It needs 8 GB of memory, and on machines with 12 GB or more it uses a larger, more accurate model. The model is a one-time download of 2.5 to 5 GB. After setup, you can ask questions about your donor, program and survey files with the Wi-Fi off. The app only goes online for license checks and updates, and those never include your data.
+Quietsense is a desktop app for Windows and Mac that runs its AI model on your computer. It needs 8 GB of memory, and on machines with 12 GB or more it uses a larger, more accurate model. The model is a one-time download of 2.5 to 5 GB. After setup, you can ask questions about your donor, program and survey files with the Wi-Fi off. The app only goes online for license checks and updates, and those never include your data.
 
 ---
 Page: https://quietsense.org/guides/free-and-discounted-ai-tools-for-nonprofits.html
@@ -1169,7 +1169,7 @@ We built it for the gap above. It runs a local model on your computer like the t
 
 It also handles the dull parts: importing messy CSV and Excel exports from donor systems and survey tools, finding duplicates, and cleaning up names and addresses, with your approval before anything changes.
 
-What it isn't: a writing assistant for grant narratives, or a replacement for your donor database. It needs a Windows PC with at least 8 GB of memory and a one-time model download of 2.5 to 5 GB. There's a one-week free trial, and what it does has the full feature list. If you're weighing it against ChatGPT specifically, we wrote a straight comparison.
+What it isn't: a writing assistant for grant narratives, or a replacement for your donor database. It needs a Windows PC or Mac with at least 8 GB of memory and a one-time model download of 2.5 to 5 GB. There's a one-week free trial, and what it does has the full feature list. If you're weighing it against ChatGPT specifically, we wrote a straight comparison.
 
 ## The cloud option, done properly
 
@@ -1215,7 +1215,7 @@ The short answer is that they're built for different things. ChatGPT is a genera
 
 | | ChatGPT | Quietsense |
 |---|---|---|
-| Where it runs | OpenAI's servers | Your Windows PC |
+| Where it runs | OpenAI's servers | Your Windows PC or Mac |
 | Where your file goes | Uploaded to OpenAI | Stays on your computer |
 | Best at | Writing, editing, brainstorming, general questions | Counting, listing and comparing from donor, program and survey files |
 | How it answers data questions | Writes and runs code on the uploaded file | Writes a query, runs it on the full file, shows the result and the steps |
@@ -4524,7 +4524,7 @@ People can ask to see their data, correct it, or have it deleted. If you've uplo
 
 ## Where local AI fits
 
-An AI model that runs on your own computer doesn't send personal data to a provider, so the contract and international transfer questions don't arise for that processing. You're still the controller and still need a lawful basis, transparency and security, as with any data you process in-house. Quietsense works this way: it runs on Windows, reads exports from your own disk, and our privacy page lists exactly what the app sends over the internet, which never includes your data.
+An AI model that runs on your own computer doesn't send personal data to a provider, so the contract and international transfer questions don't arise for that processing. You're still the controller and still need a lawful basis, transparency and security, as with any data you process in-house. Quietsense works this way: it runs on Windows and Mac, reads exports from your own disk, and our privacy page lists exactly what the app sends over the internet, which never includes your data.
 
 ---
 Page: https://quietsense.org/guides/hipaa-ai-and-social-service-nonprofits.html
@@ -4599,7 +4599,7 @@ Have them delete the conversation, turn off training in settings, and tell you w
 1. Keep client records in the systems built for them (your case management or EHR system).
 2. Use cloud AI only with de-identified or summary data, and on organization accounts.
 3. Write a short policy that names client and health information explicitly as off-limits for cloud AI. Our AI policy template has a section for this.
-4. For analysis of client data, use local tools. A spreadsheet works. An AI model that runs on your own computer also keeps the data in-house. Quietsense runs on Windows and reads exports from your own disk; nothing is uploaded. If you're a covered entity, your own HIPAA security obligations still apply to the computer it runs on, as they do to any device holding PHI.
+4. For analysis of client data, use local tools. A spreadsheet works. An AI model that runs on your own computer also keeps the data in-house. Quietsense runs on Windows and Mac and reads exports from your own disk; nothing is uploaded. If you're a covered entity, your own HIPAA security obligations still apply to the computer it runs on, as they do to any device holding PHI.
 
 Use AI for the work it's good at (writing, summarizing public information, working with totals), and keep client information where clients were told it would be.
 

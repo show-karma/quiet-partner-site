@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Download Quietsense for Windows</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="Download Quietsense for Windows and start your free week.">
+<meta name="description" content="Download Quietsense and start your free week.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -20,7 +20,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Quietsense">
 <meta property="og:title" content="Download Quietsense for Windows">
-<meta property="og:description" content="Download Quietsense for Windows and start your free week.">
+<meta property="og:description" content="Download Quietsense and start your free week.">
 <meta property="og:url" content="https://quietsense.org/download.html">
 <meta property="og:image" content="https://quietsense.org/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -47,9 +47,10 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <section class="page-head">
   <div class="wrap">
     <h1>Download Quietsense</h1>
-    <p>For Windows PCs with 8 GB of memory or more. Your free week starts the first time you open the app. There's no account and no card.</p>
-    <p style="margin-top:28px"><a class="btn" id="dl" href="https://github.com/show-karma/quiet-partner-site/releases/download/v0.3.0/quietsense-desktop-0.3.0-setup.exe">Download for Windows</a></p>
-    <p class="mute small">Version 0.3.0, 49 MB.</p>
+    <p>Thanks, you're signed up. Your free week starts the first time you open the app. There's no account and no card.</p>
+    <p style="margin-top:28px"><a class="btn" id="dl" href="https://nonprofitsapi.karmahq.org/v1/desktop/download/windows">Download for Windows</a></p>
+    <p class="mute small">For Windows PCs with 8 GB of memory or more.</p>
+    <p>On a Mac? <a href="mailto:support@karmahq.org?subject=Quietsense%20for%20Mac">Email support@karmahq.org</a> and we'll send you the Mac version.</p>
   </div>
 </section>
 <section class="block">
@@ -97,6 +98,6 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 /* Ad attribution without cookies: keep campaign tags on internal links so a signup on any page is credited to the ad that brought the visitor. */
 (function(){var q=new URLSearchParams(location.search),keep={};["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"].forEach(function(k){if(q.get(k))keep[k]=q.get(k)});if(!Object.keys(keep).length)return;try{window.posthog&&posthog.register(keep)}catch(_){}document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(function(a){var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;for(var k in keep)if(!u.searchParams.has(k))u.searchParams.set(k,keep[k]);a.href=u.toString()})})})();
 </script>
-<script>document.getElementById("dl").addEventListener("click",function(){try{window.posthog&&posthog.capture("download_clicked",{version:"0.3.0"})}catch(_){}});</script>
+<script>document.getElementById("dl").addEventListener("click",function(){try{window.posthog&&posthog.capture("download_clicked",{platform:"windows"})}catch(_){}});</script>
 </body>
 </html>
