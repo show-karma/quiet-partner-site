@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>&quot;AI that runs on your own computer,&quot; explained in plain English · Quietsense</title>
-<meta name="description" content="What it means for an AI model to run locally, why it keeps data private, what kind of computer you need, and how to check whether yours is up to it.">
+<meta name="description" content="What it means when an app says its AI runs on your computer, how to test the claim, and how to check whether your computer can do it.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,11 +19,11 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Quietsense">
 <meta property="og:title" content="&quot;AI that runs on your own computer,&quot; explained in plain English · Quietsense">
-<meta property="og:description" content="What it means for an AI model to run locally, why it keeps data private, what kind of computer you need, and how to check whether yours is up to it.">
+<meta property="og:description" content="What it means when an app says its AI runs on your computer, how to test the claim, and how to check whether your computer can do it.">
 <meta property="og:url" content="https://quietsense.org/guides/ai-on-your-own-computer.html">
 <meta property="og:image" content="https://quietsense.org/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "\"AI that runs on your own computer,\" explained in plain English", "description": "What it means for an AI model to run locally, why it keeps data private, what kind of computer you need, and how to check whether yours is up to it.", "url": "https://quietsense.org/guides/ai-on-your-own-computer.html", "mainEntityOfPage": "https://quietsense.org/guides/ai-on-your-own-computer.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "\"AI that runs on your own computer,\" explained in plain English", "item": "https://quietsense.org/guides/ai-on-your-own-computer.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "\"AI that runs on your own computer,\" explained in plain English", "description": "What it means when an app says its AI runs on your computer, how to test the claim, and how to check whether your computer can do it.", "url": "https://quietsense.org/guides/ai-on-your-own-computer.html", "mainEntityOfPage": "https://quietsense.org/guides/ai-on-your-own-computer.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "\"AI that runs on your own computer,\" explained in plain English", "item": "https://quietsense.org/guides/ai-on-your-own-computer.html"}]}]}</script>
 </head>
 <body>
 
@@ -48,14 +48,13 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
   <div class="wrap">
     <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> AI basics</p>
     <h1>&quot;AI that runs on your own computer,&quot; explained in plain English</h1>
-    <p class="dek">What it means for an AI model to run locally, why it keeps data private, what kind of computer you need, and how to check whether yours is up to it.</p>
+    <p class="dek">What it means when an app says its AI runs on your computer, how to test the claim, and how to check whether your computer can do it.</p>
     <div class="prose">
-<p>Most people's picture of AI is a website: you type into ChatGPT or Claude, and somewhere far away a huge computer works out an answer. So when a product says its AI "runs on your computer," it's fair to wonder what that means and whether it's really true.</p>
-<p>Here's a plain explanation, without jargon.</p>
+<p>When a product says its AI "runs on your computer," it means the model is a file on your hard drive, and your own processor does the work. ChatGPT and Claude don't work that way. They run in a data center, and your files have to go there. You can test the claim by turning off your Wi-Fi and asking the app a question.</p>
 <h2>What an AI model actually is</h2>
-<p>An AI model like the ones behind ChatGPT is, at heart, a very large file of numbers. Those numbers were produced by training on huge amounts of text, and they encode patterns in language. When you ask a question, software uses that file to work out, word by word, a likely response.</p>
+<p>An AI model is a very large file of numbers. Those numbers were produced by training on huge amounts of text, and they encode patterns in language. When you ask a question, software uses that file to work out, word by word, a likely response.</p>
 <p>The biggest models are hundreds of gigabytes or more and need racks of specialized chips. That's why ChatGPT, Claude and Gemini run in data centers.</p>
-<p>But models come in many sizes. Smaller ones, a few gigabytes, can run on an ordinary laptop. Companies like Google, Microsoft, Meta and Mistral release smaller models that anyone can download. They're not as broadly knowledgeable as the giant ones, but they're surprisingly capable at focused tasks.</p>
+<p>Smaller models, a few gigabytes in size, can run on an ordinary laptop. Companies like Google, Microsoft, Meta and Mistral release smaller models that anyone can download. They know less than the giant ones, but they do narrow tasks well.</p>
 <h2>What "running locally" means</h2>
 <p>When an AI app runs locally:</p>
 <ol>
@@ -64,19 +63,17 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <li>Your files are read from your own disk.</li>
 <li>The answer is produced on your machine.</li>
 </ol>
-<p>At no point does your question or your file need to travel over the internet. You can test this yourself: turn off your Wi-Fi and ask a question. If it still works, the AI is running locally.</p>
-<h2>Why that matters for privacy</h2>
-<p>With a cloud AI tool, privacy depends on trust: what the provider does with your data, how long it keeps it, who else can access it, what its settings and contracts say. Those can be fine, but they're promises.</p>
-<p>With local AI, the data isn't sent. There's nothing for the provider to store, train on or lose in a breach. For a nonprofit holding donor gift histories, client case notes or survey responses with personal details, that removes the hardest question.</p>
-<p>One caveat: the app around the model may still use the internet for other things, such as checking for updates, verifying a license, or sending crash reports. A trustworthy local app tells you exactly what it sends and lets you confirm that your data isn't part of it.</p>
+<p>If it still answers with the Wi-Fi off, the AI is running locally.</p>
+<h2>What it means for privacy</h2>
+<p>With a cloud tool, you rely on the provider's settings and contract to control who sees your data and how long it's kept. With local AI the data isn't sent, so the provider has nothing to store, train on or lose in a breach.</p>
+<p>The app around the model may still go online to check for updates, verify a license or send crash reports. Ask the maker what it sends. You should be able to confirm that your data isn't part of it.</p>
 <h2>What you give up</h2>
-<p>Smaller models are less capable than the largest cloud models in some ways:</p>
 <ul>
 <li><strong>General knowledge</strong> is thinner. Don't ask a small local model about obscure history.</li>
 <li><strong>Long, polished writing</strong> is weaker. A grant narrative from scratch is better done with a big cloud model (using non-sensitive inputs).</li>
 <li><strong>Speed</strong> depends on your computer. An answer might take a few seconds on a recent laptop, longer on an older one.</li>
 </ul>
-<p>What they do well is the kind of work where your files are the point: counting and comparing records, sorting comments into themes, finding duplicates, pulling facts out of a document. Well-designed local tools calculate answers from your data directly rather than relying on what the model "remembers," which helps accuracy a lot.</p>
+<p>They're better suited to counting and comparing records, sorting comments into themes, finding duplicates and pulling facts out of a document. For anything with numbers, look for a tool that calculates the answer from your data, because a model that reads rows and estimates will get it wrong.</p>
 <h2>Can your office computer run it?</h2>
 <p>For most small models, here's a rough guide:</p>
 <table>
@@ -122,12 +119,12 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <li><strong>Chromebooks and tablets</strong> generally can't run local models in a useful way.</li>
 <li><strong>Very old machines with 4 GB of memory</strong> will struggle. If that's what you have, local AI may not be practical yet.</li>
 </ul>
-<p>If your organization is replacing computers anyway, 16 GB of memory is a good target. It costs little extra and makes local AI comfortable.</p>
+<p>If your organization is replacing computers anyway, 16 GB of memory is a good target.</p>
 <h2>How Quietsense uses this</h2>
 <p>Quietsense is a desktop app for Windows and Mac that runs its AI model on your computer. It needs 8 GB of memory, and on machines with 12 GB or more it uses a larger, more accurate model. The model is a one-time download of 2.5 to 5 GB. After setup, you can ask questions about your donor, program and survey files with the Wi-Fi off. The app only goes online for license checks and updates, and those never include your data.</p>
     </div>
     <aside class="guide-cta">
-      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <p><b>Quietsense</b> is a desktop app that answers questions about your donor, program and survey files. It runs on your own computer, so nothing is uploaded. It's free for a week.</p>
       <a class="btn sm" href="/#join">Try it free</a>
     </aside>
     <nav class="related" aria-label="Related guides">
@@ -154,7 +151,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
         <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
       </div>
     </div>
-    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+    <div class="fine"><span>© 2027 Karma</span><span>Your data stays on your computer.</span></div>
   </div>
 </footer>
 <script>

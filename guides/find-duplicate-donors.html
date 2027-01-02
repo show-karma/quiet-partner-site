@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to find and merge duplicate donors · Quietsense</title>
-<meta name="description" content="Why donor lists fill up with duplicates, how to find the obvious and not-so-obvious ones in a spreadsheet, and the rules for merging without losing gift history.">
+<meta name="description" content="Spreadsheet formulas for finding duplicate donor records, how to tell a duplicate from a couple, and how to merge without losing gifts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,11 +19,11 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Quietsense">
 <meta property="og:title" content="How to find and merge duplicate donors · Quietsense">
-<meta property="og:description" content="Why donor lists fill up with duplicates, how to find the obvious and not-so-obvious ones in a spreadsheet, and the rules for merging without losing gift history.">
+<meta property="og:description" content="Spreadsheet formulas for finding duplicate donor records, how to tell a duplicate from a couple, and how to merge without losing gifts.">
 <meta property="og:url" content="https://quietsense.org/guides/find-duplicate-donors.html">
 <meta property="og:image" content="https://quietsense.org/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to find and merge duplicate donors", "description": "Why donor lists fill up with duplicates, how to find the obvious and not-so-obvious ones in a spreadsheet, and the rules for merging without losing gift history.", "url": "https://quietsense.org/guides/find-duplicate-donors.html", "mainEntityOfPage": "https://quietsense.org/guides/find-duplicate-donors.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "How to find and merge duplicate donors", "item": "https://quietsense.org/guides/find-duplicate-donors.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to find and merge duplicate donors", "description": "Spreadsheet formulas for finding duplicate donor records, how to tell a duplicate from a couple, and how to merge without losing gifts.", "url": "https://quietsense.org/guides/find-duplicate-donors.html", "mainEntityOfPage": "https://quietsense.org/guides/find-duplicate-donors.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "How to find and merge duplicate donors", "item": "https://quietsense.org/guides/find-duplicate-donors.html"}]}]}</script>
 </head>
 <body>
 
@@ -48,12 +48,10 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
   <div class="wrap">
     <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Data cleanup</p>
     <h1>How to find and merge duplicate donors</h1>
-    <p class="dek">Why donor lists fill up with duplicates, how to find the obvious and not-so-obvious ones in a spreadsheet, and the rules for merging without losing gift history.</p>
+    <p class="dek">Spreadsheet formulas for finding duplicate donor records, how to tell a duplicate from a couple, and how to merge without losing gifts.</p>
     <div class="prose">
-<p>Almost every donor list has duplicates. Someone gives online as "Bob Smith" with a Gmail address, then sends a check as "Robert J. Smith" from the same house, and now you have two donors who each gave once. Duplicates make retention look worse, send two appeals to the same mailbox, and hide your best donors by splitting their giving in half.</p>
-<p>This guide covers how to find them in a spreadsheet, how to decide which ones are real, and how to merge without breaking anything.</p>
+<p>Someone gives online as "Bob Smith" with a Gmail address, then sends a check as "Robert J. Smith" from the same house, and now you have two donors who each gave once. That house gets two appeals, your retention rate drops, and if Bob is a major donor you might not notice.</p>
 <h2>Where duplicates come from</h2>
-<p>Knowing the source helps you find them:</p>
 <ul>
 <li><strong>Online forms and payment processors</strong> create a new record whenever the email or spelling doesn't match exactly.</li>
 <li><strong>Event check-in</strong> and volunteer sign-ups often feed the same database with different conventions.</li>
@@ -62,7 +60,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <li><strong>Imports</strong> from an old system or a spreadsheet that someone ran twice.</li>
 </ul>
 <h2>Step 1: Catch the exact matches</h2>
-<p>Start with the easy ones. In Excel or Google Sheets:</p>
+<p>In Excel or Google Sheets:</p>
 <ol>
 <li>Make a copy of the export. Work on the copy.</li>
 <li>Add a column that cleans the email: <code>=LOWER(TRIM(D2))</code>.</li>
@@ -74,7 +72,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <p>(first name, last name, ZIP). Sort and flag the same way.</p>
 <p>On a typical list of a few thousand records, these two passes find most duplicates.</p>
 <h2>Step 2: Find the near matches</h2>
-<p>The harder ones don't match exactly. Some patterns to look for:</p>
+<p>These won't match exactly, so look for:</p>
 <ul>
 <li><strong>Nicknames.</strong> Bob and Robert, Liz and Elizabeth, Bill and William, Peggy and Margaret. Build a key using last name, street number and ZIP, ignoring first name: <code>=LOWER(C2)&amp;"|"&amp;LEFT(G2,FIND(" ",G2&amp;" ")-1)&amp;"|"&amp;LEFT(F2,5)</code> where G is the street address.</li>
 <li><strong>Typos in last names.</strong> "Johnson" and "Jonhson" at the same address. Sorting by address, then reading down the list, is slow but works for a few thousand rows.</li>
@@ -83,16 +81,16 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 </ul>
 <p>Excel has no built-in fuzzy matching, but Microsoft's free Fuzzy Lookup add-in and Power Query's fuzzy merge can help on larger lists. Both take some setup.</p>
 <h2>Step 3: Decide which pairs are really the same person</h2>
-<p>Not every match is a duplicate. Look at each pair before merging, and be careful with these:</p>
+<p>Look at each pair before merging, and be careful with these:</p>
 <ul>
 <li><strong>Two people at the same address.</strong> Spouses, parent and adult child, roommates. Same last name and address with different first names (not nicknames) are usually two people.</li>
 <li><strong>Jr. and Sr.</strong> Same name, same address, different generations.</li>
 <li><strong>Shared work emails</strong> like info@ or office@ used by several people.</li>
 <li><strong>Common names</strong> in the same ZIP code. There may really be two Maria Garcias in your city.</li>
 </ul>
-<p>A good rule: if you would be embarrassed to send one of them a receipt that includes the other's gift, don't merge.</p>
+<p>If you'd be embarrassed to send one of them a receipt with the other's gift on it, don't merge.</p>
 <h2>Step 4: Merge without losing history</h2>
-<p>If your CRM has a merge function, use it. It moves gifts, notes and soft credits to the surviving record. Doing it by hand in a spreadsheet is where history gets lost.</p>
+<p>If your CRM has a merge function, use it. It moves gifts, notes and soft credits to the surviving record. If you merge by hand in a spreadsheet it's easy to lose some of that.</p>
 <p>Before you merge, decide which record survives. Generally keep the one with:</p>
 <ol>
 <li>The most recent gift (its address and email are most likely current)</li>
@@ -100,8 +98,8 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <li>Any "do not mail," "do not email" or "anonymous" flags from <strong>either</strong> record. If one of the two asked not to be contacted, the merged record should keep that.</li>
 </ol>
 <p>Never change gift amounts or dates while merging. If two records show the same $100 gift on the same day, it may be a genuine duplicate entry, or two separate gifts. Check the payment record before deleting anything.</p>
-<h2>A worked example</h2>
-<p>A youth sports nonprofit has 3,120 donor records. After the two exact-match passes:</p>
+<h2>An example</h2>
+<p>Take a made-up youth sports nonprofit with 3,120 donor records. After the two exact-match passes:</p>
 <table>
 <thead>
 <tr>
@@ -132,17 +130,17 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 </tr>
 </tbody>
 </table>
-<p>After merging 139 pairs, the list drops to about 2,980 donors. Retention for the past year goes from 38% to 43%, because people who looked lapsed under one record had given under the other. Two donors who appeared to give $600 each turn out to be one $1,200 donor, which moves them into the mid-level group.</p>
+<p>Merging 139 pairs brings the list down to about 2,980 donors. Retention for the past year goes from 38% to 43%, because some people who looked lapsed under one record had given under the other. Two donors at $600 each turn out to be one donor at $1,200.</p>
 <h2>Keep it from happening again</h2>
 <ul>
 <li>Turn on duplicate checking in your online donation form, if your CRM offers it.</li>
 <li>Agree on a few data entry rules: full first names in the first-name field, nicknames in a separate field, standard street abbreviations.</li>
-<li>Run the exact-match passes before every major mailing. It takes ten minutes once you've done it once.</li>
+<li>Run the exact-match passes before every major mailing.</li>
 </ul>
-<p>If you'd rather not build the formulas, Quietsense reads the whole list on your own computer, groups likely duplicates (including nicknames and email typos), and lets you merge one set at a time. It won't merge two people who share an address unless you say so, never changes a gift, and every change can be undone.</p>
+<p>Quietsense does this without the formulas. It reads the list on your own computer, groups likely duplicates (nicknames and email typos included) and lets you merge one set at a time. It won't merge two people who share an address unless you say so, it never changes a gift, and you can undo any change.</p>
     </div>
     <aside class="guide-cta">
-      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <p><b>Quietsense</b> is a desktop app that answers questions about your donor, program and survey files. It runs on your own computer, so nothing is uploaded. It's free for a week.</p>
       <a class="btn sm" href="/#join">Try it free</a>
     </aside>
     <nav class="related" aria-label="Related guides">
@@ -169,7 +167,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
         <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
       </div>
     </div>
-    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+    <div class="fine"><span>© 2027 Karma</span><span>Your data stays on your computer.</span></div>
   </div>
 </footer>
 <script>

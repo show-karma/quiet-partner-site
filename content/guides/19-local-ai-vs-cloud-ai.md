@@ -1,17 +1,15 @@
 ---
 title: "Local AI vs cloud AI: what nonprofits should know"
-description: The practical difference between AI that runs on a vendor's servers and AI that runs on your own computer, with the trade-offs in privacy, quality, cost and hardware.
+description: What changes when the AI runs on your own computer: where your files go, how good the answers are, and what hardware you need.
 section: AI basics
 ---
-When people say "AI" today they usually mean a cloud service: ChatGPT, Claude, Gemini, Copilot. You type into a browser or app, your words and files travel to the company's data center, a very large model running on specialized hardware produces an answer, and the answer comes back.
-
-There's another option that has become practical in the last couple of years: a smaller AI model that runs entirely on your own computer. Nothing travels anywhere. For nonprofits holding sensitive donor or client information, the difference matters.
+ChatGPT, Claude, Gemini and Copilot are cloud services. What you type and upload goes to the company's data center, and the answer comes back. A local AI model is a smaller one that you download and run on your own computer, so your files stay there. If you hold sensitive donor or client records, that may be the only kind your policy allows.
 
 ## How each one works
 
-**Cloud AI.** The model lives on the provider's servers. Your computer is just a window into it. You get access to the largest, most capable models, and you need an internet connection. Everything you type or upload is sent to the provider.
+**Cloud AI.** The model lives on the provider's servers. You get the largest, most capable models, you need an internet connection, and everything you type or upload is sent to the provider.
 
-**Local AI.** The model is downloaded once (typically a few gigabytes) and runs on your laptop or desktop. Your files are read from your own disk and the answers are produced on your machine. It works with the Wi-Fi off. Nothing is sent to anyone.
+**Local AI.** The model is downloaded once (typically a few gigabytes) and runs on your laptop or desktop. Your files are read from your own disk and the answers are produced on your machine. It works with the Wi-Fi off.
 
 ## The trade-offs
 
@@ -27,7 +25,7 @@ There's another option that has become practical in the last couple of years: a 
 
 ## What local AI is good at
 
-Smaller models running on a laptop won't match the best cloud models at writing a polished grant narrative from scratch. But they're very capable at focused jobs, especially when the software around them is built for that job:
+A small model on a laptop won't write a grant narrative as well as the best cloud models. It can do narrower jobs well, especially in software built for the purpose:
 
 - Answering questions about a spreadsheet: totals, counts, who gave last year but not this year
 - Sorting survey comments into themes
@@ -35,7 +33,7 @@ Smaller models running on a laptop won't match the best cloud models at writing 
 - Summarizing a document you already have
 - Pulling specific facts out of a file
 
-These are exactly the jobs where the files are most sensitive: donor exports, intake records, case notes, survey responses with personal details.
+Those jobs usually involve your most sensitive files, such as donor exports and case notes.
 
 ## What you need to run it
 
@@ -49,18 +47,18 @@ To check memory on Windows, open Settings, System, About, and look at "Installed
 
 ## Ways to run local AI
 
-- **General-purpose tools** like LM Studio, Ollama or GPT4All let you download open models (from Google, Meta, Microsoft, Mistral and others) and chat with them. They're free, flexible, and aimed at technically comfortable users. You'll need to figure out which model to use and how to get your files into it. Our [comparison of private AI tools](/guides/private-ai-tools-for-nonprofits.html) goes through each one.
+- **General-purpose tools** like LM Studio, Ollama or GPT4All let you download open models (from Google, Meta, Microsoft, Mistral and others) and chat with them. They're free, and they suit people who like software. You'll need to figure out which model to use and how to get your files into it. Our [comparison of private AI tools](/guides/private-ai-tools-for-nonprofits.html) goes through each one.
 - **Purpose-built apps** wrap a local model in software designed for a specific job. Quietsense is one of these: it's built for nonprofit donor, program and survey data, handles importing messy exports, checks its own answers, and never sends your data anywhere.
 
 ## Common questions
 
 **Is local AI really private?**
 
-The model itself doesn't send anything. But the app around it might, for updates, licensing, crash reports or analytics. Check what any local app sends over the network. A good one will tell you exactly.
+The model itself doesn't send anything. But the app around it might, for updates, licensing, crash reports or analytics. Ask what it sends. The maker should be able to tell you exactly.
 
 **Is it as accurate?**
 
-For general knowledge and creative writing, the big cloud models are better. For answering questions about a file you give it, a well-designed local tool can be very accurate, partly because it can calculate answers from your data directly rather than "remembering" them.
+For general knowledge and creative writing, the big cloud models are better. For answering questions about a file you give it, a well-designed local tool can be very accurate, because it can calculate answers from your data.
 
 **Will it slow down my computer?**
 
@@ -70,11 +68,9 @@ While it's answering, yes, it uses a lot of memory and processor. Between questi
 
 Each person runs it on their own computer, on files they have access to. There's no shared server to manage.
 
-## A sensible way to use both
+## Using both
 
-Most organizations end up using both:
+You don't have to choose one:
 
 - **Cloud AI** (on an organization plan) for writing, brainstorming, summarizing public documents and working with totals or de-identified data.
 - **Local AI** for anything with names, contact details, gift histories, case notes or other personal information.
-
-That split lets staff get the benefits of the big models without having to make a judgment call every time someone opens the donor file.

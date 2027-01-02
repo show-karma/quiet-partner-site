@@ -1,15 +1,13 @@
 ---
 title: Standardizing names, addresses and salutations in a donor list
-description: Simple conventions for names, households, addresses and salutations that make a donor list easier to mail, merge and report on, plus spreadsheet fixes for each.
+description: A one-page set of data entry rules for a donor list, and the formulas to bring an existing list into line with them.
 section: Data cleanup
 ---
-Most donor databases don't have a data problem so much as a conventions problem. Five people have entered records over ten years, each with their own habits. One types "St.", another "Street." One puts the spouse in the first name field, another in a separate field. Nothing is exactly wrong, but nothing lines up, and every mailing becomes a cleanup project.
+When five people have entered records over ten years, one types "St." and another types "Street." One puts the spouse in the first name field and another uses a separate field. None of it is wrong, but the records don't match each other, so you end up cleaning the list again before every mailing. Agreeing on a few rules stops that.
 
-This guide covers simple conventions that fix most of it, and how to bring an existing list into line.
+## Agree on the rules first
 
-## Agree on the conventions first
-
-Write down a short data entry guide. One page is enough. Here's a starting point most small organizations can adopt.
+Write down a short data entry guide. One page is enough. You could start with this one.
 
 ### Names
 
@@ -67,11 +65,11 @@ Records with "John and Mary Smith" in the name field need a person to look at th
 
 `=OR(ISNUMBER(SEARCH(" and ",B2)),ISNUMBER(SEARCH("&",B2)))`
 
-and fix them in the CRM by creating a household. It's slow, but it only needs doing once.
+and fix them in the CRM by creating a household. It's slow, but you only do it once.
 
-## A worked example
+## An example
 
-A historical society cleans its 4,200-record mailing list before the annual appeal:
+In this made-up example, a historical society cleans its 4,200-record mailing list before the annual appeal:
 
 | Fix | Records changed |
 |---|---|
@@ -82,10 +80,10 @@ A historical society cleans its 4,200-record mailing list before the annual appe
 | Combined couple names flagged for review | 214 |
 | Apartment numbers moved to the street line | 156 |
 
-None of these changes would have stopped mail from arriving. But after cleanup, the duplicate check found 63 more matches than before, because "45 Elm Street" and "45 Elm St" finally looked the same. That's 63 fewer duplicate appeals and 63 donors whose giving history is now in one place.
+The mail would have arrived without any of this. But after the cleanup, the duplicate check found 63 more matches than before, because "45 Elm Street" and "45 Elm St" now matched.
 
-## Let the mail house do the heavy lifting
+## Ask your mail house for the corrected file
 
-For any sizeable mailing, your mail house or printer will run addresses through CASS certification (USPS address standardization) and NCOA (National Change of Address). That catches moves, bad ZIP codes and undeliverable addresses far better than spreadsheet work. Ask them to return the corrected file and a list of changes, and update your CRM from it.
+For a large mailing, your mail house or printer will run addresses through CASS certification (USPS address standardization) and NCOA (National Change of Address). That catches moves, bad ZIP codes and undeliverable addresses far better than you can in a spreadsheet. Ask them to return the corrected file and a list of changes, and update your CRM from it.
 
-Quietsense handles much of this automatically on your own computer: it flags all-caps names, ZIP codes missing zeros, filler values and likely duplicates, and lets you approve each change. The list of approved changes can be saved so you can make the same fixes in your CRM.
+Quietsense does some of this for you on your own computer. It flags all-caps names, ZIP codes missing zeros, filler values and likely duplicates, and lets you approve each change. The list of approved changes can be saved so you can make the same fixes in your CRM.

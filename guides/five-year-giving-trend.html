@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reading a five-year giving trend without a data analyst · Quietsense</title>
-<meta name="description" content="How to build a simple five-year view of your nonprofit&#x27;s giving, which lines to put on it, how to spot what&#x27;s really changing, and what to tell your board.">
+<meta name="description" content="How to build a five-year table of your giving from a gift export, what to look for in it, and what to tell the board.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,11 +19,11 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Quietsense">
 <meta property="og:title" content="Reading a five-year giving trend without a data analyst · Quietsense">
-<meta property="og:description" content="How to build a simple five-year view of your nonprofit&#x27;s giving, which lines to put on it, how to spot what&#x27;s really changing, and what to tell your board.">
+<meta property="og:description" content="How to build a five-year table of your giving from a gift export, what to look for in it, and what to tell the board.">
 <meta property="og:url" content="https://quietsense.org/guides/five-year-giving-trend.html">
 <meta property="og:image" content="https://quietsense.org/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Reading a five-year giving trend without a data analyst", "description": "How to build a simple five-year view of your nonprofit's giving, which lines to put on it, how to spot what's really changing, and what to tell your board.", "url": "https://quietsense.org/guides/five-year-giving-trend.html", "mainEntityOfPage": "https://quietsense.org/guides/five-year-giving-trend.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Reading a five-year giving trend without a data analyst", "item": "https://quietsense.org/guides/five-year-giving-trend.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Reading a five-year giving trend without a data analyst", "description": "How to build a five-year table of your giving from a gift export, what to look for in it, and what to tell the board.", "url": "https://quietsense.org/guides/five-year-giving-trend.html", "mainEntityOfPage": "https://quietsense.org/guides/five-year-giving-trend.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Reading a five-year giving trend without a data analyst", "item": "https://quietsense.org/guides/five-year-giving-trend.html"}]}]}</script>
 </head>
 <body>
 
@@ -48,10 +48,9 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
   <div class="wrap">
     <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Donor analysis</p>
     <h1>Reading a five-year giving trend without a data analyst</h1>
-    <p class="dek">How to build a simple five-year view of your nonprofit&#x27;s giving, which lines to put on it, how to spot what&#x27;s really changing, and what to tell your board.</p>
+    <p class="dek">How to build a five-year table of your giving from a gift export, what to look for in it, and what to tell the board.</p>
     <div class="prose">
-<p>A single year's results are noisy. A bequest, a viral moment, a canceled gala, a big grant recorded as a donation: any of them can make one year look much better or worse than it really was. A five-year view smooths that out and shows the direction you're actually heading.</p>
-<p>You don't need a data analyst or a dashboard tool. One table and one or two charts from a gift export will do.</p>
+<p>One bequest or a canceled gala can make a single year look much better or worse than it was. Put five years side by side and you can see past that. You need a gift export, one table and a chart or two.</p>
 <h2>Step 1: Build the table</h2>
 <p>From a gift export covering five full years, make a pivot table with year in columns and these rows:</p>
 <ul>
@@ -65,7 +64,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <li>Monthly donors at year end</li>
 </ul>
 <p>Use the same fiscal year boundaries and the same rules about what counts as a gift for every year.</p>
-<p>A worked example for a small environmental nonprofit:</p>
+<p>For example, with invented figures for a small environmental nonprofit:</p>
 <table>
 <thead>
 <tr>
@@ -139,24 +138,22 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <h2>Step 2: Strip out the one-offs</h2>
 <p>Look for single gifts that distort a year: bequests, unusual major gifts, emergency appeal spikes. Add a line for "total excluding gifts over $25,000" (or whatever threshold makes sense). If 2023's jump was one $30,000 bequest, the board should see that.</p>
 <h2>Step 3: Read it</h2>
-<p>The questions to ask:</p>
-<p><strong>Is revenue growing faster or slower than the donor count?</strong> In the example, revenue is up 25% over five years while donors are down 16%. More money from fewer people. That's a sector-wide pattern, and it's a real risk: the organization is increasingly dependent on fewer, larger donors.</p>
+<p><strong>Is revenue growing faster or slower than the donor count?</strong> In the example, revenue is up 25% over five years while donors are down 16%. The same thing is happening across the sector. It means each large donor matters more than they used to.</p>
 <p><strong>Is the base being replaced?</strong> New donors dropped from 610 to 430 a year. Retention is improving, which is good, but not fast enough to offset fewer new donors coming in.</p>
-<p><strong>What's carrying growth?</strong> Gifts of $5,000+ doubled, monthly donors nearly doubled, and the median gift rose steadily. Those are three genuine strengths, and they point at where the growth is coming from.</p>
+<p><strong>What's carrying growth?</strong> Gifts of $5,000+ doubled, monthly donors nearly doubled, and the median gift rose every year.</p>
 <p><strong>What would happen if the trend continued?</strong> At this rate, the donor count falls below 1,400 within two years. Revenue might hold if large gifts keep rising, but losing two or three major donors would hurt badly.</p>
-<h2>Step 4: Chart only what matters</h2>
-<p>Two charts usually tell the story:</p>
+<h2>Step 4: Make two charts</h2>
 <ol>
-<li><strong>Total raised and number of donors on the same chart</strong> (revenue as bars, donors as a line on a second axis, or two small charts side by side). The diverging lines make the "more from fewer" pattern obvious.</li>
-<li><strong>New vs retained donors each year</strong> as stacked bars. Shows whether the base is being replaced.</li>
+<li><strong>Total raised and number of donors on the same chart</strong> (revenue as bars, donors as a line on a second axis, or two small charts side by side). You'll see one rise while the other falls.</li>
+<li><strong>New vs retained donors each year</strong> as stacked bars. If the new-donor bar keeps shrinking, you aren't replacing the people you lose.</li>
 </ol>
-<p>Keep charts simple: no 3D, no more than two or three series, clear labels with the actual numbers.</p>
+<p>Label the charts with the actual numbers, and don't put more than two or three series on one.</p>
 <h2>Step 5: Write three sentences for the board</h2>
 <blockquote>
 <p>Over five years, giving has grown 25% while the number of donors has fallen 16%. Growth has come from larger gifts and monthly donors: gifts of $5,000 or more doubled, and monthly donors nearly doubled. We're bringing in fewer new donors each year, and that's the trend we most need to reverse.</p>
 </blockquote>
 <p>Then propose one or two actions: an acquisition push, a referral program, a renewed focus on first-time donor retention.</p>
-<h2>Common pitfalls</h2>
+<h2>Mistakes to avoid</h2>
 <ul>
 <li><strong>Comparing a partial current year</strong> to full past years. Use completed years, or compare year-to-date against the same date in past years.</li>
 <li><strong>Changes in how gifts were recorded.</strong> If you switched CRMs in 2024 and event tickets started being recorded as gifts, the trend will show a false jump. Note it.</li>
@@ -164,10 +161,10 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <li><strong>Inflation.</strong> Over five years, a flat revenue line is a real-terms decline. Worth a footnote.</li>
 </ul>
 <h2>Faster ways</h2>
-<p>Once the pivot is built, you can update it each year by adding the new year's export. Or ask in plain English: Quietsense can answer "How has giving changed over the last five years?" from your export on your own computer, with a chart and a note when the current year isn't finished yet, and follow-ups like "and the number of donors each year?"</p>
+<p>Once the pivot is built, you can update it each year by adding the new year's export. Quietsense can also answer "How has giving changed over the last five years?" from your export on your own computer. It draws the chart and notes when the current year isn't finished yet.</p>
     </div>
     <aside class="guide-cta">
-      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <p><b>Quietsense</b> is a desktop app that answers questions about your donor, program and survey files. It runs on your own computer, so nothing is uploaded. It's free for a week.</p>
       <a class="btn sm" href="/#join">Try it free</a>
     </aside>
     <nav class="related" aria-label="Related guides">
@@ -194,7 +191,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
         <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
       </div>
     </div>
-    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+    <div class="fine"><span>© 2027 Karma</span><span>Your data stays on your computer.</span></div>
   </div>
 </footer>
 <script>

@@ -1,21 +1,21 @@
 ---
 title: How to calculate donor retention rate, with a worked example
-description: The standard donor retention formula, the choices that change the number, and how to split it into first-time and repeat retention so it tells you something.
+description: The standard formula, the choices that change the result, and how to split first-time donors from repeat donors in a spreadsheet.
 section: Donor analysis
 ---
-Donor retention rate is the share of last year's donors who gave again this year. The formula is simple:
+Donor retention rate is the share of last year's donors who gave again this year. The formula is:
 
 **Retention rate = donors who gave in both years ÷ donors who gave last year**
 
 If 800 people gave in 2025 and 340 of them also gave in 2026, retention is 340 ÷ 800 = 42.5%.
 
-That's the whole calculation. The hard part is the choices around it, because two people can run the "same" formula on the same file and get numbers ten points apart.
+Two people can still run that formula on the same file and get numbers ten points apart, because of the choices below.
 
 ## The choices that change the answer
 
 ### Which years
 
-Compare complete years. Retention for "2026" calculated in October will look terrible, because many donors give in November and December. If you need a mid-year number, compare against the same point last year: donors who gave in 2024 and also gave between January 1 and October 15, 2025, against the same window in 2026.
+Compare complete years. If you calculate 2026 in October it will look terrible, because so many people give in November and December. If you need a mid-year number, compare against the same point last year: donors who gave in 2024 and also gave between January 1 and October 15, 2025, against the same window in 2026.
 
 Use your fiscal year if that's what the board sees. Just say which one you used.
 
@@ -28,15 +28,15 @@ Decide this once and write it down:
 - Do gifts made through a donor-advised fund or employer match get credited to the person, the fund, or both?
 - Is a married couple one donor or two?
 
-The last one matters more than people expect. If your CRM stores couples as two records and credits gifts to whichever spouse's card was used, your retention will look lower than it really is.
+Watch the last one. If your CRM stores couples as two records and credits gifts to whichever spouse's card was used, your retention will look lower than it really is.
 
 ### Gifts that come back later
 
-Some people skip a year and return. They don't count as retained this year, but they also aren't new donors when they come back. Most reports call them "recaptured" or "reactivated." Track them separately. If a lot of your "new donors" are really returning lapsed donors, that's useful to know.
+Some people skip a year and return. They weren't retained, and they aren't new donors when they come back either. Most reports call them "recaptured" or "reactivated." Track them separately. Otherwise they inflate your count of new donors.
 
-## A worked example
+## An example
 
-A small arts nonprofit exports its gifts for 2024 to 2026. Using calendar years:
+Here's the calculation for an imaginary arts nonprofit, using calendar years:
 
 | | Count |
 |---|---|
@@ -52,7 +52,7 @@ Now split the 2025 donors by whether 2025 was their first gift ever:
 | Repeat donors (gave before 2025): 770 | 422 | 54.8% |
 | All: 1,240 | 520 | 41.9% |
 
-The overall number hides the story. Repeat donors are doing fine. First-time donors mostly disappear after one gift. That points at what to work on: the thank-you, the welcome series, and the ask for the second gift. Nothing about the overall 41.9% would have told you that.
+More than half the repeat donors came back. Only one in five first-time donors did, so this organization should look at what happens after a first gift: how fast the thank-you goes out, and when it asks again.
 
 ## How to calculate it in Excel or Google Sheets
 
@@ -73,11 +73,11 @@ Donor retention counts people. Dollar retention (sometimes called revenue retent
 
 **Dollar retention = this year's giving from retained donors ÷ last year's giving from all of last year's donors**
 
-If 2025 donors gave $310,000 in total, and the ones who came back gave $214,000 in 2026, dollar retention is 69%. It's usually much higher than donor retention, because larger donors are more loyal. If it isn't, look at your top donors first.
+If 2025 donors gave $310,000 in total, and the ones who came back gave $214,000 in 2026, dollar retention is 69%. Larger donors tend to come back more often, so this is usually well above donor retention. If yours isn't, look at what your top donors did.
 
 ## What's a good number?
 
-Across the US sector, retention has hovered in the low 40s for years. The [Fundraising Effectiveness Project](https://www.donorperfect.com/nonprofit-technology-blog/fundraising-software/afp-fep-q4-2025/) reported about 43% for 2025, with first-time donor retention far lower, typically around 20%. Your own trend matters more than the benchmark. A food bank that went viral during a crisis and is now at 35% may be doing better than an organization steady at 45% with no new donors.
+Across the US sector, retention has hovered in the low 40s for years. The [Fundraising Effectiveness Project](https://www.donorperfect.com/nonprofit-technology-blog/fundraising-software/afp-fep-q4-2025/) reported about 43% for 2025, with first-time donor retention far lower, typically around 20%. Compare yourself with your own past years before you compare with that. A food bank that picked up thousands of one-time donors in a crisis might drop to 35% the next year and still be in better shape than it was.
 
 ## Things to check before you report it
 
@@ -85,8 +85,6 @@ Across the US sector, retention has hovered in the low 40s for years. The [Fundr
 - Test gifts, staff gifts and $0 records are removed.
 - Refunded or bounced gifts are excluded.
 - You used the same gift types for both years.
-- The denominator is last year's donors, not this year's. This mistake is more common than it sounds.
+- The denominator is last year's donors, not this year's.
 
-For the other ways to get this number with AI, and what each one gets wrong, see [AI tools for analyzing donor data](/guides/ai-tools-for-donor-data-analysis.html).
-
-If you'd rather ask than build it, Quietsense will calculate retention from your own export, split by first-time and repeat, on your own computer. You can ask "what was retention last year?" and then "just for donors who gave under $100."
+You can also get this number from AI tools, though [they make mistakes of their own](/guides/ai-tools-for-donor-data-analysis.html). In Quietsense you'd open the export and ask "what was retention last year?" and then "just for donors who gave under $100."

@@ -1,11 +1,11 @@
 ---
 title: Data retention for nonprofits, in plain terms
-description: How long a small nonprofit should keep donor, client, volunteer and staff records, what the law and good practice say, and how to write a simple retention schedule.
+description: How long to keep donor, client, volunteer and staff records, and how to write a one-page schedule for getting rid of them.
 section: Privacy and compliance
 ---
-Most small nonprofits keep everything forever. Old donor exports in shared drives, intake forms from 2011 in a filing cabinet, a spreadsheet of volunteer background check results from three directors ago. It feels safe, because you might need it. In fact, every record you keep is something that can be lost, breached or misused, and some of it you're not supposed to keep at all.
+If you still have intake forms from 2011 in a filing cabinet, you're not unusual. But any record you keep can be lost or stolen, and some of them you aren't supposed to keep at all. A retention schedule lists what you keep, for how long, and how you get rid of it.
 
-A simple retention schedule says what you keep, for how long, and how you get rid of it. This guide covers how to write one. It's general information, not legal advice; check rules for your state or country, and your grant agreements.
+This is general information and not legal advice. Check the rules for your state or country, and your grant agreements.
 
 ## The two principles
 
@@ -30,16 +30,16 @@ These are commonly used periods for US nonprofits. Your obligations may differ.
 | Client and program participant records | As required by grants, contracts, licensing and law | Varies widely; often specified by the funder |
 | Old exports, spreadsheets and copies | Delete when the task is done | No reason to keep duplicates |
 
-## The forgotten category: copies
+## Don't forget the copies
 
-In most small offices, the bigger risk is the copies:
+The database is probably fine. These are easier to lose track of:
 
 - Donor exports saved to desktops and shared drives for one-off tasks years ago
 - Attachments in email with full donor or client lists
 - Spreadsheets on former staff members' laptops
 - Files uploaded to AI tools, survey platforms or free online converters
 
-A sensible rule: **exports are temporary.** Do the analysis, save the results (totals, not records), and delete the export. Make it part of your AI and data policy.
+Treat exports as temporary. Do the analysis, save the results (totals, not records), and delete the export. Make it part of your AI and data policy.
 
 ## Donor data specifically
 
@@ -72,4 +72,4 @@ Client records are often governed by grant agreements, government contracts, lic
 
 ## Where AI fits
 
-Every upload to a cloud AI service creates another copy, held under someone else's retention policy. That's a reason to keep personal data out of cloud AI where you can, and to delete conversations that contained any. Tools that run on your own computer, like Quietsense, don't create a copy elsewhere: the file stays where it was, and deleting it is up to you.
+Every upload to a cloud AI service makes another copy, kept under someone else's retention policy. Keep personal data out of those tools where you can, and delete any conversation that contained some. A tool that runs on your own computer, like Quietsense, doesn't send a copy to anyone, so you only have your own files to delete.

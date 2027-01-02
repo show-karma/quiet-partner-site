@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to calculate donor retention rate, with a worked example · Quietsense</title>
-<meta name="description" content="The standard donor retention formula, the choices that change the number, and how to split it into first-time and repeat retention so it tells you something.">
+<meta name="description" content="The standard formula, the choices that change the result, and how to split first-time donors from repeat donors in a spreadsheet.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,11 +19,11 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Quietsense">
 <meta property="og:title" content="How to calculate donor retention rate, with a worked example · Quietsense">
-<meta property="og:description" content="The standard donor retention formula, the choices that change the number, and how to split it into first-time and repeat retention so it tells you something.">
+<meta property="og:description" content="The standard formula, the choices that change the result, and how to split first-time donors from repeat donors in a spreadsheet.">
 <meta property="og:url" content="https://quietsense.org/guides/donor-retention-rate.html">
 <meta property="og:image" content="https://quietsense.org/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to calculate donor retention rate, with a worked example", "description": "The standard donor retention formula, the choices that change the number, and how to split it into first-time and repeat retention so it tells you something.", "url": "https://quietsense.org/guides/donor-retention-rate.html", "mainEntityOfPage": "https://quietsense.org/guides/donor-retention-rate.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "How to calculate donor retention rate, with a worked example", "item": "https://quietsense.org/guides/donor-retention-rate.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to calculate donor retention rate, with a worked example", "description": "The standard formula, the choices that change the result, and how to split first-time donors from repeat donors in a spreadsheet.", "url": "https://quietsense.org/guides/donor-retention-rate.html", "mainEntityOfPage": "https://quietsense.org/guides/donor-retention-rate.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "How to calculate donor retention rate, with a worked example", "item": "https://quietsense.org/guides/donor-retention-rate.html"}]}]}</script>
 </head>
 <body>
 
@@ -48,15 +48,15 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
   <div class="wrap">
     <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Donor analysis</p>
     <h1>How to calculate donor retention rate, with a worked example</h1>
-    <p class="dek">The standard donor retention formula, the choices that change the number, and how to split it into first-time and repeat retention so it tells you something.</p>
+    <p class="dek">The standard formula, the choices that change the result, and how to split first-time donors from repeat donors in a spreadsheet.</p>
     <div class="prose">
-<p>Donor retention rate is the share of last year's donors who gave again this year. The formula is simple:</p>
+<p>Donor retention rate is the share of last year's donors who gave again this year. The formula is:</p>
 <p><strong>Retention rate = donors who gave in both years ÷ donors who gave last year</strong></p>
 <p>If 800 people gave in 2025 and 340 of them also gave in 2026, retention is 340 ÷ 800 = 42.5%.</p>
-<p>That's the whole calculation. The hard part is the choices around it, because two people can run the "same" formula on the same file and get numbers ten points apart.</p>
+<p>Two people can still run that formula on the same file and get numbers ten points apart, because of the choices below.</p>
 <h2>The choices that change the answer</h2>
 <h3>Which years</h3>
-<p>Compare complete years. Retention for "2026" calculated in October will look terrible, because many donors give in November and December. If you need a mid-year number, compare against the same point last year: donors who gave in 2024 and also gave between January 1 and October 15, 2025, against the same window in 2026.</p>
+<p>Compare complete years. If you calculate 2026 in October it will look terrible, because so many people give in November and December. If you need a mid-year number, compare against the same point last year: donors who gave in 2024 and also gave between January 1 and October 15, 2025, against the same window in 2026.</p>
 <p>Use your fiscal year if that's what the board sees. Just say which one you used.</p>
 <h3>Who counts as a donor</h3>
 <p>Decide this once and write it down:</p>
@@ -66,11 +66,11 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <li>Do gifts made through a donor-advised fund or employer match get credited to the person, the fund, or both?</li>
 <li>Is a married couple one donor or two?</li>
 </ul>
-<p>The last one matters more than people expect. If your CRM stores couples as two records and credits gifts to whichever spouse's card was used, your retention will look lower than it really is.</p>
+<p>Watch the last one. If your CRM stores couples as two records and credits gifts to whichever spouse's card was used, your retention will look lower than it really is.</p>
 <h3>Gifts that come back later</h3>
-<p>Some people skip a year and return. They don't count as retained this year, but they also aren't new donors when they come back. Most reports call them "recaptured" or "reactivated." Track them separately. If a lot of your "new donors" are really returning lapsed donors, that's useful to know.</p>
-<h2>A worked example</h2>
-<p>A small arts nonprofit exports its gifts for 2024 to 2026. Using calendar years:</p>
+<p>Some people skip a year and return. They weren't retained, and they aren't new donors when they come back either. Most reports call them "recaptured" or "reactivated." Track them separately. Otherwise they inflate your count of new donors.</p>
+<h2>An example</h2>
+<p>Here's the calculation for an imaginary arts nonprofit, using calendar years:</p>
 <table>
 <thead>
 <tr>
@@ -120,7 +120,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 </tr>
 </tbody>
 </table>
-<p>The overall number hides the story. Repeat donors are doing fine. First-time donors mostly disappear after one gift. That points at what to work on: the thank-you, the welcome series, and the ask for the second gift. Nothing about the overall 41.9% would have told you that.</p>
+<p>More than half the repeat donors came back. Only one in five first-time donors did, so this organization should look at what happens after a first gift: how fast the thank-you goes out, and when it asks again.</p>
 <h2>How to calculate it in Excel or Google Sheets</h2>
 <p>You need a gift-level export: donor ID, date, amount.</p>
 <ol>
@@ -135,22 +135,21 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <h2>Dollar retention</h2>
 <p>Donor retention counts people. Dollar retention (sometimes called revenue retention) asks how much of last year's money came back from the same donors:</p>
 <p><strong>Dollar retention = this year's giving from retained donors ÷ last year's giving from all of last year's donors</strong></p>
-<p>If 2025 donors gave $310,000 in total, and the ones who came back gave $214,000 in 2026, dollar retention is 69%. It's usually much higher than donor retention, because larger donors are more loyal. If it isn't, look at your top donors first.</p>
+<p>If 2025 donors gave $310,000 in total, and the ones who came back gave $214,000 in 2026, dollar retention is 69%. Larger donors tend to come back more often, so this is usually well above donor retention. If yours isn't, look at what your top donors did.</p>
 <h2>What's a good number?</h2>
-<p>Across the US sector, retention has hovered in the low 40s for years. The <a href="https://www.donorperfect.com/nonprofit-technology-blog/fundraising-software/afp-fep-q4-2025/">Fundraising Effectiveness Project</a> reported about 43% for 2025, with first-time donor retention far lower, typically around 20%. Your own trend matters more than the benchmark. A food bank that went viral during a crisis and is now at 35% may be doing better than an organization steady at 45% with no new donors.</p>
+<p>Across the US sector, retention has hovered in the low 40s for years. The <a href="https://www.donorperfect.com/nonprofit-technology-blog/fundraising-software/afp-fep-q4-2025/">Fundraising Effectiveness Project</a> reported about 43% for 2025, with first-time donor retention far lower, typically around 20%. Compare yourself with your own past years before you compare with that. A food bank that picked up thousands of one-time donors in a crisis might drop to 35% the next year and still be in better shape than it was.</p>
 <h2>Things to check before you report it</h2>
 <ul>
 <li>Duplicates are merged, so one person isn't counted as a lost donor and a new one.</li>
 <li>Test gifts, staff gifts and $0 records are removed.</li>
 <li>Refunded or bounced gifts are excluded.</li>
 <li>You used the same gift types for both years.</li>
-<li>The denominator is last year's donors, not this year's. This mistake is more common than it sounds.</li>
+<li>The denominator is last year's donors, not this year's.</li>
 </ul>
-<p>For the other ways to get this number with AI, and what each one gets wrong, see <a href="/guides/ai-tools-for-donor-data-analysis.html">AI tools for analyzing donor data</a>.</p>
-<p>If you'd rather ask than build it, Quietsense will calculate retention from your own export, split by first-time and repeat, on your own computer. You can ask "what was retention last year?" and then "just for donors who gave under $100."</p>
+<p>You can also get this number from AI tools, though <a href="/guides/ai-tools-for-donor-data-analysis.html">they make mistakes of their own</a>. In Quietsense you'd open the export and ask "what was retention last year?" and then "just for donors who gave under $100."</p>
     </div>
     <aside class="guide-cta">
-      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <p><b>Quietsense</b> is a desktop app that answers questions about your donor, program and survey files. It runs on your own computer, so nothing is uploaded. It's free for a week.</p>
       <a class="btn sm" href="/#join">Try it free</a>
     </aside>
     <nav class="related" aria-label="Related guides">
@@ -177,7 +176,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
         <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
       </div>
     </div>
-    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+    <div class="fine"><span>© 2027 Karma</span><span>Your data stays on your computer.</span></div>
   </div>
 </footer>
 <script>

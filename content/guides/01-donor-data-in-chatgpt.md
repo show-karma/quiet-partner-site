@@ -1,40 +1,34 @@
 ---
 title: Is it safe to put donor data into ChatGPT?
-description: What actually happens to a donor list you upload to ChatGPT, what your privacy policy probably promised, and safer ways to get the same answers.
+description: What happens to a donor list you upload to ChatGPT, and how to get the same answers without uploading names.
 section: AI basics
 ---
-Short answer: it depends on which version of ChatGPT you use, what your privacy policy told donors, and what is in the file. For most small nonprofits on a free or Plus account, uploading a full donor export with names, addresses and gift history is a bad idea. Not because something terrible will definitely happen, but because you can't take it back, and you probably told donors you wouldn't do it.
-
-Here is how to think it through, and what to do instead when you still need the analysis.
+Usually not. If you're on a free or Plus account, don't upload a full donor export with names, addresses and gift history. You can't take it back afterward, and your privacy policy may well say you wouldn't do it. On an organization plan it's less risky, but the policy question is the same.
 
 ## What happens when you upload a file
 
-When you drop a spreadsheet into ChatGPT, the file goes to OpenAI's servers. The model reads it there, not on your laptop. That's true of every cloud AI tool, including Claude, Gemini and Copilot. The question isn't whether the data leaves your organization. It does. The question is what the company is allowed to do with it once it has it.
-
-For OpenAI, that depends on your plan:
+When you drop a spreadsheet into ChatGPT, the file goes to OpenAI's servers. The model reads it there, not on your laptop. The same goes for Claude, Gemini and Copilot. What OpenAI may do with the file after that depends on your plan:
 
 - **Free and Plus accounts.** By default, OpenAI may use your conversations to train its models. You can turn this off in Settings under Data Controls, or use a Temporary Chat. OpenAI explains this on its page about [how your data is used to improve model performance](https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/).
 - **Business (formerly Team) and Enterprise.** OpenAI says it does not train on business data by default, and offers a data processing agreement. See its [enterprise privacy page](https://openai.com/enterprise-privacy/).
 
-Turning off training is worth doing, but it isn't the same as the data never being stored. Conversations are still kept on OpenAI's systems for some period, for abuse monitoring and legal reasons, and a staff member's personal account is outside your organization's control entirely.
+Turn training off if it's on. OpenAI still keeps conversations for a period, for abuse monitoring and legal reasons. And if the account is a staff member's own, your organization has no control over it.
 
-If your team uses Claude instead, the rules are different in the details. We cover them in [Is it safe to put donor data into Claude?](/guides/donor-data-in-claude.html)
+The rules for Claude are a little different. See [Is it safe to put donor data into Claude?](/guides/donor-data-in-claude.html)
 
-## The question most people skip: what did you promise?
+## What did you promise donors?
 
 Open your website's privacy policy and read the section about donor information. Many nonprofit privacy policies include a line like "we do not share your personal information with third parties except as needed to process your gift." Some say donor information is only used by staff. If yours says something like that, uploading the donor file to a consumer AI tool is hard to square with it, whatever OpenAI's settings are.
 
-Then check three more places:
+Then check:
 
 1. **Your CRM or database agreement.** Some vendors restrict exporting data to other services.
 2. **Grant agreements.** Government and some foundation grants carry data rules, especially for client or program data.
-3. **Your board.** A growing number of boards have adopted an AI policy. If yours hasn't, the person asking "can I upload this?" shouldn't be the one deciding alone.
+3. **Your board.** If there's no AI policy yet, a staff member shouldn't have to decide this alone.
 
-If you're in the UK or EU, donor data falls under GDPR, and sending it to a US service needs a lawful basis and proper safeguards. If you work with health information in the US, HIPAA rules are much stricter than anything here. We cover both in separate guides.
+If you're in the UK or EU, donor data falls under GDPR, and sending it to a US service needs a lawful basis and proper safeguards. If you work with health information in the US, HIPAA rules are much stricter than anything here. We have separate guides on [GDPR](/guides/gdpr-and-ai-for-small-charities.html) and [HIPAA](/guides/hipaa-ai-and-social-service-nonprofits.html).
 
-## Not all donor data carries the same risk
-
-It helps to sort what's in the export before deciding.
+## Which fields are risky
 
 | Field | Risk if it leaks or is misused |
 |---|---|
@@ -44,9 +38,9 @@ It helps to sort what's in the export before deciding.
 | Gift amounts and dates with an ID number only | Lower, as long as the ID can't be looked up outside your system. |
 | Totals by month, fund or campaign | Low. No individuals. |
 
-That last row is the key to the safe options below.
+Most of the options below work by getting you from the top of that table to the bottom.
 
-## Three safer ways to get the same answer
+## Safer ways to get the same answer
 
 ### 1. Remove the people before you upload
 
@@ -59,19 +53,19 @@ Before uploading:
 3. Replace the donor ID with a new number if your IDs appear on receipts or in emails. A simple way in Excel: add a column with `=ROW()-1`, then delete the original ID column.
 4. Keep city or ZIP only if you need it for the question, and consider trimming ZIP codes to the first three digits.
 
-This is called de-identifying, and it isn't perfect. A donor who gave $50,000 on one date in a small town can still be recognized. But it removes most of the risk for most questions.
+Someone who knows your town could still work out who gave $50,000 on a particular date, so look for gifts like that and take them out too.
 
-### 2. Summarize first, ask second
+### 2. Upload totals
 
-If the question is about trends, give the AI totals, not records. A pivot table of giving by month and fund, pasted as text, is enough for ChatGPT to help you write the board summary or spot a pattern. It never sees a single donor.
+For a question about trends, the AI doesn't need individual records. A pivot table of giving by month and fund, pasted as text, is enough for ChatGPT to help you write the board summary or spot a pattern.
 
 ### 3. Use a tool that runs on your own computer
 
-The alternative is an AI model that runs locally, on the machine in front of you. The file is read from your hard drive and the answer is produced there. Nothing is uploaded, so the questions about training, retention and third parties don't come up. This is the approach Quietsense takes, and it's the reason we built it: plenty of nonprofits have the data and the questions, but a policy that says the data stays in-house. Free local apps exist too; our [comparison of private AI tools](/guides/private-ai-tools-for-nonprofits.html) covers them, and [AI tools for analyzing donor data](/guides/ai-tools-for-donor-data-analysis.html) lays out every route side by side.
+Some AI models are small enough to run on an office computer. The app reads the file from your hard drive and works out the answer there, so nothing is uploaded. We make one of these, Quietsense, for nonprofits whose policy says donor data stays in-house. There are free ones too. Our [comparison of private AI tools](/guides/private-ai-tools-for-nonprofits.html) covers them, and [AI tools for analyzing donor data](/guides/ai-tools-for-donor-data-analysis.html) compares them with the cloud options.
 
-Local tools have trade-offs. They need a reasonably recent computer, the models are smaller than the ones behind ChatGPT, and they're better at specific jobs (counting, comparing, summarizing your own data) than at open-ended writing.
+You'll need a fairly recent computer. The models are also smaller than the ones behind ChatGPT. They can count and compare your records, but ChatGPT is the better writer.
 
-## A quick checklist before anyone uploads
+## Before anyone uploads
 
 - Does the file contain names, contact details or notes? If yes, remove them or stop.
 - Is the person using a personal ChatGPT account? If yes, use an organization account or a different approach.
@@ -79,8 +73,6 @@ Local tools have trade-offs. They need a reasonably recent computer, the models 
 - Does your privacy policy allow sharing donor data with service providers like this?
 - Would you be comfortable telling a major donor exactly what you uploaded?
 
-That last question tends to settle it. If the honest answer is "I'd rather they didn't know," that's your answer.
-
 ## What to tell staff
 
-Staff are often already doing this, usually with good intentions and a deadline. Banning AI outright tends to push it out of sight. A clearer rule works better: summaries and de-identified files are fine in approved tools, raw donor and client records are not, and here is the tool to use when you need to work with the real data. Writing that down is the start of an AI policy, which is the subject of its own guide.
+Someone on your staff has probably uploaded something already, with a deadline and good intentions. If you ban AI they'll keep using it and stop mentioning it. Tell them instead that summaries and de-identified files are fine in approved tools, that raw donor and client records aren't, and which tool to use when they need the real data. Our [AI policy template](/guides/nonprofit-ai-policy.html) has wording for this.

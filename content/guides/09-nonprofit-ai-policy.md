@@ -1,23 +1,17 @@
 ---
 title: How to write a nonprofit AI use policy, with a template
-description: What a short, usable AI policy for a small nonprofit should cover, a one-page template you can adapt, and how to get it adopted without a committee.
+description: A one-page AI policy template for a small nonprofit, with the decisions you'll need to make before you adopt it.
 section: AI basics
 ---
-If anyone on your staff uses ChatGPT, Claude, Gemini or Copilot for work, you already have an AI policy. It's just unwritten, and every person is making it up as they go. Writing it down protects donors and clients, and it protects staff, who are often unsure what they're allowed to do.
+If your staff use ChatGPT, Claude, Gemini or Copilot for work, each of them is already deciding what's safe to paste in. A written policy means they don't have to guess. Keep it to a page or two so that people read it. There's a template below.
 
-A policy for a small nonprofit doesn't need to be long. One or two pages that people actually read beats a twelve-page document that sits in a shared drive.
-
-## What a good policy does
-
-It answers the questions staff are already asking:
+## What it should answer
 
 1. Which AI tools can I use for work?
 2. What information can I put into them?
 3. What do I need to check before using what it produces?
 4. Do I need to tell anyone I used it?
 5. Who do I ask when I'm not sure?
-
-If your policy answers those five clearly, it's doing its job. Everything else is detail.
 
 ## The template
 
@@ -59,11 +53,9 @@ Adapt the bracketed parts. Delete anything that doesn't apply.
 
 ## Decisions you'll need to make
 
-The template has a few choices built in. Here's how to think about them.
-
 ### Organization accounts or personal ones?
 
-Organization accounts, almost always. With a business plan (ChatGPT Business, Claude Team, Copilot through Microsoft 365), the vendor typically doesn't train on your data by default, an admin controls who has access, and when someone leaves you can close their account. Anthropic and OpenAI both offer nonprofit pricing, which makes a couple of seats affordable for most budgets.
+Organization accounts. With a business plan (ChatGPT Business, Claude Team, Copilot through Microsoft 365), the vendor typically doesn't train on your data by default, an admin controls who has access, and when someone leaves you can close their account. Anthropic and OpenAI both offer nonprofit pricing, which makes a couple of seats affordable for most budgets.
 
 ### Names removed, or not at all?
 
@@ -71,11 +63,11 @@ Some organizations allow de-identified donor data in cloud tools; others ban don
 
 ### Board approval or ED approval?
 
-For a short operational policy, the executive director can usually adopt it. Many boards will want to see it anyway, and an AI policy is a good, concrete topic for a board meeting. If you handle health, education or government-funded program data, involve the board and check grant terms.
+For a short operational policy, the executive director can usually adopt it. Many boards will want to see it anyway, so put it on an agenda. If you handle health, education or government-funded program data, involve the board and check grant terms.
 
 ## How to get it adopted
 
-1. **Ask staff what they're already using.** Make it clear nobody's in trouble. You'll learn which tools matter and which uses are risky.
+1. **Ask staff what they're already using.** Make it clear nobody's in trouble.
 2. **Draft from the template** in an hour. Don't form a committee.
 3. **Share it at a staff meeting** with two or three real examples: "This is fine. This needs names removed first. This isn't OK."
 4. **Set up the approved tools** at the same time. A policy that says "use the organization account" only works if there is one.
@@ -83,9 +75,9 @@ For a short operational policy, the executive director can usually adopt it. Man
 
 ## Common mistakes
 
-- **Banning AI entirely.** Staff keep using it on their phones and stop asking questions. You lose visibility without reducing risk.
+- **Banning AI entirely.** Staff keep using it on their phones and stop asking questions.
 - **Copying a large organization's policy.** A 15-page policy written for a hospital system won't be read at a 6-person nonprofit.
-- **No approved alternative.** If the policy forbids putting donor data into ChatGPT but offers no other way to answer donor questions, people will work around it. Give them a tool that fits the rule.
+- **No approved alternative.** If the policy forbids putting donor data into ChatGPT but offers no other way to answer donor questions, people will work around it.
 - **Forgetting volunteers.** Volunteers who handle donor or client information should follow the same rules.
 
-A clear, short policy, reviewed every so often, covers most of the risk for a small nonprofit with very little overhead. It also makes it much easier to answer a donor or funder who asks, "How do you use AI?"
+When a donor or funder asks how you use AI, you can send them this.

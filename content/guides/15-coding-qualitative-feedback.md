@@ -1,24 +1,22 @@
 ---
 title: Coding qualitative feedback into themes you can trust
-description: How to build a codebook, apply it consistently, check it with a second reader, and avoid the shortcuts that make qualitative findings unreliable.
+description: How to write a codebook for survey comments or interview notes, and check with a second reader that you've applied it the same way throughout.
 section: Surveys and programs
 ---
-Coding is the step that turns comments, interview notes or focus group transcripts into something you can count and compare. It's how you get from "people said a lot of things" to "a third of parents mentioned transportation, mostly at the east side site."
+Coding is how you get from "people said a lot of things" to "a third of parents mentioned transportation, mostly at the east side site." You label each comment with the topics it touches, then count the labels.
 
-Our guide to [analyzing open-ended survey responses](/guides/analyze-open-ended-survey-responses.html) covers the quick version. This one goes a level deeper, for when the findings matter: a board decision, a funder evaluation, a program redesign. The aim is that someone else could repeat your coding and get roughly the same result.
+For a quick pass, use our guide to [analyzing open-ended survey responses](/guides/analyze-open-ended-survey-responses.html). Use this one when a board decision or a funder evaluation depends on the result, and somebody else should be able to repeat your coding and get roughly the same numbers.
 
 ## Inductive or deductive?
 
-There are two ways to come up with codes.
-
-- **Deductive:** start with codes you already care about. If your program has four goals, code for each goal. Fast, and useful for reporting against a logic model, but you can miss what people are actually telling you.
-- **Inductive:** read the data first and let the codes come from it. Slower, but this is where surprises turn up.
+- **Deductive:** start with codes you already care about. If your program has four goals, code for each goal. This is fast and lines up with a logic model, but you can miss things you weren't looking for.
+- **Inductive:** read the data first and let the codes come from it. It's slower, and it turns up things you didn't think to ask about.
 
 Most program evaluations do both: a few codes for the questions you must answer, plus room for themes you didn't expect.
 
 ## Build a codebook
 
-A codebook is a table that says exactly when each code applies. It's the single biggest difference between coding that holds up and coding that doesn't.
+A codebook is a table that says when each code applies:
 
 | Code | Definition | Include | Exclude | Example |
 |---|---|---|---|---|
@@ -27,7 +25,7 @@ A codebook is a table that says exactly when each code applies. It's the single 
 | STAFF- | Negative comment about staff or volunteers | Rudeness, feeling judged, inconsistency | Complaints about rules (use RULES) | "Some of the volunteers act like we should be grateful." |
 | TIME | Schedule, hours, wait times | Days offered, start times, waiting in line | | "By the time I get off work it's closed." |
 
-The Include and Exclude columns do most of the work. They settle the arguments you'd otherwise have with yourself forty times: is a complaint about parking "transport" or "site"?
+Fill in the Include and Exclude columns carefully. Otherwise you'll have to decide forty separate times whether a complaint about parking is "transport" or "site."
 
 Keep the codebook to 10 to 20 codes. Allow multiple codes per comment.
 
@@ -35,7 +33,7 @@ Keep the codebook to 10 to 20 codes. Allow multiple codes per comment.
 
 In a spreadsheet, one row per comment, one column per code, 1 where it applies. Or, if you prefer, one column listing codes separated by commas, which you can split later.
 
-A few habits that keep coding consistent:
+To keep your coding consistent:
 
 - **Code in one or two long sittings,** not twenty short ones. Your judgment drifts over time.
 - **Re-read the codebook** at the start of each session.
@@ -44,7 +42,7 @@ A few habits that keep coding consistent:
 
 ## Check it with a second reader
 
-For anything high-stakes, have a second person code a sample independently. 40 to 60 comments is usually enough.
+If the findings matter, have a second person code a sample independently. 40 to 60 comments is usually enough.
 
 Then compare. The simplest measure is percent agreement: for each code, the share of comments where both coders made the same call. If you agree on less than about 80% for a code, the definition is probably unclear. Talk through the disagreements, tighten the Include/Exclude columns, and recode.
 
@@ -64,8 +62,8 @@ Once coded:
 - **Counting mentions instead of people.** If one person mentions transport four times, that's one person. Code per respondent per theme.
 - **Ignoring the silent majority.** If 140 of 600 people wrote a comment, your percentages describe the 140. Say so.
 - **Cherry-picking quotes** that support a decision already made.
-- **Letting AI do all of it unchecked.** AI tools are good at proposing codes and doing a first pass. They're also inconsistent across a long file and sometimes misread sarcasm or mixed comments. Use the AI's first pass as a second coder, then compare against your own coding on a sample, just as you would with a colleague.
+- **Letting AI do all of it unchecked.** AI tools can propose codes and do a first pass, but they drift over a long file and sometimes misread sarcasm. Treat the AI as your second coder and compare it with your own coding on a sample.
 
 ## Privacy
 
-Qualitative data is often more sensitive than numbers. People write about health, immigration, family conflict, money. Before uploading comments to ChatGPT, Claude or another cloud tool, read a sample and decide whether that's appropriate. If not, remove identifying details first, or use a tool that keeps the file on your computer. Quietsense reads survey exports locally and shows comments word for word, so you can code with AI help without sending anyone's words to a server.
+People write about health, immigration, family conflict, money. Before uploading comments to ChatGPT, Claude or another cloud tool, read a sample and decide whether that's appropriate. If not, remove identifying details first, or use a tool that keeps the file on your computer. Quietsense reads survey exports locally and shows comments word for word, so nobody's words are sent to a server.

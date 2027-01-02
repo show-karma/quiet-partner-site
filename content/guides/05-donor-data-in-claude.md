@@ -1,15 +1,13 @@
 ---
 title: Is it safe to put donor data into Claude?
-description: How Anthropic handles files you upload to Claude on each plan, what the nonprofit Team plan changes, and what to strip out of a donor file first.
+description: What Anthropic does with an uploaded file on each Claude plan, and what to take out of a donor export first.
 section: AI basics
 ---
-Claude, made by Anthropic, has become a popular alternative to ChatGPT in the nonprofit world, partly because Anthropic offers discounted plans to nonprofits. The question staff ask is the same one they ask about ChatGPT: can I upload our donor export and ask it questions?
-
-It depends almost entirely on which Claude plan you're using. The same file is handled very differently on a personal Pro account and on your organization's Team plan.
+Not on a personal account. On an organization's Team plan Anthropic won't train on the file by default, but it still leaves your office, and your privacy policy may not allow that.
 
 ## What happens to an uploaded file
 
-When you attach a spreadsheet to a Claude conversation, it is sent to Anthropic's servers and read there. Claude does not run on your computer, even in the desktop app. So the file leaves your organization the moment you upload it. What matters is what Anthropic is allowed to do with it next.
+When you attach a spreadsheet to a Claude conversation, it is sent to Anthropic's servers and read there. Claude does not run on your computer, even in the desktop app. What Anthropic may do with it after that depends on the plan.
 
 ## Personal plans: Free, Pro and Max
 
@@ -19,7 +17,7 @@ Since late 2025, people on Claude's personal plans choose whether their conversa
 - If you **don't allow** it, Anthropic keeps conversations for 30 days on its systems, with longer periods possible for content flagged for safety review.
 - The setting is under Settings, Privacy, and can be changed at any time. It applies to new and resumed chats.
 
-Many staff members clicked through the prompt when it appeared without reading it. If someone at your organization uses a personal Claude account for work, ask them to check that setting today.
+A lot of people clicked through that prompt without reading it. If anyone uses a personal Claude account for work, ask them to check the setting.
 
 Even with training off, a personal account belongs to the person, not the organization. If they leave, their chat history (and anything uploaded in it) leaves with them, and you have no way to delete it.
 
@@ -29,11 +27,11 @@ Anthropic's business products, which it calls Claude for Work, are excluded from
 
 For nonprofits, Anthropic runs a [Claude for Nonprofits](https://claude.com/nonprofits) program. Eligible organizations (registered 501(c)(3)s and international equivalents, among others) can get the Team plan at a steep discount, verified through Goodstack. Anthropic lists $8 per user per month at the time of writing, with a lower price for organizations in low- and middle-income countries and a two-seat minimum. Prices change, so check the page for the current figure.
 
-If your staff are going to use Claude for anything involving donors, an organization Team plan is a much better footing than a handful of personal accounts. It's also cheap enough that cost is rarely a good reason not to.
+If your staff are going to use Claude for anything involving donors, an organization Team plan is much safer than a handful of personal accounts, and at that price most offices can afford one.
 
-## A Team plan doesn't settle the question on its own
+## Your privacy policy still applies
 
-Moving to a business plan fixes the training question. It doesn't change what you told donors. Read your privacy policy. If it says donor information is used only by your staff, or not shared with third parties except to process gifts, uploading the full donor file to any cloud AI service is still hard to justify, whether that's Claude, ChatGPT or Gemini.
+A Team plan doesn't change what you told donors. If it says donor information is used only by your staff, or not shared with third parties except to process gifts, uploading the full donor file to any cloud AI service is still hard to justify, whether that's Claude, ChatGPT or Gemini.
 
 Also check:
 
@@ -43,7 +41,7 @@ Also check:
 
 ## What to remove before uploading anything
 
-Most questions don't need names. Before uploading a donor file to Claude or any other cloud tool:
+Most questions don't need names, so before you upload a donor file to any cloud tool:
 
 1. Work on a copy, never the original export.
 2. Delete names, emails, phone numbers and street addresses.
@@ -51,16 +49,16 @@ Most questions don't need names. Before uploading a donor file to Claude or any 
 4. Replace donor IDs with new sequential numbers if your IDs appear on receipts or emails.
 5. Keep only the columns the question needs: usually date, amount, fund or appeal, and a donor number.
 
-Then upload that. "Which appeal brought in the most first-time donors last year?" works just as well on a file with no names in it.
+"Which appeal brought in the most first-time donors last year?" works just as well on a file with no names in it.
 
 ## When you need to work with the real records
 
 Some jobs do need identifiable data: finding duplicate records, building a call list of lapsed major donors, checking who gave to a specific campaign. For those, a cloud tool is the wrong place regardless of plan.
 
-The alternatives are your CRM's own reports, a spreadsheet, or an AI model that runs on your own computer. That last option is what Quietsense does: the model is installed on your machine and reads the file from your hard drive, so nothing is sent to Anthropic, OpenAI or anyone else. It's narrower than Claude (it's built for questions about your donor, program and survey data, not for writing your newsletter), but for the sensitive files that's the point.
+Use your CRM's own reports, a spreadsheet, or an AI model that runs on your own computer. Quietsense is one of those. It answers questions about donor, program and survey files without sending them anywhere. It won't write your newsletter, so you'd probably still want Claude for that.
 
-## A sensible split for most organizations
+## How to split the work
 
 - **Claude Team (or ChatGPT Business) for writing and thinking work:** drafting appeals, summarizing reports, preparing for meetings, working with de-identified or summary data.
 - **Your CRM or a local tool for anything with donor or client names in it.**
-- **A one-page AI policy** that says which is which, so staff don't have to decide case by case with a deadline looming.
+- **A one-page AI policy** that says which is which.

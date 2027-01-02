@@ -1,17 +1,15 @@
 ---
 title: Ten fundraising numbers to bring to your board
-description: The fundraising figures that give a board a clear, honest picture of donor health in a small nonprofit, how to calculate each one, and how to fit them on one page.
+description: Ten figures from your gift export that show a board how fundraising is really going, laid out on one page.
 section: Donor analysis
 ---
-Board members usually see one fundraising number: total raised versus budget. It's the most important number, and on its own it hides almost everything. A year can hit its target because of one bequest while the donor base quietly shrinks. Another year can miss by 5% while retention, new donors and monthly giving all improve.
-
-These ten numbers, on one page, give a board a much clearer picture. All come from your gift export.
+Most boards see one fundraising number, total raised against budget. You can hit that target because of a single bequest while your donor count falls, and the board won't know. These ten fit on one page, and nearly all of them come from your gift export.
 
 ## The ten
 
 ### 1. Total raised vs budget and last year
 
-The headline. Show it with and without unusual one-time gifts.
+Show it with and without unusual one-time gifts.
 
 ### 2. Number of donors
 
@@ -31,15 +29,15 @@ Share of last year's giving that came back from the same donors. Usually higher 
 
 ### 6. Median gift per donor
 
-What a typical donor gave this year. More stable and more honest than the average. Our guide on [average vs median gift](/guides/average-vs-median-gift.html) explains why.
+What a typical donor gave this year. It moves around less than the average. Our guide on [average vs median gift](/guides/average-vs-median-gift.html) explains why.
 
 ### 7. Concentration
 
-Share of individual giving from your top 10 donors. If it's above 40 to 50%, losing one or two of them is a real risk, and the board should be part of stewarding them.
+Share of individual giving from your top 10 donors. If it's above 40 to 50%, losing one or two of them would hurt, and the board can help look after them.
 
 ### 8. Monthly donors
 
-Active monthly donors and annualized monthly revenue. Predictable income the board can plan around.
+Active monthly donors and annualized monthly revenue. The board can plan around this income.
 
 ### 9. Donors by giving level
 
@@ -47,11 +45,11 @@ A small table: how many donors gave under $100, $100 to $999, $1,000 to $4,999, 
 
 ### 10. Cost to raise a dollar
 
-Fundraising expenses divided by contributions raised. Use your financial statements. It varies a lot by organization and by year; trend matters more than the number.
+Fundraising expenses divided by contributions raised. Use your financial statements. It varies a lot by organization, so watch how yours changes.
 
 ## One page
 
-Put it in a table with this year, last year and a short comment:
+Put it in a table with this year, last year and a short comment. These are made-up figures:
 
 | | 2025 | 2026 | Note |
 |---|---|---|---|
@@ -70,16 +68,16 @@ And three sentences underneath:
 
 > Giving rose 6.5%, but without one bequest it fell about 3%. Retention improved, especially among first-time donors, after the new welcome series. Two of our largest donors didn't renew, and the top 10 now give 39% of individual giving; we'd like board help stewarding them.
 
-That's a much better board conversation than "we hit 103% of budget."
+All they'd have heard otherwise is "we hit 103% of budget."
 
 ## Tips for presenting
 
 - **Same definitions every time.** If you change how you count something, note it.
 - **Same point in the year.** For mid-year meetings, compare to the same date last year, not to last year's full total.
-- **Lead with the story,** then the table.
+- **Say the three sentences first,** then show the table.
 - **End with a specific ask of the board:** calls, introductions, thank-you notes.
-- **Don't drown them.** Ten numbers is plenty. Detail goes in an appendix.
+- **Stop at ten.** Put detail in an appendix.
 
 ## Getting the numbers
 
-Most of these are a pivot table or two from a clean gift export, and the rest come from your financial statements. Clean up duplicate donor records first, or donor counts and retention will be off. If you'd rather ask than build, Quietsense can calculate retention, new donors, totals by year and giving levels from your exports on your own computer, and its answers can be exported to a spreadsheet for the board packet.
+Most of these are a pivot table or two from a clean gift export, and the rest come from your financial statements. Clean up duplicate donor records first, or donor counts and retention will be off. Quietsense can calculate retention, new donors, totals by year and giving levels from your exports on your own computer, and export the answers to a spreadsheet for the board packet.

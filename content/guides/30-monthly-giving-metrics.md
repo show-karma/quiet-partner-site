@@ -1,11 +1,9 @@
 ---
 title: "Monthly giving program: the numbers that matter"
-description: The handful of metrics that tell you whether a monthly donor program is healthy, how to calculate them from a gift export, and what to do when they slip.
+description: Six numbers to track for a monthly giving program, how to get them from your exports, and what to do about failed cards.
 section: Donor analysis
 ---
-Monthly donors are usually the most valuable people in a small nonprofit's file. They give reliably, they stay far longer than one-time donors, and the income is predictable enough to plan around. But monthly programs can quietly leak, mostly through failed payments that nobody notices.
-
-These are the numbers worth tracking, and how to get each one from your data.
+If you have monthly donors, find out how many you lose to failed cards. In many programs it's as many as cancel on purpose, and nobody follows up. That's numbers 3 and 4 below. The other four tell you whether the program is growing.
 
 ## 1. Active monthly donors
 
@@ -13,7 +11,7 @@ The count of donors with a monthly gift that's currently charging. Track it at t
 
 **How to calculate:** filter gifts marked recurring (or use your giving platform's subscription export) and count unique donors with a successful charge in the last 35 days.
 
-This number on its own, plotted month by month for two years, tells you more than most dashboards.
+If you only make one chart, plot this month by month for two years.
 
 ## 2. New monthly donors per month
 
@@ -27,12 +25,12 @@ The share of monthly donors who stopped in a month:
 
 **Monthly churn = donors who stopped this month ÷ active monthly donors at the start of the month**
 
-Split the stops into two groups, because they need completely different responses:
+Split the stops into two groups, because you'll deal with them differently:
 
 - **Voluntary:** the donor cancelled.
 - **Involuntary:** the card expired, was replaced, or was declined.
 
-In many programs, involuntary churn is as large as voluntary, or larger. These donors didn't decide to stop. They just need to update a card.
+In many programs, involuntary churn is as large as voluntary, or larger.
 
 ## 4. Recovery rate
 
@@ -44,16 +42,16 @@ Total monthly revenue ÷ active monthly donors. Watch for drift. A slowly fallin
 
 ## 6. Annualized value and lifetime
 
-Monthly programs are easier to explain to a board with annual figures:
+Boards find annual figures easier to follow:
 
 - **Annualized monthly revenue** = current monthly revenue × 12
 - **Average lifetime** (rough) = 1 ÷ monthly churn. If 2% stop each month, the average donor stays about 50 months.
 
 So 180 monthly donors at an average of $28 a month is about $60,480 a year in predictable income. With 2% monthly churn, each donor is worth about $1,400 over their lifetime, on average.
 
-## A worked example
+## An example
 
-A small environmental group pulls a year of subscription data:
+Here's a year of subscription data for an invented environmental group:
 
 | Month | Active at start | New | Stopped (cancelled) | Stopped (card failed) | Recovered | Active at end |
 |---|---|---|---|---|---|---|
@@ -63,13 +61,13 @@ A small environmental group pulls a year of subscription data:
 | ... | | | | | | |
 | Dec | 171 | 14 | 2 | 3 | 2 | 182 |
 
-Over the year: 66 new monthly donors, 19 cancellations, 44 card failures, of which only 15 were recovered. The program grew from 164 to 182, but 29 donors were lost to card failures that were never followed up. That's more than the cancellations, and much easier to fix.
+Over the year: 66 new monthly donors, 19 cancellations, 44 card failures, of which only 15 were recovered. The program grew from 164 to 182, but 29 donors were lost to card failures that were never followed up. That's more people than cancelled.
 
-They set up two changes: an automatic email with a one-click card update link the day a payment fails, and a phone call from a volunteer if the card isn't updated within a week. In the following quarter, recovery went from about a third to over two-thirds.
+A group in this position could send an automatic email with a card update link the day a payment fails, and have a volunteer phone anyone who hasn't updated the card within a week.
 
 ## Other things worth checking
 
-- **Monthly donors who also give one-time gifts,** especially at year-end. They're often your most committed supporters and good mid-level or legacy prospects.
+- **Monthly donors who also give one-time gifts,** especially at year-end. They're good mid-level or legacy prospects.
 - **Upgrade asks.** When did you last ask monthly donors to increase their gift? An annual ask, with a specific suggested amount ($5 more a month), usually works.
 - **Thank-you rhythm.** One thank-you when they start, a short annual summary of their total for the year, and regular updates on impact. Don't send a thank-you for every monthly charge.
 
@@ -77,4 +75,4 @@ They set up two changes: an automatic email with a one-click card update link th
 
 Most of this comes from your giving platform's subscription or recurring gift export, not the CRM, because the CRM often only records successful charges and misses failures. Export both and combine them. Our guide to [combining donor exports](/guides/combine-donor-exports.html) explains how to avoid double counting.
 
-Quietsense can answer questions across those exports on your own computer, such as "how many monthly donors had a gift in November but not in December?" which is a quick way to find the card failures nobody has followed up.
+To find failed cards quickly, ask who gave in November and not in December. Quietsense can answer that from your export on your own computer.

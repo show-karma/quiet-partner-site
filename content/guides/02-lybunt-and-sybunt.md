@@ -1,21 +1,19 @@
 ---
 title: What LYBUNT and SYBUNT mean, and how to find them in your list
-description: Plain definitions of LYBUNT and SYBUNT donors, how to pull both lists from a spreadsheet export, and what to send each group.
+description: What the two terms mean, how to pull both lists from a gift export, and what to write to the people on them.
 section: Donor analysis
 ---
 LYBUNT stands for "Last Year But Unfortunately Not This." It's a donor who gave last year and hasn't given yet this year. SYBUNT is "Some Year But Unfortunately Not This": someone who gave in any earlier year, not necessarily last year, and hasn't given this year.
 
-Every LYBUNT donor is also a SYBUNT donor. The LYBUNT list is the smaller, warmer subset, and it's usually where a fall or year-end appeal gets the best return per letter.
+Every LYBUNT donor is also a SYBUNT donor. The LYBUNT list is shorter, and those donors are more likely to give again, so it's usually where a year-end appeal earns the most per letter.
 
 ## Why the lists matter
 
-Keeping a donor is much cheaper than finding a new one, and the people who gave last year are the easiest to keep. Across the US sector, fewer than half of donors give again the following year. The [Fundraising Effectiveness Project](https://www.donorperfect.com/nonprofit-technology-blog/fundraising-software/afp-fep-q4-2025/) put overall donor retention at about 43% for 2025. In other words, by December, more than half of last year's donors will be on your LYBUNT list unless something brings them back.
-
-The LYBUNT report turns that into names. Instead of "retention is down," you get "these 312 people gave last year and haven't yet."
+Fewer than half of US donors give again the following year. The [Fundraising Effectiveness Project](https://www.donorperfect.com/nonprofit-technology-blog/fundraising-software/afp-fep-q4-2025/) put overall donor retention at about 43% for 2025. So an average organization ends the year with more than half of last year's donors still on its LYBUNT list. The report gives you their names while there's time to write to them.
 
 ## Decide what "year" means first
 
-Before pulling anything, settle two questions, because they change the answer:
+Two choices change the answer, so make them before you pull anything:
 
 - **Calendar year or fiscal year?** If your fiscal year runs July to June, "this year" in October means July 1 onward. Use whichever year your board reports on.
 - **What counts as a gift?** Most organizations count cash, checks, online gifts and stock, and leave out event ticket purchases, in-kind gifts and pledges that haven't been paid. Whatever you choose, use the same rule for both years.
@@ -36,16 +34,16 @@ What's left is your LYBUNT list. Bring names and addresses back in with an XLOOK
 
 `=XLOOKUP(A2, Donors!A:A, Donors!B:B, "missing")`
 
-### A worked example
+### An example
 
-A food pantry exports 9,840 gifts from 2,410 donors across 2021 to 2026. After the pivot:
+Say a food pantry (we made this one up) exports 9,840 gifts from 2,410 donors across 2021 to 2026. After the pivot:
 
 | Donors who gave in 2025 | 1,180 |
 |---|---|
 | ...and have also given in 2026 | 615 |
 | LYBUNT (2025, not 2026) | 565 |
 
-Those 565 are worth more attention than the number suggests. Sort them by their 2025 total and the top 40 probably account for a third of the money.
+Sort those 565 by what they gave in 2025 and start at the top. A few dozen names will usually account for a large share of the money.
 
 ## Finding SYBUNT donors
 
@@ -55,7 +53,7 @@ Same pivot, different filter: the 2026 column is blank, and at least one earlier
 
 where B to F are 2021 to 2025 and G is 2026.
 
-Then split SYBUNT by how long it's been since the last gift. Someone who last gave in 2024 is a very different prospect from someone who last gave in 2019. A useful split:
+Then split the list by how long it's been since the last gift, because someone who gave in 2024 is much easier to win back than someone who last gave in 2019:
 
 - **Last gave last year** (this is LYBUNT)
 - **Last gave two to three years ago** (lapsed, but often recoverable)
@@ -63,18 +61,16 @@ Then split SYBUNT by how long it's been since the last gift. Someone who last ga
 
 ## What to send each group
 
-Generic "we miss you" letters tend to underperform. A few approaches that work better:
-
-- **LYBUNT, before your year-end appeal:** thank them for last year's gift specifically. Name the amount and what it did, then ask. "Your gift of $100 last spring helped stock the pantry through the summer" is stronger than any template.
+- **LYBUNT, before your year-end appeal:** thank them for last year's gift specifically. Name the amount and what it did, then ask. "Your gift of $100 last spring helped stock the pantry through the summer" will do better than a generic "we miss you."
 - **LYBUNT major donors:** don't mail them at all at first. Call or write a personal note. If a $5,000 donor hasn't given by October, someone should know why.
 - **Lapsed two to three years:** acknowledge the gap. Tell them what has changed since they last gave.
 - **Long lapsed:** a low-cost email or postcard, or leave them out of expensive mailings entirely.
 
 ### A SYBUNT appeal that doesn't read like a form letter
 
-A SYBUNT donor gave at some point but not last year or this year, so the usual "thank you for your continued support" is wrong on its face. Three things make the letter work:
+Most people on the SYBUNT list haven't given for a couple of years or more, so the usual "thank you for your continued support" doesn't make sense. Write the letter like this:
 
-1. **Open with their last gift, not your need.** Use the year and amount from the export: "In 2022 you gave $75 to our summer reading program."
+1. **Open with their last gift.** Use the year and amount from the export: "In 2022 you gave $75 to our summer reading program."
 2. **Say what has happened since.** One concrete change, in a sentence or two: a new site, a waiting list cleared, a program that grew because people like them started it.
 3. **Make a small, specific ask.** Ask for the same amount they last gave, or a little less. Asking a $75 donor for $250 after three quiet years is how you lose them for good.
 
@@ -82,15 +78,15 @@ A short version:
 
 > Two years ago you gave $75 to help kids keep reading over the summer. That year 140 children took part. This summer it was 210, and we added a second library site in Eastside. Would you help us keep it going with a gift of $75 again this year?
 
-Pull the year and amount into a mail merge from the same spreadsheet you used to find the list. Every SYBUNT letter then names a real gift, which is most of what makes it feel personal.
+Pull the year and amount into a mail merge from the same spreadsheet you used to find the list.
 
 ## Common mistakes
 
-- **Running the report too early.** LYBUNT in March is mostly people who simply give in December. It's most useful from September on, or compared against the same date last year.
+- **Running the report too early.** LYBUNT in March is mostly people who simply give in December. Run it from September on, or compare against the same date last year.
 - **Counting household members separately.** If a couple gave last year from a joint account and this year from one spouse's card, they may show up as one LYBUNT and one new donor. Clean up duplicates first.
-- **Forgetting recurring donors.** A monthly donor whose card expired in January is LYBUNT by February. Those are worth a separate, fast follow-up.
+- **Forgetting recurring donors.** A monthly donor whose card expired in January is LYBUNT by February. Follow those up separately, and quickly.
 - **Mixing soft credits.** If your CRM credits gifts from donor-advised funds or employers to the individual, be consistent about whether those count.
 
 ## Doing it without the pivot tables
 
-If your CRM has a built-in LYBUNT report, use it, but check how it defines the year and which gift types it includes. If you're working from exports, Quietsense can answer "who gave last year but not this year?" from the raw file on your own computer, and you can follow up with "just the ones who gave $250 or more" without rebuilding anything.
+If your CRM has a built-in LYBUNT report, use it, but check how it defines the year and which gift types it includes. If you're working from exports, Quietsense can answer "who gave last year but not this year?" from the raw file on your own computer.

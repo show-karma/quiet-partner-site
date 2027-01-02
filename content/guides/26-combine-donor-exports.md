@@ -1,11 +1,9 @@
 ---
 title: Combining donor exports from your CRM, payment processor and spreadsheets
-description: How to bring gifts from several systems into one clean file for analysis, match donors across them, and avoid double counting.
+description: How to put gifts from several systems into one file without counting any of them twice.
 section: Data cleanup
 ---
-Small nonprofits rarely have all their giving in one place. Checks are in the CRM. Online gifts are in Stripe, PayPal or a giving platform. Event revenue is in a ticketing tool. Grants are in the accounting system. A board member keeps a spreadsheet of major donor pledges. To answer simple questions like "how much did our top 50 donors give last year?" you need all of it in one file.
-
-Here's how to combine them without double counting or losing anyone.
+The checks are in the CRM, the online gifts are in Stripe or PayPal, and a board member keeps a spreadsheet of major donor pledges. To find out how much your top 50 donors gave last year, you need all of it in one file, with each gift counted once.
 
 ## Step 1: List every source and what's in it
 
@@ -19,7 +17,7 @@ Before exporting anything, write down each system and what it holds:
 | Event ticketing | Gala tickets and sponsorships | Sponsorships only |
 | Spreadsheet | Major donor pledges and DAF gifts | Partly |
 
-The last column is the most important. Any source that partly syncs to the CRM is a double counting risk.
+Mark any source that partly syncs to the CRM. Those are where gifts get counted twice.
 
 ## Step 2: Export with the same columns
 
@@ -50,11 +48,11 @@ If your giving platform syncs to the CRM, the same gift may appear in both expor
 
 Any row where this is 2 or more is a likely duplicate. Check a handful by hand, then keep the CRM version (it's usually better linked to the donor record) and delete the other.
 
-Be careful with genuine repeats: a donor who gives $25 twice on the same day through two different campaigns. Rare, but it happens. A matching transaction ID is the only certain test.
+Be careful with genuine repeats: a donor who gives $25 twice on the same day through two different campaigns. Only a matching transaction ID can tell you for certain.
 
 ## Step 4: Give every donor one ID
 
-This is the harder part. The same person may be "Bob Smith, bob@gmail.com" in PayPal and "Robert J. Smith, 45 Elm St" in the CRM.
+The same person may be "Bob Smith, bob@gmail.com" in PayPal and "Robert J. Smith, 45 Elm St" in the CRM.
 
 1. Start with the CRM donor IDs. Every row that came from the CRM already has one.
 2. For other sources, look up the CRM ID by email: `=XLOOKUP(LOWER(TRIM(E2)), LOWER(TRIM(CRM!E:E)), CRM!A:A, "")`.
@@ -65,7 +63,7 @@ Our guide to [finding duplicate donors](/guides/find-duplicate-donors.html) cove
 
 ## Step 5: Decide what counts
 
-Not everything that came in is a "gift" for fundraising analysis. Decide, write down, and apply consistently:
+Decide which money counts as a gift, and write it down:
 
 - **Event tickets:** usually excluded, or only the portion above fair market value
 - **Sponsorships:** often counted separately from individual giving
@@ -80,9 +78,9 @@ Add a **Type** column so you can filter rather than delete.
 
 Before trusting the combined file, compare its total for the year against your accounting system's contribution revenue. They won't match exactly (timing, pledges, in-kind), but you should be able to explain the difference. If the combined file is much higher, you probably still have duplicates. If it's much lower, you've missed a source.
 
-## A worked example
+## An example
 
-A small museum combines four sources for calendar 2026:
+An imaginary museum combines four sources for calendar 2026:
 
 | Source | Rows | Amount |
 |---|---|---|
@@ -95,9 +93,7 @@ A small museum combines four sources for calendar 2026:
 | Major gifts already in CRM | −11 | −$31,000 |
 | **Combined** | **2,151** | **$329,490** |
 
-The accountant's contribution revenue for the year is $334,200. The $4,710 difference turns out to be a December stock gift recorded in the books but not yet in the CRM. Close enough to trust, and now they know to add the stock gift.
-
-Without removing duplicates, the museum would have overstated giving by more than a quarter.
+The accountant's contribution revenue for the year is $334,200. The $4,710 difference turns out to be a December stock gift recorded in the books but not yet in the CRM. If they hadn't removed the duplicates, they would have overstated giving by more than a quarter.
 
 ## Make it easier next year
 
@@ -105,4 +101,4 @@ Without removing duplicates, the museum would have overstated giving by more tha
 - Retire old donation buttons (that PayPal button on a page nobody remembers).
 - Enter major gifts in the CRM, not a side spreadsheet.
 
-Quietsense imports exports in whatever layout they come in (title rows, mixed date formats, odd amount columns) and answers questions about them on your own computer, so you can check totals without sending the files anywhere.
+Quietsense can import exports with title rows, mixed date formats and odd amount columns, so you can check totals on your own computer.

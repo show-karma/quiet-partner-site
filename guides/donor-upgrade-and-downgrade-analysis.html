@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Donor upgrade and downgrade analysis · Quietsense</title>
-<meta name="description" content="How to see which donors gave more, less or the same as last year, how much money each group represents, and what to do with each list.">
+<meta name="description" content="How to sort donors by whether they gave more, less or the same as last year, and who to call first.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,11 +19,11 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Quietsense">
 <meta property="og:title" content="Donor upgrade and downgrade analysis · Quietsense">
-<meta property="og:description" content="How to see which donors gave more, less or the same as last year, how much money each group represents, and what to do with each list.">
+<meta property="og:description" content="How to sort donors by whether they gave more, less or the same as last year, and who to call first.">
 <meta property="og:url" content="https://quietsense.org/guides/donor-upgrade-and-downgrade-analysis.html">
 <meta property="og:image" content="https://quietsense.org/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Donor upgrade and downgrade analysis", "description": "How to see which donors gave more, less or the same as last year, how much money each group represents, and what to do with each list.", "url": "https://quietsense.org/guides/donor-upgrade-and-downgrade-analysis.html", "mainEntityOfPage": "https://quietsense.org/guides/donor-upgrade-and-downgrade-analysis.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Donor upgrade and downgrade analysis", "item": "https://quietsense.org/guides/donor-upgrade-and-downgrade-analysis.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Donor upgrade and downgrade analysis", "description": "How to sort donors by whether they gave more, less or the same as last year, and who to call first.", "url": "https://quietsense.org/guides/donor-upgrade-and-downgrade-analysis.html", "mainEntityOfPage": "https://quietsense.org/guides/donor-upgrade-and-downgrade-analysis.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Donor upgrade and downgrade analysis", "item": "https://quietsense.org/guides/donor-upgrade-and-downgrade-analysis.html"}]}]}</script>
 </head>
 <body>
 
@@ -48,9 +48,9 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
   <div class="wrap">
     <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Donor analysis</p>
     <h1>Donor upgrade and downgrade analysis</h1>
-    <p class="dek">How to see which donors gave more, less or the same as last year, how much money each group represents, and what to do with each list.</p>
+    <p class="dek">How to sort donors by whether they gave more, less or the same as last year, and who to call first.</p>
     <div class="prose">
-<p>Retention tells you whether donors came back. It doesn't tell you whether they came back with more or less. Two organizations can both retain 45% of donors while one is quietly growing gifts and the other is shrinking them. An upgrade and downgrade analysis shows which is happening to you, and gives you two very useful lists.</p>
+<p>A donor who drops from $500 to $100 still counts as retained, so your retention rate won't show it. Compare each donor's total this year with last year and you get a list of people to thank and a list of people to call.</p>
 <h2>The groups</h2>
 <p>Compare each donor's total this year with their total last year:</p>
 <table>
@@ -89,8 +89,8 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <p><code>=IFS(AND(B2&gt;0,C2=0),"Lapsed", AND(B2=0,C2&gt;0),"New", C2&gt;=B2*1.1,"Upgraded", C2&lt;=B2*0.9,"Downgraded", TRUE,"Same")</code></p>
 <p>Blank cells from the pivot should be zeros first (select the range, Find and Replace blanks with 0, or use <code>=N(B2)</code>).</p>
 <p>Then a small pivot on the new column: count of donors and sum of each year's giving by group.</p>
-<h2>A worked example</h2>
-<p>A community theater compares 2025 and 2026:</p>
+<h2>An example</h2>
+<p>Here's an invented community theater, 2025 against 2026:</p>
 <table>
 <thead>
 <tr>
@@ -146,15 +146,15 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 </tr>
 </tbody>
 </table>
-<p>Total giving was flat, which in a board report would look like "a steady year." Underneath, $52,700 walked out the door with lapsed donors, $18,200 shrank among downgraders, and new donors and upgraders just barely made up the difference. That's a lot of churn to stay in the same place.</p>
-<p>The downgrade group is worth a closer look. 131 donors gave $18,200 less. Sorted by the size of the drop, the top 15 account for $11,400 of it.</p>
+<p>Total giving was flat, so the board would probably hear it was a steady year. In fact the theater lost $52,700 from lapsed donors and $18,200 from donors who gave less, and only just made it up from new donors and upgrades.</p>
+<p>Look at the 131 donors who gave less. Sorted by the size of the drop, the top 15 account for $11,400 of it.</p>
 <h2>What to do with each list</h2>
 <h3>Upgraded</h3>
-<p>Thank them in a way that notices: "Your gift this year was your most generous yet." Don't immediately ask for more. Upgraders are good prospects for mid-level or major giving conversations and for monthly giving.</p>
+<p>Mention it when you thank them: "Your gift this year was your most generous yet." Don't immediately ask for more. Upgraders are good prospects for mid-level or major giving conversations and for monthly giving.</p>
 <h3>Same</h3>
-<p>The steady core. Keep them informed and thanked. A modest upgrade ask in next year's appeal ("Would you consider $150 this year?") often works with this group.</p>
+<p>Keep them informed and thanked. A modest upgrade ask in next year's appeal ("Would you consider $150 this year?") often works with this group.</p>
 <h3>Downgraded</h3>
-<p>This is the list most organizations never look at. Sort by dollar drop. For the top 10 to 20, find out what happened if you can:</p>
+<p>Sort by dollar drop. For the top 10 to 20, find out what happened if you can:</p>
 <ul>
 <li>Did they give somewhere else instead, or give less overall?</li>
 <li>Did their circumstances change (retirement, illness, moving)?</li>
@@ -167,17 +167,17 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <h3>New</h3>
 <p>Separate brand-new donors from returning lapsed donors. Both need a welcome, but the messages are different.</p>
 <h2>Look at it over several years</h2>
-<p>Run the same analysis for the last three or four year pairs. Patterns emerge: maybe downgrades always spike after a gala year, or upgrades rise after you started personal thank-you calls. That's the kind of evidence that tells you what's actually working.</p>
+<p>Run the same analysis for the last three or four year pairs. You might find that downgrades always go up after a gala year, or that upgrades rose once you started making thank-you calls.</p>
 <h2>Check before reporting</h2>
 <ul>
 <li>Merge duplicates first. A donor split across two records can appear as one lapsed donor and one new donor.</li>
 <li>Exclude event tickets and in-kind gifts consistently.</li>
 <li>Decide how to treat a single unusually large gift last year (a one-time $10,000 donation from someone who usually gives $200 will always show as a big downgrade). Flag those rather than chasing them.</li>
 </ul>
-<p>Quietsense can answer these from your gift export on your own computer: "who gave less in 2026 than in 2025?" and then "only those who gave at least $500 in 2025, sorted by how much less," without uploading the file.</p>
+<p>In Quietsense you can open the gift export on your own computer and ask "who gave less in 2026 than in 2025?"</p>
     </div>
     <aside class="guide-cta">
-      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <p><b>Quietsense</b> is a desktop app that answers questions about your donor, program and survey files. It runs on your own computer, so nothing is uploaded. It's free for a week.</p>
       <a class="btn sm" href="/#join">Try it free</a>
     </aside>
     <nav class="related" aria-label="Related guides">
@@ -204,7 +204,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
         <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
       </div>
     </div>
-    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+    <div class="fine"><span>© 2027 Karma</span><span>Your data stays on your computer.</span></div>
   </div>
 </footer>
 <script>

@@ -1,15 +1,15 @@
 ---
 title: AI prompts for fundraising appeals, with examples
-description: Tested prompt patterns for drafting appeal letters and emails with ChatGPT, Claude or Gemini, plus the editing steps that keep them sounding like your organization.
+description: Six prompts for drafting, shortening and criticizing an appeal letter in ChatGPT, Claude or Gemini, and how to edit what you get.
 section: Writing with your data
 ---
-An appeal letter is one of the hardest things a small development office writes. It needs a story, a clear need, a specific ask and a voice donors recognize. AI won't write a great appeal for you. It can get you to a solid draft in a fraction of the time, if you give it what a good copywriter would ask for.
+An AI tool can write a solid first draft of an appeal letter if you give it what a copywriter would ask for: a story, a need, an amount and a deadline. Without those you'll get a letter any charity could have sent.
 
 These prompts work in ChatGPT, Claude and Gemini. Adapt the bracketed parts.
 
 ## Before you prompt: gather the ingredients
 
-The quality of the draft depends almost entirely on the material you give it. Have these ready:
+Have these ready:
 
 - **One story:** a specific person (with permission) or a specific moment. Two or three paragraphs in your own words is plenty.
 - **The need:** what's short, what it costs, what happens if it isn't funded.
@@ -44,7 +44,7 @@ Use this in a ChatGPT Project, a Claude Project or a Gemini Gem so you don't rep
 >
 > After the letter, list any facts or figures you weren't given and had to guess, so I can check them.
 
-That last line matters. It surfaces invented details before they reach a donor.
+Keep that last line. It catches invented details before they reach a donor.
 
 ## Prompt 3: The email version
 
@@ -63,7 +63,7 @@ That last line matters. It surfaces invented details before they reach a donor.
 
 > Read this appeal as a 70-year-old donor who has given $100 a year for five years and gets a lot of fundraising mail. What would make you stop reading? What's unclear? What would make you more likely to give? Be blunt.
 
-This is often more useful than the first draft.
+You may get more out of this one than out of the first draft.
 
 ## Prompt 6: Tighten
 
@@ -71,19 +71,17 @@ This is often more useful than the first draft.
 
 ## Editing the draft
 
-AI drafts have predictable weak spots. Go through each one:
+Then go through it yourself:
 
 1. **Check every fact and number.** Amounts, dates, names, impact figures. If you didn't give it a number, it shouldn't be there.
 2. **Replace generic phrases** with your own details. "Countless families" becomes "the 212 families who came in last November."
-3. **Read it aloud.** If a sentence is awkward to say, it's awkward to read.
+3. **Read it aloud.** Fix anything you stumble over.
 4. **Check the story** is told the way it happened, and that the person featured would be comfortable reading it.
 5. **Make sure the signer would say it.** If your ED wouldn't use a phrase in conversation, cut it.
 
 ## Personalizing without uploading your donor list
 
-It's tempting to upload the donor file and ask AI to write a personalized version for each person. Don't. It sends names, addresses and giving histories to the AI provider, and mail merge already does personalization well.
-
-Instead, use AI to write the templates (with merge fields like «FirstName» and «LastGiftAmount»), then merge in your CRM or Word.
+Don't upload the donor file and ask for a version for each person. That sends names, addresses and giving histories to the AI provider, and mail merge already does the job. Use AI to write the templates (with merge fields like «FirstName» and «LastGiftAmount»), then merge in your CRM or Word.
 
 To pick the right segment for each donor (lapsed, first-time, upgraded), you'll need to analyze your gift history. Do that on your own computer, with your CRM's reports, a spreadsheet, or a local tool like Quietsense, which can answer "who gave last year but not this year?" from your export without uploading it.
 

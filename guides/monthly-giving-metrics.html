@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Monthly giving program: the numbers that matter · Quietsense</title>
-<meta name="description" content="The handful of metrics that tell you whether a monthly donor program is healthy, how to calculate them from a gift export, and what to do when they slip.">
+<meta name="description" content="Six numbers to track for a monthly giving program, how to get them from your exports, and what to do about failed cards.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,11 +19,11 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Quietsense">
 <meta property="og:title" content="Monthly giving program: the numbers that matter · Quietsense">
-<meta property="og:description" content="The handful of metrics that tell you whether a monthly donor program is healthy, how to calculate them from a gift export, and what to do when they slip.">
+<meta property="og:description" content="Six numbers to track for a monthly giving program, how to get them from your exports, and what to do about failed cards.">
 <meta property="og:url" content="https://quietsense.org/guides/monthly-giving-metrics.html">
 <meta property="og:image" content="https://quietsense.org/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Monthly giving program: the numbers that matter", "description": "The handful of metrics that tell you whether a monthly donor program is healthy, how to calculate them from a gift export, and what to do when they slip.", "url": "https://quietsense.org/guides/monthly-giving-metrics.html", "mainEntityOfPage": "https://quietsense.org/guides/monthly-giving-metrics.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Monthly giving program: the numbers that matter", "item": "https://quietsense.org/guides/monthly-giving-metrics.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Monthly giving program: the numbers that matter", "description": "Six numbers to track for a monthly giving program, how to get them from your exports, and what to do about failed cards.", "url": "https://quietsense.org/guides/monthly-giving-metrics.html", "mainEntityOfPage": "https://quietsense.org/guides/monthly-giving-metrics.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Monthly giving program: the numbers that matter", "item": "https://quietsense.org/guides/monthly-giving-metrics.html"}]}]}</script>
 </head>
 <body>
 
@@ -48,39 +48,38 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
   <div class="wrap">
     <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Donor analysis</p>
     <h1>Monthly giving program: the numbers that matter</h1>
-    <p class="dek">The handful of metrics that tell you whether a monthly donor program is healthy, how to calculate them from a gift export, and what to do when they slip.</p>
+    <p class="dek">Six numbers to track for a monthly giving program, how to get them from your exports, and what to do about failed cards.</p>
     <div class="prose">
-<p>Monthly donors are usually the most valuable people in a small nonprofit's file. They give reliably, they stay far longer than one-time donors, and the income is predictable enough to plan around. But monthly programs can quietly leak, mostly through failed payments that nobody notices.</p>
-<p>These are the numbers worth tracking, and how to get each one from your data.</p>
+<p>If you have monthly donors, find out how many you lose to failed cards. In many programs it's as many as cancel on purpose, and nobody follows up. That's numbers 3 and 4 below. The other four tell you whether the program is growing.</p>
 <h2>1. Active monthly donors</h2>
 <p>The count of donors with a monthly gift that's currently charging. Track it at the end of every month.</p>
 <p><strong>How to calculate:</strong> filter gifts marked recurring (or use your giving platform's subscription export) and count unique donors with a successful charge in the last 35 days.</p>
-<p>This number on its own, plotted month by month for two years, tells you more than most dashboards.</p>
+<p>If you only make one chart, plot this month by month for two years.</p>
 <h2>2. New monthly donors per month</h2>
 <p>How many people started a monthly gift. Split by source if you can: converted from one-time donors, new from a campaign, signed up on the website.</p>
 <p>Many of the best new monthly donors are existing one-time donors who were asked. If almost all your new monthly donors come from the website form with no ask behind them, there's room to grow.</p>
 <h2>3. Churn: how many stopped</h2>
 <p>The share of monthly donors who stopped in a month:</p>
 <p><strong>Monthly churn = donors who stopped this month ÷ active monthly donors at the start of the month</strong></p>
-<p>Split the stops into two groups, because they need completely different responses:</p>
+<p>Split the stops into two groups, because you'll deal with them differently:</p>
 <ul>
 <li><strong>Voluntary:</strong> the donor cancelled.</li>
 <li><strong>Involuntary:</strong> the card expired, was replaced, or was declined.</li>
 </ul>
-<p>In many programs, involuntary churn is as large as voluntary, or larger. These donors didn't decide to stop. They just need to update a card.</p>
+<p>In many programs, involuntary churn is as large as voluntary, or larger.</p>
 <h2>4. Recovery rate</h2>
 <p>Of the involuntary stops, how many did you recover (the donor updated their card and resumed)? If it's under half, your card update process probably needs work: a faster email, a simpler update link, a phone call for larger gifts.</p>
 <h2>5. Average monthly gift</h2>
 <p>Total monthly revenue ÷ active monthly donors. Watch for drift. A slowly falling average often means new donors are joining at lower amounts than older donors who are leaving.</p>
 <h2>6. Annualized value and lifetime</h2>
-<p>Monthly programs are easier to explain to a board with annual figures:</p>
+<p>Boards find annual figures easier to follow:</p>
 <ul>
 <li><strong>Annualized monthly revenue</strong> = current monthly revenue × 12</li>
 <li><strong>Average lifetime</strong> (rough) = 1 ÷ monthly churn. If 2% stop each month, the average donor stays about 50 months.</li>
 </ul>
 <p>So 180 monthly donors at an average of $28 a month is about $60,480 a year in predictable income. With 2% monthly churn, each donor is worth about $1,400 over their lifetime, on average.</p>
-<h2>A worked example</h2>
-<p>A small environmental group pulls a year of subscription data:</p>
+<h2>An example</h2>
+<p>Here's a year of subscription data for an invented environmental group:</p>
 <table>
 <thead>
 <tr>
@@ -141,20 +140,20 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 </tr>
 </tbody>
 </table>
-<p>Over the year: 66 new monthly donors, 19 cancellations, 44 card failures, of which only 15 were recovered. The program grew from 164 to 182, but 29 donors were lost to card failures that were never followed up. That's more than the cancellations, and much easier to fix.</p>
-<p>They set up two changes: an automatic email with a one-click card update link the day a payment fails, and a phone call from a volunteer if the card isn't updated within a week. In the following quarter, recovery went from about a third to over two-thirds.</p>
+<p>Over the year: 66 new monthly donors, 19 cancellations, 44 card failures, of which only 15 were recovered. The program grew from 164 to 182, but 29 donors were lost to card failures that were never followed up. That's more people than cancelled.</p>
+<p>A group in this position could send an automatic email with a card update link the day a payment fails, and have a volunteer phone anyone who hasn't updated the card within a week.</p>
 <h2>Other things worth checking</h2>
 <ul>
-<li><strong>Monthly donors who also give one-time gifts,</strong> especially at year-end. They're often your most committed supporters and good mid-level or legacy prospects.</li>
+<li><strong>Monthly donors who also give one-time gifts,</strong> especially at year-end. They're good mid-level or legacy prospects.</li>
 <li><strong>Upgrade asks.</strong> When did you last ask monthly donors to increase their gift? An annual ask, with a specific suggested amount ($5 more a month), usually works.</li>
 <li><strong>Thank-you rhythm.</strong> One thank-you when they start, a short annual summary of their total for the year, and regular updates on impact. Don't send a thank-you for every monthly charge.</li>
 </ul>
 <h2>Where the data lives</h2>
 <p>Most of this comes from your giving platform's subscription or recurring gift export, not the CRM, because the CRM often only records successful charges and misses failures. Export both and combine them. Our guide to <a href="/guides/combine-donor-exports.html">combining donor exports</a> explains how to avoid double counting.</p>
-<p>Quietsense can answer questions across those exports on your own computer, such as "how many monthly donors had a gift in November but not in December?" which is a quick way to find the card failures nobody has followed up.</p>
+<p>To find failed cards quickly, ask who gave in November and not in December. Quietsense can answer that from your export on your own computer.</p>
     </div>
     <aside class="guide-cta">
-      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <p><b>Quietsense</b> is a desktop app that answers questions about your donor, program and survey files. It runs on your own computer, so nothing is uploaded. It's free for a week.</p>
       <a class="btn sm" href="/#join">Try it free</a>
     </aside>
     <nav class="related" aria-label="Related guides">
@@ -181,7 +180,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
         <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
       </div>
     </div>
-    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+    <div class="fine"><span>© 2027 Karma</span><span>Your data stays on your computer.</span></div>
   </div>
 </footer>
 <script>

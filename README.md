@@ -7,6 +7,8 @@ Static site for quietsense.org, served by GitHub Pages from `main`. No build ste
 - `styles.css` all styles, `site.js` the signup form (posts to FormSubmit, which emails each signup)
 - `img/` product screenshots, taken from the app running on made-up data
 
+Read `STYLE.md` before writing or editing any copy.
+
 ## Guides
 
 Guides live at `/guides/`. Sources are Markdown in `content/`:

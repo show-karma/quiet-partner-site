@@ -1,23 +1,19 @@
 ---
 title: Explaining your AI use to donors and board members
-description: How a small nonprofit can talk openly about its use of AI with donors, funders and the board, with example wording for a website statement, board update and donor questions.
+description: Wording you can adapt for your website, a board update, and the donor or funder who asks how you use AI.
 section: Privacy and compliance
 ---
-Sooner or later someone will ask. A board member reads an article about AI and wonders what staff are doing. A major donor asks whether you use ChatGPT on their information. A funder's application adds a question about AI. Having a clear, honest answer ready is better than improvising, and it's a chance to show you're handling it responsibly.
+A donor, a funder or a board member is going to ask whether you use AI. Work out the answer before they do. There's wording below for each of them, and for your website.
 
-## What people actually want to know
-
-Underneath most questions about AI are three concerns:
+## What they want to know
 
 1. **Is my information safe?** (Donors, clients)
 2. **Is the work still yours?** (Funders, donors reading appeals)
 3. **Are you managing the risk?** (Board, funders)
 
-A good explanation answers all three briefly.
-
 ## A short public statement
 
-Many organizations now include a few sentences about AI on their website, often on the privacy page. Adapt this:
+Put a few sentences on your privacy page:
 
 > **How we use AI**
 >
@@ -31,7 +27,7 @@ Only say what's true. If you're not there yet, fix the practice first, then publ
 
 ## For the board
 
-Boards don't need a technical briefing. They need to know what's being used, for what, with what safeguards, and what decisions are theirs. A one-page update covers it:
+Give the board one page. The details here are examples, so replace them with your own:
 
 > **AI at [Organization]: update for the board**
 >
@@ -49,8 +45,6 @@ Bring it to a meeting once, then include a line in the ED report when something 
 
 ## When a donor asks
 
-Keep it personal and specific:
-
 > "That's a fair question. We use AI tools to help draft letters and analyze trends, but we don't put donors' names or giving histories into services like ChatGPT. When we look at donor data with AI, it's on our own computers. And everything you receive from us is written and checked by a person. Here's our privacy page if you'd like the details."
 
 If you can't honestly say that yet, don't. Say what you do, and what you're changing.
@@ -65,14 +59,12 @@ Follow each funder's specific rules. Some ask for disclosure; a few restrict AI 
 
 ## When something goes wrong
 
-If identifiable donor or client information was uploaded to an AI service by mistake, deal with it the way you'd handle any data incident: stop it, find out what was shared, delete what can be deleted, check whether anyone needs to be told (and whether the law requires it), and fix the cause. Tell the board. Being straightforward about a mistake builds more trust than a policy that claimed it couldn't happen.
+If identifiable donor or client information was uploaded to an AI service by mistake, deal with it the way you'd handle any data incident: stop it, find out what was shared, delete what can be deleted, check whether anyone needs to be told (and whether the law requires it), and fix the cause. Tell the board.
 
 ## What not to say
 
 - **"We don't use AI"** when staff do. It's common for leadership to say this sincerely and be wrong. Ask staff first.
 - **"Everything is completely secure."** Nobody can promise that about any system.
-- **Technical jargon** about models and tokens. Nobody asked.
+- **Technical jargon** about models and tokens. They didn't ask.
 
-## The underlying point
-
-The easiest AI practice to explain is one you'd be comfortable describing to the person whose data is involved. Organization accounts, a short policy, no identifiable donor or client data in cloud tools, a local option for the sensitive files, and a person checking everything that goes out. That's simple to describe and easy to defend, and it's within reach of any small nonprofit. Our guides on [writing an AI policy](/guides/nonprofit-ai-policy.html) and [donor privacy policies](/guides/donor-privacy-policy.html) cover the pieces.
+Our guides on [writing an AI policy](/guides/nonprofit-ai-policy.html) and [donor privacy policies](/guides/donor-privacy-policy.html) can help if you don't have either one yet.

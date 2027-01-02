@@ -1,11 +1,9 @@
 ---
 title: How to segment donors for an appeal
-description: A one-table donor segmentation cheat sheet for a small nonprofit's mail or email appeal, the spreadsheet steps to build each segment, and what to say differently to each group.
+description: Six donor segments for a mail or email appeal, the spreadsheet formula to build them, and what to change in the letter for each.
 section: Donor analysis
 ---
-Sending the same letter to everyone is the simplest approach, and for a very small list it's fine. Once you have more than a few hundred donors, a few segments with slightly different messages usually raise more money, because the letter can speak to where each person actually is with you.
-
-Segmentation doesn't need to be elaborate. Four to six segments, each with a different opening paragraph and ask amount, captures most of the benefit.
+If you have more than a few hundred donors, split them into four to six groups and give each one a different opening paragraph and ask amount. Leave the rest of the letter alone. With fewer donors than that, one letter is fine.
 
 ## A starting set of segments
 
@@ -69,7 +67,7 @@ If your list is large enough (a few thousand), test one thing per appeal: two ve
 
 ## Measure by segment afterward
 
-When gifts come in, code each one to the appeal and look at results by segment:
+When gifts come in, code each one to the appeal and look at results by segment. The numbers here are invented:
 
 | Segment | Mailed | Gifts | Response rate | Average gift | Raised |
 |---|---|---|---|---|---|
@@ -79,8 +77,8 @@ When gifts come in, code each one to the appeal and look at results by segment:
 | Lapsed | 1,150 | 46 | 4% | $64 | $2,944 |
 | Non-donors | 900 | 18 | 2% | $55 | $990 |
 
-At about $1.10 per letter, the non-donor segment cost $990 to mail and raised $990. Worth it if those 18 new donors stay; not worth it if they don't. Next year, maybe move non-donors to email.
+At about $1.10 per letter, the non-donor segment cost $990 to mail and raised $990. It only pays off if those 18 new donors give again. Next year this group might get an email.
 
 ## Doing it faster
 
-Once the helper columns are built, you can reuse the spreadsheet each appeal. Or ask in plain English: Quietsense can answer questions like "donors who gave in each of the last three years" or "who gave last year but not this year, with their last gift amount" from your exports, on your own computer.
+Once the helper columns are built, you can reuse the spreadsheet each appeal. Quietsense can also pull a segment if you ask for it, with questions like "donors who gave in each of the last three years" or "who gave last year but not this year, with their last gift amount" from your exports, on your own computer.

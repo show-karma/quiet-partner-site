@@ -1,9 +1,9 @@
 ---
 title: Donor upgrade and downgrade analysis
-description: How to see which donors gave more, less or the same as last year, how much money each group represents, and what to do with each list.
+description: How to sort donors by whether they gave more, less or the same as last year, and who to call first.
 section: Donor analysis
 ---
-Retention tells you whether donors came back. It doesn't tell you whether they came back with more or less. Two organizations can both retain 45% of donors while one is quietly growing gifts and the other is shrinking them. An upgrade and downgrade analysis shows which is happening to you, and gives you two very useful lists.
+A donor who drops from $500 to $100 still counts as retained, so your retention rate won't show it. Compare each donor's total this year with last year and you get a list of people to thank and a list of people to call.
 
 ## The groups
 
@@ -29,9 +29,9 @@ Blank cells from the pivot should be zeros first (select the range, Find and Rep
 
 Then a small pivot on the new column: count of donors and sum of each year's giving by group.
 
-## A worked example
+## An example
 
-A community theater compares 2025 and 2026:
+Here's an invented community theater, 2025 against 2026:
 
 | Group | Donors | 2025 giving | 2026 giving | Change |
 |---|---|---|---|---|
@@ -42,23 +42,23 @@ A community theater compares 2025 and 2026:
 | New | 455 | $0 | $49,400 | +$49,400 |
 | **Total** | **1,480** | **$179,800** | **$181,200** | **+$1,400** |
 
-Total giving was flat, which in a board report would look like "a steady year." Underneath, $52,700 walked out the door with lapsed donors, $18,200 shrank among downgraders, and new donors and upgraders just barely made up the difference. That's a lot of churn to stay in the same place.
+Total giving was flat, so the board would probably hear it was a steady year. In fact the theater lost $52,700 from lapsed donors and $18,200 from donors who gave less, and only just made it up from new donors and upgrades.
 
-The downgrade group is worth a closer look. 131 donors gave $18,200 less. Sorted by the size of the drop, the top 15 account for $11,400 of it.
+Look at the 131 donors who gave less. Sorted by the size of the drop, the top 15 account for $11,400 of it.
 
 ## What to do with each list
 
 ### Upgraded
 
-Thank them in a way that notices: "Your gift this year was your most generous yet." Don't immediately ask for more. Upgraders are good prospects for mid-level or major giving conversations and for monthly giving.
+Mention it when you thank them: "Your gift this year was your most generous yet." Don't immediately ask for more. Upgraders are good prospects for mid-level or major giving conversations and for monthly giving.
 
 ### Same
 
-The steady core. Keep them informed and thanked. A modest upgrade ask in next year's appeal ("Would you consider $150 this year?") often works with this group.
+Keep them informed and thanked. A modest upgrade ask in next year's appeal ("Would you consider $150 this year?") often works with this group.
 
 ### Downgraded
 
-This is the list most organizations never look at. Sort by dollar drop. For the top 10 to 20, find out what happened if you can:
+Sort by dollar drop. For the top 10 to 20, find out what happened if you can:
 
 - Did they give somewhere else instead, or give less overall?
 - Did their circumstances change (retirement, illness, moving)?
@@ -77,7 +77,7 @@ Separate brand-new donors from returning lapsed donors. Both need a welcome, but
 
 ## Look at it over several years
 
-Run the same analysis for the last three or four year pairs. Patterns emerge: maybe downgrades always spike after a gala year, or upgrades rise after you started personal thank-you calls. That's the kind of evidence that tells you what's actually working.
+Run the same analysis for the last three or four year pairs. You might find that downgrades always go up after a gala year, or that upgrades rose once you started making thank-you calls.
 
 ## Check before reporting
 
@@ -85,4 +85,4 @@ Run the same analysis for the last three or four year pairs. Patterns emerge: ma
 - Exclude event tickets and in-kind gifts consistently.
 - Decide how to treat a single unusually large gift last year (a one-time $10,000 donation from someone who usually gives $200 will always show as a big downgrade). Flag those rather than chasing them.
 
-Quietsense can answer these from your gift export on your own computer: "who gave less in 2026 than in 2025?" and then "only those who gave at least $500 in 2025, sorted by how much less," without uploading the file.
+In Quietsense you can open the gift export on your own computer and ask "who gave less in 2026 than in 2025?"

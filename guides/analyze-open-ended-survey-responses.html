@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to analyze open-ended survey responses · Quietsense</title>
-<meta name="description" content="A practical method for turning hundreds of written survey comments into themes you can count, quote and report, with or without AI.">
+<meta name="description" content="How to sort a few hundred written comments into themes you can count and quote, by hand or with AI.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,11 +19,11 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Quietsense">
 <meta property="og:title" content="How to analyze open-ended survey responses · Quietsense">
-<meta property="og:description" content="A practical method for turning hundreds of written survey comments into themes you can count, quote and report, with or without AI.">
+<meta property="og:description" content="How to sort a few hundred written comments into themes you can count and quote, by hand or with AI.">
 <meta property="og:url" content="https://quietsense.org/guides/analyze-open-ended-survey-responses.html">
 <meta property="og:image" content="https://quietsense.org/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to analyze open-ended survey responses", "description": "A practical method for turning hundreds of written survey comments into themes you can count, quote and report, with or without AI.", "url": "https://quietsense.org/guides/analyze-open-ended-survey-responses.html", "mainEntityOfPage": "https://quietsense.org/guides/analyze-open-ended-survey-responses.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "How to analyze open-ended survey responses", "item": "https://quietsense.org/guides/analyze-open-ended-survey-responses.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to analyze open-ended survey responses", "description": "How to sort a few hundred written comments into themes you can count and quote, by hand or with AI.", "url": "https://quietsense.org/guides/analyze-open-ended-survey-responses.html", "mainEntityOfPage": "https://quietsense.org/guides/analyze-open-ended-survey-responses.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "How to analyze open-ended survey responses", "item": "https://quietsense.org/guides/analyze-open-ended-survey-responses.html"}]}]}</script>
 </head>
 <body>
 
@@ -48,15 +48,14 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
   <div class="wrap">
     <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Surveys and programs</p>
     <h1>How to analyze open-ended survey responses</h1>
-    <p class="dek">A practical method for turning hundreds of written survey comments into themes you can count, quote and report, with or without AI.</p>
+    <p class="dek">How to sort a few hundred written comments into themes you can count and quote, by hand or with AI.</p>
     <div class="prose">
-<p>The multiple-choice questions in a survey are easy. Excel counts them for you. The open-ended ones ("What could we do better?" "Anything else you'd like to tell us?") are where the useful information usually is, and they're the part that often sits unread because nobody has a free afternoon to go through 400 comments.</p>
-<p>This guide is a method that works for a few dozen comments or a few thousand. It's the same basic approach researchers call qualitative coding, simplified for a program manager with a deadline.</p>
+<p>Excel will count the multiple-choice questions for you. The open-ended ones ("What could we do better?") often sit unread, because nobody has a free afternoon to go through 400 comments.</p>
+<p>You can get through them in about that time. Researchers call the method qualitative coding. This is a short version of it that works for a few dozen comments or a few thousand.</p>
 <h2>Before you start</h2>
 <p>Export the responses to a spreadsheet with one row per person and one column per question. Keep any columns you might want to compare by later, such as program site, age group, or how they rated you overall. Delete names and emails from your working copy. You don't need them to find themes, and it makes the file safer to share with a colleague.</p>
 <h2>Step 1: Read a sample first</h2>
-<p>Pick 30 to 50 responses at random. In Excel, add a column with <code>=RAND()</code>, sort by it, and take the top rows. Read them all the way through without taking notes. You're getting a feel for what people are talking about and how they talk about it.</p>
-<p>Then read them again and jot down the topics that come up. Don't worry about wording yet. You'll end up with something like:</p>
+<p>Pick 30 to 50 responses at random. In Excel, add a column with <code>=RAND()</code>, sort by it, and take the top rows. Read them all the way through without taking notes. Then read them again and jot down the topics that come up. The wording doesn't matter yet. You'll end up with something like:</p>
 <ul>
 <li>times don't work for me</li>
 <li>staff were kind</li>
@@ -67,7 +66,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <li>forms are confusing</li>
 </ul>
 <h2>Step 2: Turn the notes into a short list of themes</h2>
-<p>Group the notes into eight to twelve themes. Fewer than six and you lose detail. More than fifteen and you'll spend all your time deciding between them.</p>
+<p>Group the notes into eight to twelve themes. With fewer than six you lose detail, and with more than fifteen you'll spend your time deciding between them.</p>
 <p>Write a one-line definition for each, so you (or a colleague) apply it the same way every time:</p>
 <table>
 <thead>
@@ -117,8 +116,8 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <p>"The volunteers are always friendly but by the time I get there after work there's hardly anything left."</p>
 </blockquote>
 <p>That's Staff (1), Schedule (1) and Supply (1).</p>
-<p>Also add a column for tone: positive, negative, mixed or neutral. It's useful later, and it's quick to fill in while you're already reading.</p>
-<p>This is the slow part. Expect two to four hours for 400 short comments. If you have more than one person helping, have both code the same 30 responses first and compare. Where you disagree, tighten the definitions.</p>
+<p>Also add a column for tone: positive, negative, mixed or neutral. You'll want it in step 4.</p>
+<p>Expect two to four hours for 400 short comments. If you have more than one person helping, have both code the same 30 responses first and compare. Where you disagree, tighten the definitions.</p>
 <h2>Step 4: Count, then compare</h2>
 <p>Sum each theme column. Divide by the number of people who wrote something (not the number who took the survey) to get a share:</p>
 <table>
@@ -167,20 +166,19 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 </tr>
 </tbody>
 </table>
-<p>Then compare by group. A pivot table with site in rows and themes in values often shows the real finding. Maybe "Schedule" is 24% overall but 45% at the site that only opens on weekday mornings.</p>
-<p>Combine with tone, too. "Staff" might be your second most common theme, but if 95% of those mentions are positive, it belongs in the strengths section, not the problems.</p>
+<p>Then compare by group. A pivot table with site in rows and themes in values is the quickest way. "Schedule" might be 24% overall and 45% at the site that only opens on weekday mornings.</p>
+<p>Check tone as well. If 95% of the "Staff" comments are positive, that theme is a strength, however often it comes up.</p>
 <h2>Step 5: Pick the quotes</h2>
-<p>Numbers tell the board what matters. Quotes make them believe it. For each major theme, pick two or three comments that say it clearly in the person's own words. Choose typical ones, not only the most dramatic. Remove anything that could identify the person: names, specific dates, unusual details about their family.</p>
-<p>Always use quotes word for word. If you shorten one, mark the cut with an ellipsis. Never tidy up someone's grammar to make it read better in a report.</p>
+<p>For each major theme, pick two or three comments that say it clearly in the person's own words. Choose typical ones. Remove anything that could identify the person: names, specific dates, unusual details about their family.</p>
+<p>Quote people word for word. If you shorten one, mark the cut with an ellipsis. Never tidy up someone's grammar to make it read better in a report.</p>
 <h2>Where AI helps, and where to be careful</h2>
-<p>AI tools are good at the first pass: suggesting themes from a sample, and drafting a first round of coding that you then check. They're much faster than a person at reading 2,000 comments.</p>
-<p>They have two weaknesses to plan around:</p>
+<p>An AI tool can suggest themes from a sample and do a first round of coding for you to check. With 2,000 comments that saves days. Two things go wrong:</p>
 <ol>
 <li><strong>They summarize when you wanted quotes.</strong> Ask for exact quotes and then check them against the spreadsheet. Some tools will paraphrase and present it as a quote.</li>
 <li><strong>They're confident about counts they didn't actually make.</strong> "About a third of respondents mentioned food running out" may be a guess. Have the tool label each response, then count the labels yourself in Excel.</li>
 </ol>
-<p>And there's the privacy question. Survey comments from clients, patients or students often contain things people wouldn't want sent to a tech company: health details, immigration status, family problems. Read through a sample before uploading anything to ChatGPT, Claude or Gemini. If comments like that are in there, either remove those rows, or use a tool that keeps the file on your computer. Quietsense does that: it reads the survey export locally, gives you counts by group, and shows comments word for word rather than rewritten.</p>
-<h2>A short checklist for the report</h2>
+<p>Survey comments from clients, patients or students often contain things people wouldn't want sent to a tech company: health details, immigration status, family problems. Read through a sample before uploading anything to ChatGPT, Claude or Gemini. If comments like that are in there, remove those rows or use a tool that keeps the file on your computer. Quietsense reads the survey export locally, counts by group, and shows you the comments word for word.</p>
+<h2>What to put in the report</h2>
 <ul>
 <li>How many people answered the open-ended question, out of how many surveyed</li>
 <li>The themes, with counts and shares</li>
@@ -188,10 +186,10 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <li>Two or three exact quotes per major theme</li>
 <li>What you'll do about the top two issues, and when people will hear back</li>
 </ul>
-<p>That last line matters most. People keep filling in your surveys when they can see something changed because of the last one.</p>
+<p>Don't leave out that last one. People are more willing to fill in the next survey if they saw something change after this one.</p>
     </div>
     <aside class="guide-cta">
-      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <p><b>Quietsense</b> is a desktop app that answers questions about your donor, program and survey files. It runs on your own computer, so nothing is uploaded. It's free for a week.</p>
       <a class="btn sm" href="/#join">Try it free</a>
     </aside>
     <nav class="related" aria-label="Related guides">
@@ -218,7 +216,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
         <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
       </div>
     </div>
-    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+    <div class="fine"><span>© 2027 Karma</span><span>Your data stays on your computer.</span></div>
   </div>
 </footer>
 <script>

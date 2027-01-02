@@ -1,15 +1,11 @@
 ---
 title: How to find and merge duplicate donors
-description: Why donor lists fill up with duplicates, how to find the obvious and not-so-obvious ones in a spreadsheet, and the rules for merging without losing gift history.
+description: Spreadsheet formulas for finding duplicate donor records, how to tell a duplicate from a couple, and how to merge without losing gifts.
 section: Data cleanup
 ---
-Almost every donor list has duplicates. Someone gives online as "Bob Smith" with a Gmail address, then sends a check as "Robert J. Smith" from the same house, and now you have two donors who each gave once. Duplicates make retention look worse, send two appeals to the same mailbox, and hide your best donors by splitting their giving in half.
-
-This guide covers how to find them in a spreadsheet, how to decide which ones are real, and how to merge without breaking anything.
+Someone gives online as "Bob Smith" with a Gmail address, then sends a check as "Robert J. Smith" from the same house, and now you have two donors who each gave once. That house gets two appeals, your retention rate drops, and if Bob is a major donor you might not notice.
 
 ## Where duplicates come from
-
-Knowing the source helps you find them:
 
 - **Online forms and payment processors** create a new record whenever the email or spelling doesn't match exactly.
 - **Event check-in** and volunteer sign-ups often feed the same database with different conventions.
@@ -19,7 +15,7 @@ Knowing the source helps you find them:
 
 ## Step 1: Catch the exact matches
 
-Start with the easy ones. In Excel or Google Sheets:
+In Excel or Google Sheets:
 
 1. Make a copy of the export. Work on the copy.
 2. Add a column that cleans the email: `=LOWER(TRIM(D2))`.
@@ -36,7 +32,7 @@ On a typical list of a few thousand records, these two passes find most duplicat
 
 ## Step 2: Find the near matches
 
-The harder ones don't match exactly. Some patterns to look for:
+These won't match exactly, so look for:
 
 - **Nicknames.** Bob and Robert, Liz and Elizabeth, Bill and William, Peggy and Margaret. Build a key using last name, street number and ZIP, ignoring first name: `=LOWER(C2)&"|"&LEFT(G2,FIND(" ",G2&" ")-1)&"|"&LEFT(F2,5)` where G is the street address.
 - **Typos in last names.** "Johnson" and "Jonhson" at the same address. Sorting by address, then reading down the list, is slow but works for a few thousand rows.
@@ -47,18 +43,18 @@ Excel has no built-in fuzzy matching, but Microsoft's free Fuzzy Lookup add-in a
 
 ## Step 3: Decide which pairs are really the same person
 
-Not every match is a duplicate. Look at each pair before merging, and be careful with these:
+Look at each pair before merging, and be careful with these:
 
 - **Two people at the same address.** Spouses, parent and adult child, roommates. Same last name and address with different first names (not nicknames) are usually two people.
 - **Jr. and Sr.** Same name, same address, different generations.
 - **Shared work emails** like info@ or office@ used by several people.
 - **Common names** in the same ZIP code. There may really be two Maria Garcias in your city.
 
-A good rule: if you would be embarrassed to send one of them a receipt that includes the other's gift, don't merge.
+If you'd be embarrassed to send one of them a receipt with the other's gift on it, don't merge.
 
 ## Step 4: Merge without losing history
 
-If your CRM has a merge function, use it. It moves gifts, notes and soft credits to the surviving record. Doing it by hand in a spreadsheet is where history gets lost.
+If your CRM has a merge function, use it. It moves gifts, notes and soft credits to the surviving record. If you merge by hand in a spreadsheet it's easy to lose some of that.
 
 Before you merge, decide which record survives. Generally keep the one with:
 
@@ -68,9 +64,9 @@ Before you merge, decide which record survives. Generally keep the one with:
 
 Never change gift amounts or dates while merging. If two records show the same $100 gift on the same day, it may be a genuine duplicate entry, or two separate gifts. Check the payment record before deleting anything.
 
-## A worked example
+## An example
 
-A youth sports nonprofit has 3,120 donor records. After the two exact-match passes:
+Take a made-up youth sports nonprofit with 3,120 donor records. After the two exact-match passes:
 
 | Check | Pairs found |
 |---|---|
@@ -80,12 +76,12 @@ A youth sports nonprofit has 3,120 donor records. After the two exact-match pass
 | Reviewed and confirmed as same person | 139 |
 | Kept separate (couples, Jr./Sr., shared office emails) | 24 |
 
-After merging 139 pairs, the list drops to about 2,980 donors. Retention for the past year goes from 38% to 43%, because people who looked lapsed under one record had given under the other. Two donors who appeared to give $600 each turn out to be one $1,200 donor, which moves them into the mid-level group.
+Merging 139 pairs brings the list down to about 2,980 donors. Retention for the past year goes from 38% to 43%, because some people who looked lapsed under one record had given under the other. Two donors at $600 each turn out to be one donor at $1,200.
 
 ## Keep it from happening again
 
 - Turn on duplicate checking in your online donation form, if your CRM offers it.
 - Agree on a few data entry rules: full first names in the first-name field, nicknames in a separate field, standard street abbreviations.
-- Run the exact-match passes before every major mailing. It takes ten minutes once you've done it once.
+- Run the exact-match passes before every major mailing.
 
-If you'd rather not build the formulas, Quietsense reads the whole list on your own computer, groups likely duplicates (including nicknames and email typos), and lets you merge one set at a time. It won't merge two people who share an address unless you say so, never changes a gift, and every change can be undone.
+Quietsense does this without the formulas. It reads the list on your own computer, groups likely duplicates (nicknames and email typos included) and lets you merge one set at a time. It won't merge two people who share an address unless you say so, it never changes a gift, and you can undo any change.

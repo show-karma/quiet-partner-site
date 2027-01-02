@@ -1,17 +1,15 @@
 ---
 title: GDPR and AI for small charities
-description: What UK and EU data protection law means when a small charity uses ChatGPT, Claude or other AI tools with supporter or beneficiary data, in plain terms.
+description: What UK and EU data protection law asks of a small charity that uses ChatGPT, Claude or similar tools with personal data.
 section: Privacy and compliance
 ---
-If your charity holds personal data about people in the UK or the EU, the GDPR (the UK GDPR in the UK, the EU GDPR in Europe) applies to how you use it, including when you use AI. Most small charities don't need a lawyer to use AI sensibly. They do need to apply a few principles they already know to a new kind of tool.
+If your charity holds personal data about people in the UK or the EU, the GDPR (the UK GDPR in the UK, the EU GDPR in Europe) applies to how you use it, including when you use AI. You probably don't need a lawyer for ordinary use. You do need a proper contract with the AI provider, which free and personal accounts don't give you, and you need to keep health and other sensitive data out of cloud tools.
 
-This guide is a plain-language overview, not legal advice. For anything high-risk, such as health data, children's data or large-scale profiling, get specialist advice and read the guidance from your regulator (in the UK, the [Information Commissioner's Office](https://ico.org.uk)).
+This is an overview and not legal advice. For anything high-risk, such as health data, children's data or large-scale profiling, get specialist advice and read the guidance from your regulator (in the UK, the [Information Commissioner's Office](https://ico.org.uk)).
 
 ## The basic question
 
 When a staff member pastes supporter or beneficiary information into ChatGPT, Claude, Gemini or Copilot, the charity is processing personal data, and the AI provider is processing it on your behalf. Everything GDPR says about processing applies: you need a lawful basis, you must be transparent, you must keep it secure, and you must only use as much as you need.
-
-Using AI doesn't break GDPR. Using it carelessly can.
 
 ## Six things to get right
 
@@ -25,11 +23,11 @@ Your privacy notice should explain how you use personal data, and if AI tools ar
 
 ### 3. A contract with the AI provider
 
-When a provider processes personal data for you, GDPR requires a written contract (a data processing agreement, or DPA) with specific terms. Business and enterprise plans from the major AI providers generally offer a DPA. Free and personal consumer accounts are not set up for this; they're contracts with the individual user, not your charity. That alone is a strong reason not to let staff use personal AI accounts with supporter or beneficiary data.
+When a provider processes personal data for you, GDPR requires a written contract (a data processing agreement, or DPA) with specific terms. Business and enterprise plans from the major AI providers generally offer a DPA. Free and personal consumer accounts are not set up for this; they're contracts with the individual user, not your charity. So don't let staff use personal AI accounts with supporter or beneficiary data.
 
 ### 4. International transfers
 
-Most AI providers process data in the US. Sending personal data from the UK or EU to the US needs a valid transfer mechanism, such as the UK-US data bridge or EU-US Data Privacy Framework (if the provider is certified) or standard contractual clauses in the DPA. Check the provider's DPA and privacy documents. A provider serious about European customers will explain this clearly.
+Most AI providers process data in the US. Sending personal data from the UK or EU to the US needs a valid transfer mechanism, such as the UK-US data bridge or EU-US Data Privacy Framework (if the provider is certified) or standard contractual clauses in the DPA. Check the provider's DPA and privacy documents.
 
 ### 5. Data minimisation
 
@@ -37,23 +35,23 @@ Only process the personal data you need. For most analysis, you don't need names
 
 ### 6. Special category data
 
-Health, religion, ethnicity, sexual orientation and some other categories carry extra protection. Many charities hold this kind of data about beneficiaries, sometimes in free-text notes without realising. Before putting any beneficiary records into an AI tool, check for special category data, and if it's there, the bar is much higher. Usually the right answer is: don't put it into a cloud AI service.
+Health, religion, ethnicity, sexual orientation and some other categories carry extra protection. Many charities hold this kind of data about beneficiaries, sometimes in free-text notes without realising. Before putting any beneficiary records into an AI tool, check for special category data, and if it's there, keep the record out of cloud AI services.
 
 ## Do you need a DPIA?
 
 A data protection impact assessment (DPIA) is required when processing is likely to result in high risk to people's rights. Using AI on large amounts of sensitive data, or to make decisions about people, likely qualifies. Using an AI tool to draft a newsletter from public information does not.
 
-The ICO publishes a DPIA template. For a small charity, a short, honest DPIA for any significant AI use is good practice even where it isn't strictly required. It forces you to write down what data goes where and why.
+The ICO publishes a DPIA template. For a small charity, a short, honest DPIA for any significant AI use is worth doing even where it isn't required, because you'll have to write down what data goes where and why.
 
 ## Automated decisions
 
-GDPR gives people rights around decisions made solely by automated means that significantly affect them. If AI is used to decide who receives a service, a grant or a place on a programme, a person must be meaningfully involved. For most charities, the simplest rule is that AI can help prepare information, but people make decisions about people.
+GDPR gives people rights around decisions made solely by automated means that significantly affect them. If AI is used to decide who receives a service, a grant or a place on a programme, a person must be meaningfully involved. The simplest rule is to let AI help prepare the information and have a person make every decision about a person.
 
 ## Supporters' rights
 
-People can ask to see their data, correct it, or have it deleted. If you've uploaded supporter data to an AI service, could you find and delete it? On a business plan with retention controls, maybe. On a staff member's personal account, probably not. Another reason to keep identifiable data out of tools you don't control.
+People can ask to see their data, correct it, or have it deleted. If you've uploaded supporter data to an AI service, could you find and delete it? On a business plan with retention controls, maybe. On a staff member's personal account, probably not.
 
-## A practical approach for a small charity
+## What to do
 
 - **Use organisation accounts** on business plans with a DPA, not personal accounts.
 - **Remove names and contact details** before using cloud AI for analysis, or work with totals.

@@ -1,15 +1,13 @@
 ---
 title: Training staff and volunteers on AI without a budget
-description: A low-cost plan for getting a small nonprofit team comfortable and careful with AI tools, using free courses, short sessions and real tasks.
+description: Four 45-minute sessions that teach a small team to use AI on real work, and what to keep out of it, using free material.
 section: AI basics
 ---
-Most nonprofit staff who use AI taught themselves, in spare moments, from social media tips. That works up to a point. The gaps tend to be in the same places: they don't know what's safe to paste in, they don't know how to get better results than the first try, and they don't check the output carefully enough.
-
-You don't need a training budget to fix this. You need a few hours, some free materials, and real work to practice on.
+Four lunch sessions of 45 minutes will cover what most small teams need. Staff who taught themselves AI usually have the same gaps. They aren't sure what's safe to paste in, they settle for the first answer, and they don't check it carefully enough.
 
 ## What people actually need to know
 
-Keep the goals narrow. After training, each person should be able to:
+After training, each person should be able to:
 
 1. Use the organization's approved AI tool, on the organization account
 2. Say what information must never go into it
@@ -17,7 +15,7 @@ Keep the goals narrow. After training, each person should be able to:
 4. Check AI output for invented facts, wrong numbers and generic language
 5. Know who to ask when unsure
 
-That's it. Nobody needs to understand how large language models work.
+Nobody needs to understand how large language models work.
 
 ## Free courses worth using
 
@@ -28,11 +26,11 @@ Several AI companies and nonprofit groups offer free training aimed at nonprofit
 - **Microsoft's** nonprofit learning resources and Copilot training.
 - **Webinars from nonprofit technology groups** such as NTEN and TechSoup, which run regular sessions on AI for nonprofits.
 
-These change often, so search for current versions. A good approach is to have one person take a full course, then run short sessions for everyone else using what they learned.
+These change often, so search for current versions. Have one person take a full course and then run the sessions below for everyone else.
 
 ## A four-session plan
 
-Four sessions of 45 minutes each, one a week, works for most small teams. Do them over lunch, with real tasks.
+Run one a week, over lunch, and use real tasks.
 
 ### Session 1: What it's for, and the rules
 
@@ -61,22 +59,22 @@ Four sessions of 45 minutes each, one a week, works for most small teams. Do the
 
 Volunteers who handle donor or client information should get at least the first session, especially the rules about what can't be shared. A one-page summary of the policy, handed out with other volunteer onboarding materials, covers most of it.
 
-Volunteers often bring AI skills of their own. A volunteer who uses these tools at their day job can be a great co-presenter.
+If a volunteer uses these tools at their day job, ask them to help run a session.
 
 ## Keep it going
 
 - **A shared prompt library.** A simple document where people paste prompts that worked, with a line on what they were for.
 - **A five-minute slot** in a monthly staff meeting for one person to show something new.
-- **A named person to ask.** Not an expert, just someone who's a bit ahead and willing to help.
-- **A policy review every six months,** because the tools change faster than anything else in your office.
+- **A named person to ask.** Pick someone who's a bit ahead and willing to help.
+- **A policy review every six months,**
 
-## Common pitfalls
+## What goes wrong
 
-- **Training on the tool instead of the work.** Feature tours are forgettable. Real tasks stick.
-- **Skipping the privacy rules** because they feel obvious. They're not obvious to everyone, and they're the part that protects donors and clients.
+- **Training on the tool instead of the work.** People forget a feature tour. They remember doing their own newsletter.
+- **Skipping the privacy rules** because they feel obvious. They aren't obvious to everyone.
 - **Assuming younger staff already know.** Comfort with the tools and judgment about what to put in them are different things.
-- **One-off training.** A single workshop fades in a month. Short, regular touchpoints work better.
+- **One-off training.** People forget most of a single workshop within a month.
 
 ## What to give people for sensitive data
 
-Training will make clear that donor records and client data don't go into cloud AI. Staff still need to answer questions about that data. Show them the approved way: CRM reports, a spreadsheet, or a local tool. Quietsense is built for that gap: it runs on the staff member's own computer, so donor and survey files can be analyzed with AI help without uploading them.
+Staff will still need to answer questions about donor and client records, so show them how to do it without a cloud tool. That could be CRM reports, a spreadsheet, or a local AI tool like Quietsense, which runs on the staff member's own computer.

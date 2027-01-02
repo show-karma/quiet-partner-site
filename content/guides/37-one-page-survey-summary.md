@@ -1,11 +1,9 @@
 ---
 title: Turning survey results into a one-page summary for funders
-description: How to condense a program or satisfaction survey into a single page a funder or board will actually read, with a layout, examples and the numbers to include.
+description: A one-page layout for survey results, with example wording for each part and the formulas behind the numbers.
 section: Surveys and programs
 ---
-You ran the survey, cleaned the responses, and now you have a spreadsheet with forty columns and a few hundred rows. The funder wants "survey results." The board meets Tuesday. Nobody is going to read a 20-page report, and they shouldn't have to.
-
-A one-page summary forces you to decide what matters. Here's a layout that works and how to fill it in.
+The survey is done, you have a spreadsheet with forty columns, and the board meets Tuesday. They'll read one page. This is what to put on it. The example throughout is a made-up after-school program.
 
 ## The layout
 
@@ -15,7 +13,7 @@ A one-page summary forces you to decide what matters. Here's a layout that works
 4. **What people said** (two or three quotes)
 5. **What we're doing about it** (two or three actions)
 
-That's it. Everything else goes in an appendix for anyone who wants detail.
+Put everything else in an appendix.
 
 ## 1. The headline
 
@@ -23,7 +21,7 @@ Write the one sentence you'd say if a board member stopped you in the hallway. F
 
 > Families rate the after-school program highly, but nearly a third say pickup time is the biggest barrier to attending more often.
 
-A good headline has a finding and, where relevant, the most important problem. Avoid "Overall, results were very positive." That isn't a finding.
+If there's a problem, put it in the headline too. "Overall, results were very positive" doesn't tell them anything.
 
 ## 2. Who responded
 
@@ -47,7 +45,7 @@ Pick three to five numbers that matter most to the reader. For each, the number,
 Rules of thumb:
 
 - **Show the base** ("169 of 186"), at least for key results.
-- **Compare** to last year or a target if you have one. A number alone is hard to judge.
+- **Compare** to last year or a target if you have one.
 - **Break down by group** only when the difference matters for a decision.
 - **Round percentages** to whole numbers. Decimals suggest precision a survey of 186 doesn't have.
 
@@ -59,16 +57,16 @@ Choose two or three short quotes that illustrate the key results, especially the
 
 > "I get off at 5:30. By the time I get there they're closing up and he's the last kid waiting."
 
-Pick quotes that are typical of a theme, not the most dramatic one. If 57 people mentioned pickup times, a reader should be able to trust that the quote represents them.
+Pick typical quotes. If 57 people mentioned pickup times, choose one that sounds like most of the 57.
 
 ## 5. What we're doing about it
 
-This is the section funders care about most, because it shows the survey was worth doing.
+Say what will change because of the survey:
 
 > - Starting in September, Westside pickup extends to 6:15pm, funded by reallocating one volunteer coordinator shift.
 > - We'll repeat the survey in January to check whether attendance and pickup concerns change.
 
-Be concrete and modest. Two real actions beat five vague commitments.
+Two things you'll really do are enough.
 
 ## Calculating the numbers
 
@@ -83,9 +81,9 @@ Most of the work happens in a spreadsheet:
 
 - **Percentages out of the wrong base.** "45% said transportation was a barrier," when it's 45% of the 60 people who answered that question, not of all 186 respondents. Say which.
 - **Too many charts.** On a one-page summary, a small table is often clearer than four charts.
-- **Burying the problem.** Funders trust organizations that report problems honestly.
+- **Burying the problem.** Put it near the top.
 - **Quotes that are too polished.** If every quote reads like marketing copy, readers assume they were edited or cherry-picked.
 
 ## Making it faster next time
 
-Keep this one-pager as a template, with the formulas in a spreadsheet tab. Next time, paste in the new export and most numbers update. Quietsense can also produce these numbers from a survey export on your own computer: percentages by group with the base shown, NPS, and comments shown word for word, so you can find quotes without uploading anyone's responses.
+Keep this one-pager as a template, with the formulas in a spreadsheet tab. Next time, paste in the new export and most numbers update. Quietsense can also work these out from a survey export on your own computer, including percentages by group, NPS, and the comments word for word.

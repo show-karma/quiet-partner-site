@@ -1,11 +1,9 @@
 ---
 title: Questions to ask any AI vendor before you sign
-description: A plain checklist of questions about data, training, security, cost and exit that a small nonprofit should ask before adopting an AI tool, and what good answers sound like.
+description: Nineteen questions to send an AI vendor before you buy, with notes on what a good answer sounds like.
 section: Privacy and compliance
 ---
-New AI products for nonprofits appear every week: grant writing assistants, donor prospecting tools, chatbots for your website, AI features inside your CRM. Most demos look impressive. The questions that matter are about what happens to your data, what it really costs, and what happens if you leave.
-
-Here's a checklist you can send to any vendor, with notes on what a good answer sounds like. A vendor that can't answer these in writing is telling you something.
+Send these to the vendor and ask for answers in writing. The notes say what a good answer sounds like and what to watch for. If a vendor can't tell you in writing where your data goes, don't buy the product.
 
 ## About your data
 
@@ -69,7 +67,7 @@ Good answer: it says so, cites its sources, or refuses, rather than making somet
 
 **13. Can we see how it got an answer?**
 
-For data analysis especially, you want to see the calculation or the source, not just a confident sentence.
+For data analysis especially, you want to see the calculation or the source.
 
 ## About cost
 
@@ -108,6 +106,6 @@ Before any vendor conversation, be clear on:
 - What your privacy policy promises donors and clients
 - Who will own the tool internally after the person who championed it leaves
 
-## Applying the checklist to us
+## Our own answers
 
-Fair is fair. For Quietsense: the AI model runs on your computer, and your files are never uploaded, so questions 1 to 5 have short answers. The app goes online only for license checks and updates, which don't include your data. There's no training on your data because we never receive it. Our [privacy page](/privacy.html) lists exactly what the app sends. You can stop using it at any time, and your files stay where they were.
+For Quietsense, the AI model runs on your computer and your files are never uploaded, so questions 1 to 5 have short answers. The app goes online only for license checks and updates, which don't include your data. There's no training on your data because we never receive it. Our [privacy page](/privacy.html) lists exactly what the app sends. You can stop using it at any time, and your files stay where they were.

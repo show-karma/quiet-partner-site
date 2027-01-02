@@ -1,11 +1,9 @@
 ---
 title: "Case notes and AI: confidentiality, and how to evaluate AI in case management software"
-description: What caseworkers, social workers and program staff should know before using AI tools with case notes, the specific risks, and ways to save time without breaking confidentiality.
+description: Why case notes shouldn't go into ChatGPT or Claude, what caseworkers can use AI for, and what to ask a vendor selling AI case note features.
 section: Privacy and compliance
 ---
-Case notes take time, and caseworkers are stretched thin. It's no surprise that some have started using ChatGPT or Claude to tidy up notes, summarize a client's history before a meeting, or draft a referral letter. It saves real time. It also puts the most sensitive information your organization holds into a system outside your control.
-
-This guide is for caseworkers, social workers, program staff and the managers who supervise them.
+Don't paste case notes into ChatGPT, Claude or any other cloud AI tool unless your organization has approved it with the right agreements in place. Most haven't. Taking the client's name out isn't enough. There are still ways to use AI to save time on casework, and they're listed below. If you're a manager whose software vendor is offering AI features, skip to the questions near the end.
 
 ## Why case notes are different
 
@@ -19,9 +17,9 @@ Case notes typically contain:
 - Financial details
 - Information about third parties who never consented to anything
 
-Clients shared this information to get help, on the understanding it would be kept confidential. Many are in situations where disclosure could cause serious harm.
+Clients told you these things to get help, and they expected you to keep them confidential. For some of them, disclosure could be dangerous.
 
-Several layers of obligation usually apply: professional ethics codes (the NASW Code of Ethics for social workers, for example), state confidentiality laws, HIPAA or 42 CFR Part 2 in some settings, grant and contract terms, and your organization's own consent forms.
+You may be bound by professional ethics codes (the NASW Code of Ethics for social workers, for example), state confidentiality laws, HIPAA or 42 CFR Part 2 in some settings, grant and contract terms, and your organization's own consent forms.
 
 ## What happens when notes go into a cloud AI tool
 
@@ -33,7 +31,7 @@ When you paste a case note into ChatGPT, Claude, Gemini or Copilot:
 - Your organization can't see or delete what's in a staff member's personal account.
 - The client never agreed to any of it.
 
-Removing the client's name doesn't solve the problem. Case notes are full of details that identify people: a rare diagnosis, a specific incident, a small town, the names of children.
+Even without a name, the details can identify someone: a rare diagnosis, a specific incident, a small town, the names of children.
 
 ## Practical rules for caseworkers
 
@@ -41,7 +39,7 @@ Removing the client's name doesn't solve the problem. Case notes are full of det
 2. **Don't use AI transcription or note-taking apps in client sessions** unless your organization has approved them and the client has consented.
 3. **Don't upload documents containing client information** (court papers, medical records, benefits letters) to summarize them.
 4. **Do use AI for the parts of the work that don't involve client details:** drafting a template referral letter with placeholders, looking up how a benefits program works, writing a resource list, improving a general handout.
-5. **If you've already pasted client information,** delete the conversation, turn off training in settings, and tell your supervisor. Reporting it is the right call.
+5. **If you've already pasted client information,** delete the conversation, turn off training in settings, and tell your supervisor.
 
 ## Where AI can safely save time
 
@@ -52,37 +50,42 @@ Removing the client's name doesn't solve the problem. Case notes are full of det
 
 ## For managers
 
-Caseworkers use AI because they're overloaded and it helps. If the only message is "don't," the use goes underground. Give people:
+If all you say is "don't," people will keep using it and stop telling you. Give them:
 
 - **A clear written rule** about client data and AI. Our [AI policy template](/guides/nonprofit-ai-policy.html) includes one.
 - **Approved tools for the safe uses** (an organization account for templates and general questions).
 - **A safe way to work with client data.** Your case management system's reports, a spreadsheet, or an AI tool that runs on the staff member's own computer and doesn't upload data. Quietsense works this way for program records and survey data.
-- **Realistic caseloads.** The pressure that drives risky AI use is a workload problem as much as a policy one.
+- **Realistic caseloads.** People cut corners when they have too many cases.
 
 ## Evaluating AI features in case management software
 
-Most case management vendors now sell AI add-ons: note summaries, drafting from a recording of the session, suggested service plans, risk flags. These can save real time, and they're also where client data travels furthest. Before you turn one on, get written answers to these questions.
+Most case management vendors now sell AI add-ons: note summaries, drafting from a recording of the session, suggested service plans, risk flags. Before you turn one on, get written answers to these questions.
 
 **Where does the data go?**
+
 - Is the AI run by the vendor, or sent to a third-party model provider such as OpenAI, Anthropic, Google or Microsoft? Which one?
 - Does that provider keep the data, and for how long? Is it used to train anything?
 - Is the data processed in the same country as the rest of your records?
 
 **What does it record and keep?**
+
 - If it drafts notes from audio, is the recording deleted after the note is made? When, and can you confirm it?
 - Are prompts and AI outputs stored in the client record, in a separate log, or both? Who can see them?
 
 **What are the legal terms?**
+
 - Will the vendor sign a Business Associate Agreement if you're covered by HIPAA, and does it cover the AI feature specifically? Some vendors exclude AI add-ons.
 - Does it meet 42 CFR Part 2 if you hold substance use treatment records?
 - Can you switch the feature off for specific programs, clients or record types, such as domestic violence or immigration cases?
 
 **Is the output any good?**
+
 - Ask for a trial on de-identified or made-up cases, and have two caseworkers compare the AI draft to what they would have written.
-- Check whether the AI ever adds details that weren't in the session. That's the failure that matters most in a case note.
+- Check whether the AI ever adds details that weren't in the session. In a case note, that's the worst thing it can do.
 - Find out who is responsible for the final note. The answer should always be the caseworker, with an easy way to edit before saving.
 
 **What about clients?**
+
 - Can clients be told plainly, and can they opt out without losing service?
 - Is there a way to see which notes were AI-assisted if a record is ever requested or subpoenaed?
 
@@ -90,4 +93,4 @@ If the vendor can't answer the first group of questions in writing, don't switch
 
 ## Talking to clients
 
-If your organization does adopt AI tools that touch client information, clients should know, in plain language, at intake: what's used, why, what happens to their information, and that they can say no without losing services. Trust is the foundation of casework, and it's much easier to keep than to rebuild.
+If your organization does adopt AI tools that touch client information, clients should know, in plain language, at intake: what's used, why, what happens to their information, and that they can say no without losing services.
