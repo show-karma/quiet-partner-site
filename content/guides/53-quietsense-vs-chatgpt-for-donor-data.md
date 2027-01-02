@@ -11,7 +11,7 @@ The short answer is that they're built for different things. ChatGPT is a genera
 
 | | ChatGPT | Quietsense |
 |---|---|---|
-| Where it runs | OpenAI's servers | Your Windows PC or Mac |
+| Where it runs | OpenAI's servers | Your Windows PC |
 | Where your file goes | Uploaded to OpenAI | Stays on your computer |
 | Best at | Writing, editing, brainstorming, general questions | Counting, listing and comparing from donor, program and survey files |
 | How it answers data questions | Writes and runs code on the uploaded file | Writes a query, runs it on the full file, shows the result and the steps |
