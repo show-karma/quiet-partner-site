@@ -8,7 +8,7 @@ Page: https://quietsense.org/
 
 # Ask your donor and survey data questions. Nothing gets uploaded.
 Ask about your donors, programs and survey results in plain English, and get answers in seconds. Quietsense is a desktop app, and the AI runs on your computer, not on a server.
-Free for a week. Runs on Windows and Mac. Works with the Wi-Fi off.
+Fill in a short form, then download the app. Free for a week, on Windows and Mac.
 If you get stuck installing it, reply to the email and we'll set it up with you on a call.
 A real answer from the app, on an ordinary laptop. The food bank and its donors are made up.
 ## Who it's for
@@ -41,8 +41,8 @@ The privacy log, open in the app. Imports and questions: "Nothing" left this dev
 Free trial
 ## How the free week works
 You can use Quietsense free for a week on your own data. Here's how it works.
-- Get the download link: Enter your name and email below and the link to download Quietsense lands in your inbox.
-- Install it and bring a file: It runs on a Windows PC or a Mac. Open a donor export or survey file you already have and start asking questions.
+- Fill in the form: Enter your name and email below. The download page opens as soon as you submit it.
+- Download and install it: Download the Windows app from that page. On a Mac, ask us there and we'll email it to you. Then open a donor export or survey file you already have and start asking questions.
 - Ask us anything: Stuck, or not sure an answer is right? Reply to the email and you'll hear back from the people who built it. We're happy to get on a call.
 - Tell us what's missing: If it got something wrong or can't do what you need, let us know. What people tell us decides what we build next.
 ## Questions
@@ -55,10 +55,10 @@ A Windows PC or a Mac with 8 GB of memory or more. With 12 GB or more it uses a 
 ### Which files can it read?
 CSV or Excel exports from any CRM, spreadsheet or survey tool, including Little Green Light, Bloomerang, Google Forms and SurveyMonkey. You don't need to reformat them first.
 ### How does the free trial work?
-Enter your name and email on this page and we'll send you a download link. You can use Quietsense free for a week on your own data.
+Fill in the form on this page and the download page opens. You can use Quietsense free for a week on your own data.
 ## Try Quietsense free for a week
-Enter your name and email and we'll send you the download link. We won't add you to a mailing list.
-Works on Windows PCs and Macs.
+The download page opens as soon as you submit the form. It's free for a week, and we won't add you to a mailing list.
+Windows downloads right away. On a Mac, ask on the next page and we'll email it to you.
 
 ---
 Page: https://quietsense.org/what-it-does.html
@@ -86,7 +86,7 @@ Bring in responses from Google Forms, SurveyMonkey, Typeform, Qualtrics, Microso
 ## What comes next
 We want it to help with more than fundraising. Program records, case notes and grant reporting are next on the list. Which one comes first depends on what people ask for.
 ## What you need
-ComputerA Windows PC or a Mac.
+Computer: A Windows PC or a Mac. Windows downloads right away. We send the Mac version by email.
 Memory8 GB or more. With 12 GB or more it uses a larger, more accurate model.
 Disk spaceA one-time download of 2.5 to 5 GB for the AI model, depending on your computer.
 InternetOnly for setup, license checks and updates. Questions work offline.

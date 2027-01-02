@@ -1,6 +1,6 @@
 # Quietsense
 
-> Quietsense is a private AI assistant for nonprofits and others in the social sector. It's a desktop app for Windows and Mac. Staff ask questions about donor, program and survey data in plain English, and the AI model runs on their own computer, so the data is never uploaded. Free one-week trial; sign up on the home page to get a download link by email.
+> Quietsense is a private AI assistant for nonprofits and others in the social sector. It's a desktop app for Windows and Mac. Staff ask questions about donor, program and survey data in plain English, and the AI model runs on their own computer, so the data is never uploaded. Free one-week trial; fill in the form on the home page and the download page opens (Mac version sent by email).
 
 Key facts:
 - Runs fully on the user's computer; works offline after setup. It only goes online for license checks and updates, and those never include the user's data.
