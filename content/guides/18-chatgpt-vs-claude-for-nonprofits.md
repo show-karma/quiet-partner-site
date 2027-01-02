@@ -1,11 +1,11 @@
 ---
 title: "ChatGPT vs Claude for nonprofits: features and nonprofit pricing compared"
-description: A side-by-side comparison of ChatGPT and Claude for small nonprofit teams, covering writing, long documents, data, privacy, nonprofit pricing and which to pick.
+description: ChatGPT and Claude compared for a small nonprofit team, with the nonprofit prices for each and how to pick one.
 section: AI basics
 ---
-If your organization is going to pay for one AI chat tool, ChatGPT and Claude are the two most common choices. Both offer nonprofit pricing, both are capable, and for many tasks either will do. The differences show up in writing style, how they handle long documents, extra features, and which one your staff will actually use.
+They cost about the same for a nonprofit, and neither trains on your data by default on an organization plan. If your team already uses one and likes it, stay with it. If you're starting fresh, try both for a week and ask whoever writes the most which one they'd rather keep.
 
-This comparison is written for small nonprofit teams. Both products change every few months, so treat the details as a snapshot and check current plans before buying.
+Both products change every few months, so check the current plans before you buy.
 
 ## The short version
 
@@ -15,31 +15,23 @@ This comparison is written for small nonprofit teams. Both products change every
 - **Price for nonprofits:** similar. Both list about $8 per user per month for their team plans for verified nonprofits.
 - **Privacy:** similar on organization plans. Neither trains on business data by default.
 
-If your team already uses one and likes it, there's rarely a strong reason to switch.
-
 ## Writing
 
-This is where most nonprofit staff use AI, and where the two differ most noticeably.
-
-Give both the same prompt: "Write a short thank-you email to a volunteer who helped at our fall fundraiser." ChatGPT is more likely to open with "We are so incredibly grateful" and close with an exclamation point. Claude is more likely to write something closer to how a person would. Both improve a lot with better instructions, examples of your own writing, and a request for plain language.
+You'll notice the biggest difference here. Give both the same prompt: "Write a short thank-you email to a volunteer who helped at our fall fundraiser." ChatGPT is more likely to open with "We are so incredibly grateful" and close with an exclamation point. Claude usually starts more plainly. Both improve a lot with better instructions, examples of your own writing, and a request for plain language.
 
 Both offer a way to store background so you don't repeat it: Projects in both products, plus custom instructions in ChatGPT and project instructions in Claude. Upload your best past appeals and a short style note and either will match your voice better.
 
 ## Long documents
 
-Both can read long PDFs and answer questions about them. In practice:
-
 - For "find every requirement in this 80-page RFP," both do well. Ask for page numbers and spot-check them.
 - For comparing several long documents at once, such as three years of annual reports, Claude's larger context handling is often an advantage.
-- Both can misremember details from long documents. Ask for quotes, not paraphrases, when accuracy matters.
+- Both can misremember details from long documents. Ask for quotes when accuracy matters.
 
 ## Working with spreadsheets
 
 Both can analyze an uploaded spreadsheet by writing and running code behind the scenes. Both are good at explaining formulas and writing new ones without seeing your data at all, which is often the safer way to use them.
 
 When they analyze real files, check the key numbers. Neither tool will tell you when it has misread a column or quietly dropped rows with odd date formats.
-
-The bigger issue for nonprofits is privacy, covered next.
 
 ## Privacy
 
@@ -66,7 +58,7 @@ Neither tool runs on your computer. Anything you upload goes to the vendor's ser
 | HIPAA BAA | Not on Business; Enterprise only, via sales | Ask Anthropic's sales team |
 | Extras for nonprofits | | Connectors for Blackbaud, Candid and Benevity; nonprofit training courses |
 
-For a five-person team on annual billing, either one comes to $40 a month, or $480 a year. On price alone it's a tie, so choose on how each one handles your work.
+For a five-person team on annual billing, either one comes to $40 a month, or $480 a year.
 
 Sources: [OpenAI for Nonprofits](https://help.openai.com/en/articles/9359041-openai-for-nonprofits) and [Claude for Nonprofits](https://claude.com/nonprofits). Prices change, so check both pages before deciding.
 
@@ -80,8 +72,8 @@ If you live in Google Docs or Word all day, the assistant built into those tools
 ## How to choose
 
 1. **Try both free for a week** on real, non-sensitive tasks: a newsletter paragraph, an RFP summary, a formula you need.
-2. **Ask the people who write the most** which one they'd rather use. Adoption matters more than small quality differences.
+2. **Ask the people who write the most** which one they'd rather use. If they won't use it, it doesn't matter which one is better.
 3. **Buy organization seats** for the winner, at nonprofit pricing, and move work off personal accounts.
 4. **Write a one-page policy** about what goes in.
 
-And for the files that shouldn't go into either one, such as donor exports, program records and survey responses with personal details, use a tool that keeps them on your computer. That's the job Quietsense does, alongside whichever chat assistant you choose.
+Donor exports, program records and survey responses with personal details shouldn't go into either one. Keep those in a tool that runs on your computer, such as Quietsense.

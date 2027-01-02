@@ -1,19 +1,17 @@
 ---
 title: "\"AI that runs on your own computer,\" explained in plain English"
-description: What it means for an AI model to run locally, why it keeps data private, what kind of computer you need, and how to check whether yours is up to it.
+description: What it means when an app says its AI runs on your computer, how to test the claim, and how to check whether your computer can do it.
 section: AI basics
 ---
-Most people's picture of AI is a website: you type into ChatGPT or Claude, and somewhere far away a huge computer works out an answer. So when a product says its AI "runs on your computer," it's fair to wonder what that means and whether it's really true.
-
-Here's a plain explanation, without jargon.
+When a product says its AI "runs on your computer," it means the model is a file on your hard drive, and your own processor does the work. ChatGPT and Claude don't work that way. They run in a data center, and your files have to go there. You can test the claim by turning off your Wi-Fi and asking the app a question.
 
 ## What an AI model actually is
 
-An AI model like the ones behind ChatGPT is, at heart, a very large file of numbers. Those numbers were produced by training on huge amounts of text, and they encode patterns in language. When you ask a question, software uses that file to work out, word by word, a likely response.
+An AI model is a very large file of numbers. Those numbers were produced by training on huge amounts of text, and they encode patterns in language. When you ask a question, software uses that file to work out, word by word, a likely response.
 
 The biggest models are hundreds of gigabytes or more and need racks of specialized chips. That's why ChatGPT, Claude and Gemini run in data centers.
 
-But models come in many sizes. Smaller ones, a few gigabytes, can run on an ordinary laptop. Companies like Google, Microsoft, Meta and Mistral release smaller models that anyone can download. They're not as broadly knowledgeable as the giant ones, but they're surprisingly capable at focused tasks.
+Smaller models, a few gigabytes in size, can run on an ordinary laptop. Companies like Google, Microsoft, Meta and Mistral release smaller models that anyone can download. They know less than the giant ones, but they do narrow tasks well.
 
 ## What "running locally" means
 
@@ -24,25 +22,21 @@ When an AI app runs locally:
 3. Your files are read from your own disk.
 4. The answer is produced on your machine.
 
-At no point does your question or your file need to travel over the internet. You can test this yourself: turn off your Wi-Fi and ask a question. If it still works, the AI is running locally.
+If it still answers with the Wi-Fi off, the AI is running locally.
 
-## Why that matters for privacy
+## What it means for privacy
 
-With a cloud AI tool, privacy depends on trust: what the provider does with your data, how long it keeps it, who else can access it, what its settings and contracts say. Those can be fine, but they're promises.
+With a cloud tool, you rely on the provider's settings and contract to control who sees your data and how long it's kept. With local AI the data isn't sent, so the provider has nothing to store, train on or lose in a breach.
 
-With local AI, the data isn't sent. There's nothing for the provider to store, train on or lose in a breach. For a nonprofit holding donor gift histories, client case notes or survey responses with personal details, that removes the hardest question.
-
-One caveat: the app around the model may still use the internet for other things, such as checking for updates, verifying a license, or sending crash reports. A trustworthy local app tells you exactly what it sends and lets you confirm that your data isn't part of it.
+The app around the model may still go online to check for updates, verify a license or send crash reports. Ask the maker what it sends. You should be able to confirm that your data isn't part of it.
 
 ## What you give up
-
-Smaller models are less capable than the largest cloud models in some ways:
 
 - **General knowledge** is thinner. Don't ask a small local model about obscure history.
 - **Long, polished writing** is weaker. A grant narrative from scratch is better done with a big cloud model (using non-sensitive inputs).
 - **Speed** depends on your computer. An answer might take a few seconds on a recent laptop, longer on an older one.
 
-What they do well is the kind of work where your files are the point: counting and comparing records, sorting comments into themes, finding duplicates, pulling facts out of a document. Well-designed local tools calculate answers from your data directly rather than relying on what the model "remembers," which helps accuracy a lot.
+They're better suited to counting and comparing records, sorting comments into themes, finding duplicates and pulling facts out of a document. For anything with numbers, look for a tool that calculates the answer from your data, because a model that reads rows and estimates will get it wrong.
 
 ## Can your office computer run it?
 
@@ -67,7 +61,7 @@ A few notes:
 - **Chromebooks and tablets** generally can't run local models in a useful way.
 - **Very old machines with 4 GB of memory** will struggle. If that's what you have, local AI may not be practical yet.
 
-If your organization is replacing computers anyway, 16 GB of memory is a good target. It costs little extra and makes local AI comfortable.
+If your organization is replacing computers anyway, 16 GB of memory is a good target.
 
 ## How Quietsense uses this
 

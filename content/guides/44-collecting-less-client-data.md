@@ -1,21 +1,19 @@
 ---
 title: "Client and beneficiary data: collect less, protect it better"
-description: How to review intake forms and program records so a small nonprofit collects only the client information it needs, and handles the rest safely.
+description: How to go through your intake form field by field, cut what nobody uses, and limit who sees the rest.
 section: Surveys and programs
 ---
-Intake forms tend to grow. A funder asks for one more field. A staff member adds a question they found useful once. A template from another organization brings in a dozen extras. Years later, the form asks for Social Security numbers nobody uses, immigration status nobody needs, and a free-text "anything else?" box that collects details people would rather not have shared.
-
-Every field you collect is information you have to store, protect, and justify. Collecting less is the cheapest privacy measure there is.
+Intake forms grow over the years. A funder asks for one more field, or someone adds a question that was useful once. You can end up collecting Social Security numbers that nobody uses, and you still have to protect them. Taking a field off the form costs nothing.
 
 ## Review your intake form, field by field
 
-Print the form and, for each field, answer three questions:
+Print the form and, for each field, ask:
 
 1. **Who uses this, and for what?** Service delivery, eligibility, a funder report, or nobody?
 2. **Do we need it at the individual level,** or would a total do? (A funder may need "number of participants over 65," which you could get from an age band instead of a full date of birth.)
 3. **What happens if it leaks?** Embarrassment, discrimination, legal risk, physical danger?
 
-A worked review from a family services nonprofit:
+A made-up family services nonprofit might end up with this:
 
 | Field | Used for | Needed? | Decision |
 |---|---|---|---|
@@ -28,11 +26,11 @@ A worked review from a family services nonprofit:
 | Health conditions (checkboxes) | Program planning, occasionally | Rarely | Make optional, explain why it's asked |
 | "Anything else we should know?" | Sometimes useful | Partly | Keep, but train staff on what to record |
 
-Three fields removed, one changed to a less sensitive version, one made optional. The form is shorter, faster to complete, and much less risky.
+Three fields removed, one changed to a less sensitive version, one made optional.
 
 ## Common fields to question
 
-- **Social Security numbers.** Rarely needed unless required by a specific government program. A favorite target for identity theft.
+- **Social Security numbers.** Rarely needed unless required by a specific government program. Identity thieves want them.
 - **Full date of birth** when age or age band is enough.
 - **Immigration or citizenship status,** unless legally required for a specific benefit. Collecting it can deter people from seeking help.
 - **Exact income** when an income range would do.
@@ -41,7 +39,7 @@ Three fields removed, one changed to a less sensitive version, one made optional
 
 ## Free-text fields and case notes
 
-Free text is where the most sensitive information ends up, often without anyone deciding it should. Agree as a team on what belongs in notes:
+The most sensitive details often end up in free text, because nobody decided what belongs there. Agree as a team on what belongs in notes:
 
 - **Record facts needed for service:** what was provided, next steps, referrals.
 - **Avoid speculation and judgment:** "seemed intoxicated," "probably undocumented."
@@ -57,11 +55,9 @@ At intake, tell people in plain language:
 - Who will see the information
 - How long you'll keep it
 
-People answer more honestly when they understand why, and they're more likely to trust you with what matters.
+People answer more openly when they know why you're asking.
 
 ## Access
-
-Even within your organization, not everyone needs to see everything:
 
 - Development staff rarely need program participant records.
 - Volunteers may need names and schedules, not income or health information.
@@ -79,8 +75,8 @@ Most funder reports need totals, not records. When you share data outside the or
 
 ## Where AI fits
 
-Client data is the category to be most careful with around AI tools. Don't paste intake records or case notes into ChatGPT, Claude or Gemini, on personal or organization plans, unless your policies, contracts and client consent clearly allow it. For counting and analysis, do the work on your own computer: a spreadsheet, or a tool like Quietsense that runs the AI locally and doesn't upload files. Then give cloud tools only the totals you'd be comfortable publishing.
+Don't paste intake records or case notes into ChatGPT, Claude or Gemini, on personal or organization plans, unless your policies, contracts and client consent clearly allow it. For counting and analysis, do the work on your own computer: a spreadsheet, or a tool like Quietsense that runs the AI locally and doesn't upload files. Then give cloud tools only the totals you'd be comfortable publishing.
 
 ## Make it a yearly habit
 
-Review the intake form and access list once a year, alongside your [data retention schedule](/guides/nonprofit-data-retention.html). Fields creep back in. Access lists grow. An hour a year keeps both under control.
+Review the intake form and access list once a year, alongside your [data retention schedule](/guides/nonprofit-data-retention.html). It takes about an hour.

@@ -1,11 +1,9 @@
 ---
 title: HIPAA, AI and social service nonprofits
-description: Whether HIPAA applies to your nonprofit, what that means for using ChatGPT, Claude and other AI tools with client information, and safer ways to work.
+description: How to tell whether HIPAA covers your nonprofit, and what you can and can't put into ChatGPT, Claude and other AI tools either way.
 section: Privacy and compliance
 ---
-Many social service nonprofits hold health-related information: a food bank that records dietary restrictions, a shelter that notes mental health needs, a youth program that keeps medication lists, a reentry program that tracks substance use treatment. Staff reasonably wonder whether HIPAA applies, and whether that rules out AI tools.
-
-The answer has two parts. First, HIPAA applies to fewer nonprofits than people think. Second, even where it doesn't apply, the information is sensitive, and other rules and promises usually do.
+HIPAA covers fewer nonprofits than people think. A food bank that records dietary restrictions usually isn't covered, and a clinic that bills Medicaid is. If you are covered, you can't put client health information into an AI tool without a signed agreement from the vendor. If you aren't, state law, your grant contracts or your own intake forms may still rule it out.
 
 This is a general overview, not legal advice. If you provide health care or bill insurance, talk to a healthcare attorney or compliance professional.
 
@@ -27,7 +25,7 @@ So, roughly:
 | Homeless shelter noting health conditions, not billing insurance | Usually no |
 | Youth program with medication forms | Usually no |
 
-"Usually no" isn't "anything goes." Read on.
+If you're a "usually no," other rules may still apply. They're covered further down.
 
 ## If HIPAA applies
 
@@ -37,7 +35,7 @@ Protected health information (PHI) can be shared with a vendor only under a **bu
 - **Some business, enterprise and developer offerings** from OpenAI, Anthropic, Google and Microsoft can be covered by a BAA, usually with specific configuration requirements and often only on enterprise contracts. Which products and features are eligible changes over time, so get the current list in writing from the vendor.
 - **The minimum necessary standard** still applies. Even with a BAA, only share the PHI needed for the task.
 
-In practice, most small covered entities don't have an enterprise AI contract with a BAA. Until they do, the rule is simple: no PHI in cloud AI.
+In practice, most small covered entities don't have an enterprise AI contract with a BAA. Until you have one, keep PHI out of cloud AI.
 
 ## If HIPAA doesn't apply
 
@@ -49,7 +47,7 @@ Health-related information about your clients is still sensitive, and other obli
 - **Your own privacy promises** to clients, on intake forms and consent documents.
 - **Professional ethics** for social workers, counselors and case managers.
 
-And the practical risk is the same: once client information is uploaded to an AI service, you can't fully control where it goes.
+And once client information is uploaded to an AI service, you can't fully control where it goes.
 
 ## Common situations
 
@@ -71,5 +69,3 @@ Have them delete the conversation, turn off training in settings, and tell you w
 2. **Use cloud AI only with de-identified or summary data,** and on organization accounts.
 3. **Write a short policy** that names client and health information explicitly as off-limits for cloud AI. Our [AI policy template](/guides/nonprofit-ai-policy.html) has a section for this.
 4. **For analysis of client data, use local tools.** A spreadsheet works. An AI model that runs on your own computer also keeps the data in-house. Quietsense runs on Windows and Mac and reads exports from your own disk; nothing is uploaded. If you're a covered entity, your own HIPAA security obligations still apply to the computer it runs on, as they do to any device holding PHI.
-
-Use AI for the work it's good at (writing, summarizing public information, working with totals), and keep client information where clients were told it would be.

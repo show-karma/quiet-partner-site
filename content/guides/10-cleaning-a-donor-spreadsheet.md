@@ -1,11 +1,9 @@
 ---
 title: "Cleaning a donor spreadsheet: the common mistakes and how to fix them"
-description: The problems that show up in almost every donor export, how to spot each one, and the Excel and Google Sheets fixes that work.
+description: Ten problems that turn up in donor exports, with the Excel and Google Sheets formulas to find and fix each one.
 section: Data cleanup
 ---
-A donor spreadsheet that has been typed into by many people over many years collects the same handful of problems. They're dull, but they cause real trouble: duplicate mailings, wrong salutations, ZIP codes that bounce, and reports that don't add up.
-
-Here are the most common ones, how to find each one, and how to fix it. Always work on a copy of the export, and keep the original untouched.
+These ten problems turn up in most donor exports, and they cause duplicate mailings, returned letters and totals that don't add up. Work on a copy and keep the original untouched.
 
 ## 1. Extra spaces
 
@@ -25,7 +23,7 @@ Here are the most common ones, how to find each one, and how to fix it. Always w
 - "van der Berg" becomes "Van Der Berg" (which the family may not use)
 - "O'Brien" usually survives; "DeShawn" becomes "Deshawn"
 
-Filter for names starting with Mc, Mac, De, Van and La after converting, and fix those by hand. It's a few minutes of work and it matters to the person.
+Filter for names starting with Mc, Mac, De, Van and La after converting, and fix those by hand. People notice when their name is wrong.
 
 ## 3. ZIP codes that lost their leading zero
 
@@ -57,7 +55,7 @@ Filter for names starting with Mc, Mac, De, Van and La after converting, and fix
 
 **How to find it:** `=ISNUMBER(C2)` is FALSE for dates stored as text.
 
-**How to fix it:** `=DATEVALUE(C2)` converts many text dates. For ambiguous day/month formats, check where the data came from. A CSV from a UK payment processor will be day first. Don't guess on ambiguous dates; it silently moves gifts between months and sometimes years.
+**How to fix it:** `=DATEVALUE(C2)` converts many text dates. For ambiguous day/month formats, check where the data came from. A CSV from a UK payment processor will be day first. Don't guess. A wrong guess moves the gift to a different month, and nothing will warn you.
 
 ## 7. Amounts stored as text
 
@@ -75,13 +73,13 @@ Filter for names starting with Mc, Mac, De, Van and La after converting, and fix
 
 ## 9. Duplicate records
 
-The biggest problem gets its own guide. In short: clean emails and names first (steps 1 to 4 above), then look for matching emails, then matching name plus ZIP code. Review each pair before merging, and be careful with couples who share an address.
+This has [its own guide](/guides/find-duplicate-donors.html). In short, clean emails and names first (steps 1 to 4 above), then look for matching emails, then matching name plus ZIP code. Review each pair before merging, and be careful with couples who share an address.
 
 ## 10. Address inconsistencies
 
 "Street," "St," "St." and "Str" for the same thing. Apartment numbers in a separate column for some records and appended for others. These matter mostly for duplicate matching and for postal discounts. For large mailings, your mail house will run addresses through the USPS standardization and change-of-address (NCOA) process, which fixes far more than you can by hand. Ask them for the updated file back.
 
-## A sensible order
+## What order to do it in
 
 1. Spaces and filler values (they interfere with everything else)
 2. ZIP codes, dates and amounts (so sorting and totals work)
@@ -91,4 +89,4 @@ The biggest problem gets its own guide. In short: clean emails and names first (
 
 Write down what you changed. If you clean an export rather than the CRM itself, you'll need to make the same changes in the CRM, or the mess will be back in the next export.
 
-Quietsense does these checks automatically on your own computer: it finds the capitals, typos, lost zeros, filler values and likely duplicates, shows you every proposed change, and applies only the ones you approve. Every change can be undone, and you can save the list of changes to make in your CRM too.
+Quietsense runs most of these checks for you on your own computer: capitals, typos, lost zeros, filler values and likely duplicates. It applies only the changes you approve, and you can save the list of changes so you can make them in your CRM too.

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Average gift vs median gift: which to report · Quietsense</title>
-<meta name="description" content="Why the average gift can mislead, when the median tells you more, how to calculate both in a spreadsheet, and how to present them to a board.">
+<meta name="description" content="One large gift can make your average meaningless. When to use the median, and how to calculate and present both.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,11 +19,11 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Quietsense">
 <meta property="og:title" content="Average gift vs median gift: which to report · Quietsense">
-<meta property="og:description" content="Why the average gift can mislead, when the median tells you more, how to calculate both in a spreadsheet, and how to present them to a board.">
+<meta property="og:description" content="One large gift can make your average meaningless. When to use the median, and how to calculate and present both.">
 <meta property="og:url" content="https://quietsense.org/guides/average-vs-median-gift.html">
 <meta property="og:image" content="https://quietsense.org/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Average gift vs median gift: which to report", "description": "Why the average gift can mislead, when the median tells you more, how to calculate both in a spreadsheet, and how to present them to a board.", "url": "https://quietsense.org/guides/average-vs-median-gift.html", "mainEntityOfPage": "https://quietsense.org/guides/average-vs-median-gift.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Average gift vs median gift: which to report", "item": "https://quietsense.org/guides/average-vs-median-gift.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Average gift vs median gift: which to report", "description": "One large gift can make your average meaningless. When to use the median, and how to calculate and present both.", "url": "https://quietsense.org/guides/average-vs-median-gift.html", "mainEntityOfPage": "https://quietsense.org/guides/average-vs-median-gift.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Average gift vs median gift: which to report", "item": "https://quietsense.org/guides/average-vs-median-gift.html"}]}]}</script>
 </head>
 <body>
 
@@ -48,9 +48,9 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
   <div class="wrap">
     <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Donor analysis</p>
     <h1>Average gift vs median gift: which to report</h1>
-    <p class="dek">Why the average gift can mislead, when the median tells you more, how to calculate both in a spreadsheet, and how to present them to a board.</p>
+    <p class="dek">One large gift can make your average meaningless. When to use the median, and how to calculate and present both.</p>
     <div class="prose">
-<p>"Average gift" is one of the most reported fundraising numbers, and one of the most misleading. A single large gift can pull the average up so far that it describes nobody. The median, the gift right in the middle when all gifts are sorted, usually tells you more about a typical donor. Reporting both, with a sentence on the difference, is often the clearest choice.</p>
+<p>Report both, with a sentence explaining the difference. One large gift can pull the average up until it describes nobody on your list. The median is the gift in the middle when you sort them all, so it's closer to what a typical donor gives.</p>
 <h2>A quick example</h2>
 <p>Ten gifts to a small nonprofit's spring appeal:</p>
 <p>$25, $25, $35, $50, $50, $50, $75, $100, $150, $5,000</p>
@@ -90,7 +90,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 </tr>
 </tbody>
 </table>
-<p>When the average is far above the median, a small number of large gifts dominates. That's important to know, both because it means risk (losing one donor hurts) and because those donors need different attention.</p>
+<p>When the average is far above the median, a small number of large gifts dominates. Losing one of them would hurt, so make sure someone is looking after them.</p>
 <h2>Calculating them in a spreadsheet</h2>
 <p>From a gift export with amounts in column C:</p>
 <ul>
@@ -107,8 +107,8 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <li><strong>Average per donor:</strong> total ÷ number of donors. Each donor counts once, using their total for the period.</li>
 </ul>
 <p>The per-donor figure is usually more useful for annual reporting. The per-gift figure is useful for a specific appeal. For monthly donors especially, the two can differ a lot.</p>
-<h2>A worked example</h2>
-<p>A literacy nonprofit's year, per donor (each donor's total for the year):</p>
+<h2>An example</h2>
+<p>Three years at an imaginary literacy nonprofit, using each donor's total for the year:</p>
 <table>
 <thead>
 <tr>
@@ -135,25 +135,24 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 </tr>
 </tbody>
 </table>
-<p>The average rose 37% over two years, which looks great in a board report. The median actually dipped. Growth came from a handful of larger donors, while the typical donor gave a little less. Both facts matter: the larger donors deserve thanks and attention, and the dip at the middle deserves a question about whether ask amounts or appeals changed.</p>
+<p>The average rose 37% over two years, which looks great in a board report. The median actually dipped. Growth came from a handful of larger donors, while the typical donor gave a little less. Ask whether your ask amounts or appeals changed.</p>
 <h2>Other useful measures</h2>
 <ul>
 <li><strong>Gift ranges.</strong> A small table of how many donors gave $1 to $99, $100 to $249, $250 to $999, and $1,000+ shows the shape of your file better than any single number.</li>
 <li><strong>Percentiles.</strong> The 75th and 90th percentile gifts (<code>=PERCENTILE.INC(C2:C5000,0.9)</code>) help set ask strings and define mid-level donors.</li>
-<li><strong>Concentration.</strong> The share of total giving from your top 10 donors, or top 10% of donors. If 10 donors give half your revenue, that's a key fact for the board.</li>
+<li><strong>Concentration.</strong> The share of total giving from your top 10 donors, or top 10% of donors. If 10 donors give half your revenue, the board should know.</li>
 </ul>
 <h2>Presenting to a board</h2>
 <p>Keep it to one small table and one sentence:</p>
 <blockquote>
 <p>Our median donor gave $70 this year, about the same as last year. The average was $291, because 18 donors gave $2,500 or more and together accounted for 41% of individual giving.</p>
 </blockquote>
-<p>That sentence gives the board three things: what a typical donor gives, that it's stable, and that giving is concentrated, which is both an opportunity and a risk.</p>
 <h2>Before you calculate</h2>
 <p>Remove things that distort both measures: test gifts, $0 records, refunded gifts, and anything you don't count as a gift (event tickets, in-kind, grants). And merge duplicate donor records first, or "per donor" figures will be wrong.</p>
-<p>Quietsense can answer questions like "average gift by year for the last three years" or "how many donors gave $1,000 or more in 2026?" from your gift export, on your own computer, without uploading anything.</p>
+<p>Quietsense can answer questions like "average gift by year for the last three years" or "how many donors gave $1,000 or more in 2026?" from your gift export, on your own computer.</p>
     </div>
     <aside class="guide-cta">
-      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <p><b>Quietsense</b> is a desktop app that answers questions about your donor, program and survey files. It runs on your own computer, so nothing is uploaded. It's free for a week.</p>
       <a class="btn sm" href="/#join">Try it free</a>
     </aside>
     <nav class="related" aria-label="Related guides">
@@ -180,7 +179,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
         <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
       </div>
     </div>
-    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+    <div class="fine"><span>© 2027 Karma</span><span>Your data stays on your computer.</span></div>
   </div>
 </footer>
 <script>

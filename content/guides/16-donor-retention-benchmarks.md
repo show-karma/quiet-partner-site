@@ -1,11 +1,9 @@
 ---
 title: Donor retention benchmarks for small nonprofits, and how to read them
-description: The sector-wide retention figures most often quoted, why some reports show 26% and others 45%, and how to compare your own numbers fairly.
+description: Where the usual donor retention figures come from, why some reports say 26% and others 45%, and which one to compare yourself with.
 section: Donor analysis
 ---
-"What's a good donor retention rate?" is one of the most searched fundraising questions, and the answers online seem to contradict each other. One article says the sector average is around 45%. A recent report says 26%. Both can be correct, because they're measuring different things.
-
-This guide explains where the common benchmarks come from, how to read them, and how to compare your organization fairly.
+For a full year, US nonprofits keep about 43% of their donors, and about 20% of first-time donors. You may also have seen a figure of 26%. That one comes from the same source, but it only counts the first half of the year.
 
 ## Where the numbers come from
 
@@ -30,9 +28,7 @@ These are the numbers [Bloomerang](https://bloomerang.com/blog/donor-retention) 
 
 FEP's quarterly reports also show **year-to-date** figures. A Q2 report covers January to June. Retention year-to-date means "donors who gave last year and have also given in the first half of this year." Since many donors give in November and December, the year-to-date figure in mid-year is much lower. The Q2 2026 figures cited by Bloomerang were 26.4% overall, 11.3% for new donors and 37.5% for repeat donors.
 
-The most recent report, covering through Q3 2026 and [released in December](https://www.pr.com/press-release/987556), showed year-to-date retention down half a percentage point from a year earlier. That was the first decline after three years of small gains, and it showed up in every gift-size band. Over the same period dollars rose 6.0% while the number of donors fell 1.4%. That's the pattern of the last few years in one line: fewer people giving, the ones who stay giving more.
-
-Those are not worse organizations. They're the same organizations, measured halfway through the year. When you compare yourself to a benchmark, check whether it's full-year or year-to-date, and compare like with like.
+The most recent report, covering through Q3 2026 and [released in December](https://www.pr.com/press-release/987556), showed year-to-date retention down half a percentage point from a year earlier. That was the first decline after three years of small gains, and it showed up in every gift-size band. Over the same period dollars rose 6.0% while the number of donors fell 1.4%. When you compare yourself to a benchmark, check whether it's full-year or year-to-date, and compare like with like.
 
 ## Retention by how often someone has given
 
@@ -45,7 +41,7 @@ FEP data shows one pattern very clearly: the more times someone has given, the m
 | Three to six gifts | 61.8% |
 | Seven or more | 90.0% |
 
-The practical lesson: the jump from one gift to two is the most valuable thing a small fundraising program can work on. A donor who gives twice is more than twice as likely to stay.
+Donors with two gifts were more than twice as likely to come back as donors with one. If you only have time to work on one thing, work on [getting the second gift](/guides/getting-a-second-gift.html).
 
 ## Comparing your own numbers fairly
 
@@ -54,20 +50,20 @@ Before putting your number next to a benchmark, check four things:
 1. **Same period.** Full calendar or fiscal year against full-year benchmarks. If you're mid-year, compare against your own number at the same date last year instead.
 2. **Same definition.** Donors who gave last year and also this year, divided by donors who gave last year. Not divided by this year's donors.
 3. **Duplicates merged.** Unmerged duplicates make retention look lower, sometimes by several points.
-4. **Similar mix.** An organization that ran a huge emergency appeal last year and gained thousands of first-time donors will see retention drop this year, because first-time donors retain at around 20%. That's not failure, it's arithmetic.
+4. **Similar mix.** An organization that ran a huge emergency appeal last year and gained thousands of first-time donors will see retention drop this year, because first-time donors retain at around 20%.
 
-## Why your own trend matters more
+## Look at your own trend too
 
 Benchmarks are averages across very different organizations: hospitals, universities, food banks, arts groups, small faith-based charities. A small nonprofit with a loyal base of 600 donors might sit at 60% retention, while one that relies on event participants might be at 30%. Both could be doing well for their model.
 
-More useful questions:
+So also ask:
 
 - Is your retention going up or down over three to five years?
 - How does your first-time donor retention compare to your repeat donor retention?
 - Which appeals or channels bring in first-time donors who give again?
 - What's your dollar retention, the share of last year's revenue that came back from the same donors?
 
-A worked example: a small environmental nonprofit compares its own figures to FEP full-year benchmarks.
+Here's an invented environmental nonprofit next to the full-year benchmarks:
 
 | | Ours (2025) | Typical full-year benchmark |
 |---|---|---|
@@ -75,8 +71,8 @@ A worked example: a small environmental nonprofit compares its own figures to FE
 | First-time donors | 14% | About 20% |
 | Repeat donors | 66% | About 60% |
 
-Overall, they look above average. But the split shows the real issue: first-time donors are leaving faster than typical. The repeat donors are carrying the number. That's a specific, fixable problem (the first 90 days after a first gift), and the overall figure would have hidden it.
+Overall they're above average, but only because their repeat donors are so loyal. They lose first-time donors faster than most, so they should look at what happens in the first 90 days after a first gift.
 
 ## Calculating your own
 
-Our guide to [calculating donor retention rate](/guides/donor-retention-rate.html) walks through it in a spreadsheet, including the first-time and repeat split. Or, if you have your gift export handy, Quietsense can answer "what was retention last year, split by first-time and repeat donors?" directly, on your own computer, with nothing uploaded.
+Our guide to [calculating donor retention rate](/guides/donor-retention-rate.html) walks through it in a spreadsheet, including the first-time and repeat split. You can also open your gift export in Quietsense, on your own computer, and ask "what was retention last year, split by first-time and repeat donors?"

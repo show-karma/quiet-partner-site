@@ -231,7 +231,7 @@ def build():
 {render_md(g['body'])}
     </div>
     <aside class="guide-cta">
-      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <p><b>Quietsense</b> is a desktop app that answers questions about your donor, program and survey files. It runs on your own computer, so nothing is uploaded. It's free for a week.</p>
       <a class="btn sm" href="/#join">Try it free</a>
     </aside>
     <nav class="related" aria-label="Related guides">
@@ -261,14 +261,14 @@ def build():
 
 def write_index(guides):
     url = SITE + "/guides/"
-    desc = "Plain, practical guides for small nonprofits on AI, donor data, list cleanup, surveys and privacy."
+    desc = "Guides for small nonprofits on donor data, list cleanup, surveys, AI and privacy."
     page = head("Guides for nonprofit staff · Quietsense", desc, url, "website")
     page += """
 <main>
 <section class="page-head">
   <div class="wrap">
     <h1>Guides</h1>
-    <p>Practical help with donor data, surveys, AI and privacy, written for small nonprofits without a data team. Most of it works with a spreadsheet and nothing else.</p>
+    <p>How to work with donor data, surveys and AI when you don't have a data person. For most of these you only need a spreadsheet.</p>
   </div>
 </section>
 """

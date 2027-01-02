@@ -1,11 +1,9 @@
 ---
 title: Data hygiene checklist before a mailing
-description: A step-by-step checklist for cleaning a donor list before a printed appeal or email campaign, so you don't mail the deceased, double up, or ignore opt-outs.
+description: What to check in a donor list before a printed or email appeal goes out, so nobody gets two letters and nobody who has died gets one.
 section: Data cleanup
 ---
-The week before a mailing is when data problems become expensive. Every duplicate is a second letter and second postage stamp. Every bad address is a returned envelope. And a few mistakes cost more than money: an appeal sent to someone who died last spring, or to a donor who asked never to be mailed again.
-
-This checklist takes a few hours for a list of a few thousand. Do it on a copy of the export, then make the same fixes in your CRM.
+Every duplicate on the list costs you a letter and a stamp. Worse, you might send an appeal to someone who died last spring, or to a donor who asked never to be mailed again. This checklist takes a few hours for a list of a few thousand. Do it on a copy of the export, then make the same fixes in your CRM.
 
 ## The checklist
 
@@ -77,9 +75,9 @@ Most of the list applies. Add:
 - **Consent.** If you have supporters in the EU or UK, check that you have a lawful basis to email them.
 - **Typos in addresses.** gmial.com, yaho.com, hotmal.com. Fixing them before sending improves deliverability.
 
-## A worked example
+## An example
 
-A food bank prepares its 6,200-name year-end mailing:
+An imaginary food bank prepares its 6,200-name year-end mailing:
 
 | Step | Removed or fixed |
 |---|---|
@@ -91,6 +89,6 @@ A food bank prepares its 6,200-name year-end mailing:
 | Ask strings capped at $1,000 | 19 fixed |
 | **Final mailing** | **5,270 letters** |
 
-At about $1.10 per letter for printing and postage, the duplicate merge alone saved over $300, and the do-not-mail and deceased checks avoided a few very unpleasant phone calls.
+At about $1.10 per letter for printing and postage, the duplicate merge alone saved over $300.
 
-Quietsense can run most of the cleanup checks on your own computer: blank and filler values, names in capitals, ZIP codes missing a zero, email typos and likely duplicates. It shows every proposed change and applies only the ones you approve, and every change can be undone.
+Quietsense can run most of the cleanup checks on your own computer: blank and filler values, names in capitals, ZIP codes missing a zero, email typos and likely duplicates. You approve each change, and you can undo any of them.

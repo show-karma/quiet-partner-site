@@ -1,17 +1,15 @@
 ---
 title: "Year-end giving review: what to look at in January"
-description: A short list of analyses to run on your donor data after the year-end rush, what each tells you, and how to turn the findings into next year's plan.
+description: Eight things to look up in your gift data in January, and a one-page way to report them to the board.
 section: Donor analysis
 ---
-December is a blur. Gifts pour in, receipts go out, and nobody has time to look at the bigger picture. January is the moment to step back while the year is fresh, before the spring appeal planning starts.
-
-Here are the analyses worth an afternoon, roughly in order of usefulness. You can do all of them with a gift export and a spreadsheet.
+Set aside an afternoon in January, before you start planning the spring appeal. You can do everything here with a gift export and a spreadsheet, and the most useful parts come first.
 
 Wait until gifts dated December 31 have been entered, which often means mid-January for checks in the mail.
 
 ## 1. Totals, compared fairly
 
-Start with the headline: total raised, number of donors, number of gifts, average gift. Compare with last year.
+Compare total raised, donors, gifts and average gift with last year. With made-up numbers:
 
 | | 2025 | 2026 | Change |
 |---|---|---|---|
@@ -20,7 +18,7 @@ Start with the headline: total raised, number of donors, number of gifts, averag
 | Gifts | 2,960 | 2,870 | −3.0% |
 | Average gift | $139 | $153 | +10% |
 
-This pattern (more money from fewer donors) matches what the sector has seen for several years. It's worth knowing whether it's true for you, because it means you're more dependent on fewer people.
+More money from fewer donors has been the pattern across the sector for several years. If it's true for you, you depend more on each of them.
 
 Strip out unusual one-time gifts (a bequest, a single $50,000 grant recorded as a donation) and look at the numbers again. One big gift can hide a decline everywhere else.
 
@@ -47,13 +45,13 @@ Our guide to [calculating donor retention](/guides/donor-retention-rate.html) co
 
 Pull the LYBUNT list: donors who gave last year and not this year. Sort by last year's giving. Look at the top 20 names. For each, do you know why? Did they move, die, shift their giving elsewhere, or simply not get asked personally?
 
-This is usually the most uncomfortable and most useful part of the review.
+This part is uncomfortable. Do it anyway.
 
 ## 5. Who you gained
 
 New donors this year. Where did they come from (which appeal, event, channel)? What did they give? How many have already given a second time?
 
-New donors from December are the most urgent group in January. A welcome and a thank-you in the first weeks has a big effect on whether they give again.
+Write to December's new donors first. They need a welcome and a thank-you in the first few weeks.
 
 ## 6. Who moved up and who moved down
 
@@ -63,7 +61,7 @@ Compare each retained donor's total this year with last year:
 - **Same** (within 25%)
 - **Downgraded** (gave 25% or more less)
 
-Sum the dollars in each group. Downgrades among your top 50 donors deserve a conversation; upgrades deserve a thank-you that notices.
+Sum the dollars in each group. Call anyone in your top 50 who gave less. Thank the ones who gave more, and say that you noticed.
 
 ## 7. Recurring donors
 
@@ -71,18 +69,16 @@ How many active monthly donors do you have now compared with a year ago? How man
 
 ## 8. Mid-level and major donors
 
-Count donors at each giving level ($1 to $99, $100 to $499, $500 to $999, $1,000+). The middle band is where many small organizations have their best growth opportunity, and it's often the group getting the least attention.
+Count donors at each giving level ($1 to $99, $100 to $499, $500 to $999, $1,000+). Look hard at the middle bands. Those donors often get nothing but the form letter.
 
-## Turning it into a plan
+## Write it up
 
-After the review, write a one-page summary with three to five findings and one action each:
+Put three to five findings on one page, with one action for each, and share it with the board:
 
 - "Lost 14 of our top 50 donors from 2025 → ED calls each one by end of February."
 - "62% of new donors came from the Giving Tuesday email but only 9% gave again → welcome series for Giving Tuesday donors."
 - "Recurring donors down from 140 to 118; 15 were card failures → card update outreach this month, then quarterly."
 
-That page is the most valuable thing you'll write in January. Share it with the board.
-
 ## Doing it faster
 
-Each of these is a pivot table or two once your data is clean. If you'd rather ask the questions in plain English, Quietsense can answer them from your export on your own computer: "How did December 2026 compare with December 2025 by appeal?", "Which of our top 50 donors from 2025 haven't given this year?", "How many first-time donors from 2025 gave again in 2026?"
+Each of these is a pivot table or two once your data is clean. You can also put the questions to Quietsense, which reads the export on your own computer: "How did December 2026 compare with December 2025 by appeal?"

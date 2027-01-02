@@ -1,20 +1,18 @@
 ---
 title: "Staff are already using ChatGPT: what to do about shadow AI"
-description: Why staff use personal AI accounts for work, what the real risks are for a nonprofit, and a calm, practical way to bring it into the open.
+description: Staff using personal AI accounts for work is normal now. What the risks are, and how to get it onto approved tools without blaming anyone.
 section: AI basics
 ---
-"Shadow AI" is the term IT people use for staff using AI tools the organization hasn't approved, usually on personal accounts. At most nonprofits it's not a hypothetical. The development associate uses ChatGPT on their phone for thank-you letters. The program manager pasted survey comments into Claude to find themes. A volunteer used a free AI tool to clean up the mailing list.
-
-None of them think they're doing anything wrong, and mostly they're trying to get more done with less time. But some of what's being pasted in shouldn't be, and leadership has no idea what's happening.
+IT people call it "shadow AI" when staff use AI tools the organization hasn't approved, usually on personal accounts. You may have some already: a development associate writing thank-you letters in ChatGPT on their phone, or a program manager who pasted survey comments into Claude. They're trying to get through their work. But some of what gets pasted in shouldn't be, and if nobody has asked, you won't know.
 
 ## Why it happens
 
-- **The tools are useful.** They save real time on writing and analysis.
+- **The tools are useful.** They save time on writing and analysis.
 - **Nobody said not to,** and nobody said how.
 - **There's no approved alternative.** If the organization doesn't provide an account, people use their own.
 - **It feels private.** Typing into a chat window on your own phone doesn't feel like sharing data with a company, even though it is.
 
-## What the real risks are
+## The risks
 
 ### Personal accounts
 
@@ -22,21 +20,15 @@ Work done in a staff member's personal ChatGPT, Claude or Gemini account belongs
 
 ### Sensitive data
 
-The real exposure is in what gets pasted. Donor lists with names and gift histories. Client case notes. Survey comments with health or immigration details. Staff performance issues. Once uploaded, it's outside your control, and it may conflict with what your privacy policy promised.
+The bigger risk is what gets pasted: donor lists with names and gift histories, client case notes, survey comments with health or immigration details. Once that's uploaded it's outside your control, and it may break a promise in your privacy policy.
 
 ### Accuracy
 
 AI-generated text sent to donors or funders without careful checking can contain invented facts, wrong figures or a tone that doesn't fit your organization.
 
-### What it isn't
-
-It's usually not a dramatic security breach. The likelier harm is slower: data your donors trusted you with ends up somewhere they didn't expect, and you can't honestly answer if someone asks where.
-
 ## What doesn't work
 
-**Banning AI.** People keep using it, on their phones, and stop telling you. You lose visibility and gain nothing.
-
-**Ignoring it.** The use spreads, habits form, and the sensitive data question never gets addressed.
+**Banning AI.** People keep using it, on their phones, and stop telling you.
 
 **A long, legalistic policy.** If it takes 20 minutes to read, it won't be read.
 
@@ -45,8 +37,6 @@ It's usually not a dramatic security breach. The likelier harm is slower: data y
 ### 1. Ask, without blame
 
 Send a short, friendly note or bring it up at a staff meeting: "Lots of us are using AI tools. That's fine. We want to set things up properly so everyone's protected. What are you using, and for what?" An anonymous form gets more honest answers.
-
-You'll learn which tools matter and which uses are risky. You'll probably also learn about good ideas worth sharing.
 
 ### 2. Provide an approved tool
 
@@ -58,7 +48,7 @@ Cover the basics: which tools are approved, what can and can't go in, checking o
 
 ### 4. Give people a safe way to handle sensitive data
 
-The policy will say donor records and client data don't go into cloud AI. Staff still need to answer questions about that data. Point them to the right place: CRM reports, a spreadsheet, a colleague who can help, or a tool that runs on the computer and doesn't upload anything. If there's no good alternative, people will quietly go back to pasting it into ChatGPT.
+The policy will say donor records and client data don't go into cloud AI. Staff still need to answer questions about that data. Point them to the right place: CRM reports, a spreadsheet, a colleague who can help, or a tool that runs on the computer and doesn't upload anything. Quietsense is one of those. If you don't give them anything, they'll go back to ChatGPT.
 
 ### 5. Clean up what's already out there
 
@@ -68,16 +58,10 @@ Ask staff to:
 - Delete past conversations that contained donor, client or staff information
 - Move ongoing work to the organization account
 
-Don't make it punitive. The goal is to reduce exposure from here on.
-
 ### 6. Make it easy to report a mistake
 
 Someone will paste the wrong file eventually. If they're afraid of getting in trouble, you won't hear about it. Say clearly that reporting it quickly is the right thing to do.
 
 ### 7. Revisit in six months
 
-The tools change fast, and so will how your staff use them. A short check-in twice a year keeps the policy current.
-
-## A note for executive directors
-
-The people using AI in the shadows are often your most resourceful staff. They found a way to get more done. Bringing it into the open, with good tools and clear rules, usually gets you more of the benefit and much less of the risk.
+The tools change fast, and so will how your staff use them. Check in twice a year.

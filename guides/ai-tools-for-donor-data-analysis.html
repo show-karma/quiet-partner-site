@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI tools for analyzing donor data: what works for a small nonprofit · Quietsense</title>
-<meta name="description" content="The four realistic ways a small nonprofit can use AI on donor data, from your CRM&#x27;s own tools to ChatGPT to software that runs on your computer, with what each gets right and wrong.">
+<meta name="description" content="Four ways to use AI on donor data: your CRM, your spreadsheet, ChatGPT, or an app on your own computer. What each does well and badly.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,11 +19,11 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Quietsense">
 <meta property="og:title" content="AI tools for analyzing donor data: what works for a small nonprofit · Quietsense">
-<meta property="og:description" content="The four realistic ways a small nonprofit can use AI on donor data, from your CRM&#x27;s own tools to ChatGPT to software that runs on your computer, with what each gets right and wrong.">
+<meta property="og:description" content="Four ways to use AI on donor data: your CRM, your spreadsheet, ChatGPT, or an app on your own computer. What each does well and badly.">
 <meta property="og:url" content="https://quietsense.org/guides/ai-tools-for-donor-data-analysis.html">
 <meta property="og:image" content="https://quietsense.org/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "AI tools for analyzing donor data: what works for a small nonprofit", "description": "The four realistic ways a small nonprofit can use AI on donor data, from your CRM's own tools to ChatGPT to software that runs on your computer, with what each gets right and wrong.", "url": "https://quietsense.org/guides/ai-tools-for-donor-data-analysis.html", "mainEntityOfPage": "https://quietsense.org/guides/ai-tools-for-donor-data-analysis.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "AI tools for analyzing donor data: what works for a small nonprofit", "item": "https://quietsense.org/guides/ai-tools-for-donor-data-analysis.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "AI tools for analyzing donor data: what works for a small nonprofit", "description": "Four ways to use AI on donor data: your CRM, your spreadsheet, ChatGPT, or an app on your own computer. What each does well and badly.", "url": "https://quietsense.org/guides/ai-tools-for-donor-data-analysis.html", "mainEntityOfPage": "https://quietsense.org/guides/ai-tools-for-donor-data-analysis.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "AI tools for analyzing donor data: what works for a small nonprofit", "item": "https://quietsense.org/guides/ai-tools-for-donor-data-analysis.html"}]}]}</script>
 </head>
 <body>
 
@@ -48,38 +48,44 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
   <div class="wrap">
     <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Donor analysis</p>
     <h1>AI tools for analyzing donor data: what works for a small nonprofit</h1>
-    <p class="dek">The four realistic ways a small nonprofit can use AI on donor data, from your CRM&#x27;s own tools to ChatGPT to software that runs on your computer, with what each gets right and wrong.</p>
+    <p class="dek">Four ways to use AI on donor data: your CRM, your spreadsheet, ChatGPT, or an app on your own computer. What each does well and badly.</p>
     <div class="prose">
-<p>Most small development teams have the same list of questions and not enough time to answer them. How many donors did we keep from last year? Who lapsed? Which of our $100 donors gave more than once? Is the spring appeal up or down?</p>
-<p>The answers are all sitting in the donor database. Getting them out usually means an export, an afternoon in Excel, and a nagging worry that a formula is off somewhere. AI tools promise to shorten that afternoon. Some do. Here's an honest look at the four routes open to a small nonprofit, and how to pick.</p>
+<p>Start with the reports in your donor database, because you already pay for them. When they can't answer a question, you can use the AI in Excel or Google Sheets, upload a file to ChatGPT or Claude, or use an app that runs on your own computer. Which one depends mostly on whether the file has names in it.</p>
 <h2>1. Your donor database's own tools</h2>
-<p>Start here, because it costs nothing extra and the data is already inside.</p>
 <p>Most donor CRMs have standard reports for retention, lapsed donors, giving by fund and campaign results. Many have added AI features in the last two years: suggested asks, likely-to-lapse scores, written summaries of a donor's history. Check your plan; some of these sit in higher tiers.</p>
-<p><strong>Good at:</strong> the standard reports, kept up to date with no exporting.
-<strong>Weak at:</strong> questions the report builder didn't anticipate. "Donors who gave to the gala in 2024 but only online in 2025" is often three reports and a spreadsheet.
-<strong>Privacy:</strong> no new exposure. The data is already with that vendor.</p>
+<ul>
+<li><strong>Good at:</strong> the standard reports, kept up to date with no exporting.</li>
+<li><strong>Weak at:</strong> questions the report builder didn't anticipate. "Donors who gave to the gala in 2024 but only online in 2025" is often three reports and a spreadsheet.</li>
+<li><strong>Privacy:</strong> no new exposure. The data is already with that vendor.</li>
+</ul>
 <h2>2. AI inside your spreadsheet</h2>
 <p>If you export to Excel or Google Sheets anyway, the AI built into them can help. Copilot in Excel and Gemini in Google Sheets can write formulas, build pivot tables and explain what a column of numbers shows. For many nonprofits on Google Workspace, Gemini is already included at no extra cost. Copilot in Excel needs a paid Copilot license on most work accounts.</p>
-<p><strong>Good at:</strong> writing the formula you couldn't remember. Building a pivot table from a plain-English description.
-<strong>Weak at:</strong> messy exports. If the same donor appears as "Bob Smith" and "Robert Smith," or dates come in three formats, the answer will be wrong in ways that are hard to spot. Our guide to <a href="/guides/cleaning-a-donor-spreadsheet.html">cleaning a donor spreadsheet</a> covers the fixes.
-<strong>Privacy:</strong> the file goes to Microsoft's or Google's AI service under your organization's agreement with them. For most organizations already using Microsoft 365 or Workspace, that's the same place the file was stored anyway.</p>
+<ul>
+<li><strong>Good at:</strong> writing the formula you couldn't remember. Building a pivot table from a plain-English description.</li>
+<li><strong>Weak at:</strong> messy exports. If the same donor appears as "Bob Smith" and "Robert Smith," or dates come in three formats, the answer will be wrong in ways that are hard to spot. Our guide to <a href="/guides/cleaning-a-donor-spreadsheet.html">cleaning a donor spreadsheet</a> covers the fixes.</li>
+<li><strong>Privacy:</strong> the file goes to Microsoft's or Google's AI service under your organization's agreement with them. For most organizations already using Microsoft 365 or Workspace, that's the same place the file was stored anyway.</li>
+</ul>
 <h2>3. ChatGPT or Claude with an uploaded file</h2>
-<p>Upload a CSV, ask a question, get an answer and often a chart. ChatGPT writes and runs code on the file to answer data questions, so the arithmetic is genuinely calculated, not guessed. Claude can do the same with its analysis tool. For a de-identified file, this is fast and quite good.</p>
-<p><strong>Good at:</strong> quick exploration. "What's the median gift by year?" "Plot first-time donors by month."
-<strong>Weak at:</strong> checking its own assumptions. It will pick a definition of "retained donor" without asking, and if your export has refunds or soft credits mixed in, it may count them without telling you. Always ask it to show the steps, and spot-check one number by hand.
-<strong>Privacy:</strong> this is the real issue. The file is uploaded to OpenAI or Anthropic. On a free or personal plan, conversations may be used for training unless you turn that off. On an organization plan, they aren't, but the data still sits on someone else's servers, which may conflict with what your privacy policy told donors. Our guides on <a href="/guides/donor-data-in-chatgpt.html">donor data in ChatGPT</a> and <a href="/guides/donor-data-in-claude.html">donor data in Claude</a> go through the details.</p>
-<p>A workable compromise: strip names, emails, addresses and notes before uploading, and keep only a donor ID, dates and amounts. You can do most retention and trend analysis on that. You'll need to match IDs back to names yourself afterward.</p>
+<p>Upload a CSV, ask a question, get an answer and often a chart. ChatGPT writes and runs code on the file to answer data questions, so the arithmetic is calculated. Claude can do the same with its analysis tool. Both are fast, and they work well on a de-identified file.</p>
+<ul>
+<li><strong>Good at:</strong> quick exploration. "What's the median gift by year?" "Plot first-time donors by month."</li>
+<li><strong>Weak at:</strong> checking its own assumptions. It will pick a definition of "retained donor" without asking, and if your export has refunds or soft credits mixed in, it may count them without telling you. Always ask it to show the steps, and spot-check one number by hand.</li>
+<li><strong>Privacy:</strong> the file is uploaded to OpenAI or Anthropic. On a free or personal plan, conversations may be used for training unless you turn that off. On an organization plan, they aren't, but the data still sits on someone else's servers, which may conflict with what your privacy policy told donors. Our guides on <a href="/guides/donor-data-in-chatgpt.html">donor data in ChatGPT</a> and <a href="/guides/donor-data-in-claude.html">donor data in Claude</a> go through the details.</li>
+</ul>
+<p>You can strip names, emails, addresses and notes before uploading, and keep only a donor ID, dates and amounts. You can do most retention and trend analysis on that. You'll need to match IDs back to names yourself afterward.</p>
 <h2>4. AI that runs on your own computer</h2>
-<p>The fourth option keeps the whole file on your machine. The AI model is downloaded once and runs locally, so names and gift histories never travel anywhere.</p>
+<p>You download the AI model once and it runs on your machine, so the file stays there, names included.</p>
 <p>General local apps such as LM Studio and GPT4All are free, but they're built for chatting, not for tables. Ask one about a 3,000-row export and it will read part of the file and guess. Our comparison of <a href="/guides/private-ai-tools-for-nonprofits.html">private AI tools for nonprofits</a> covers those apps in more detail.</p>
-<p>Quietsense, which we make, is built for this job. It imports messy exports, cleans them with your approval, and answers questions by running a query on the full data instead of reading it, then shows the result and how it got there. It covers the usual fundraising questions (retention, <a href="/guides/lybunt-and-sybunt.html">LYBUNT and SYBUNT</a>, upgrades and downgrades, campaign totals) and survey analysis too.</p>
-<p><strong>Good at:</strong> sensitive data, repeat questions, and messy exports from any CRM.
-<strong>Weak at:</strong> open-ended writing. A small local model won't draft an appeal letter as well as ChatGPT. It also needs a reasonably recent computer with at least 8 GB of memory.
-<strong>Privacy:</strong> the data stays on your computer.</p>
+<p>Quietsense, which we make, imports messy exports, cleans them with your approval, and answers questions by running a query on the full data. It shows you the result and how it got there. It covers the usual fundraising questions (retention, <a href="/guides/lybunt-and-sybunt.html">LYBUNT and SYBUNT</a>, upgrades and downgrades, campaign totals) and survey analysis too.</p>
+<ul>
+<li><strong>Good at:</strong> sensitive data, repeat questions, and messy exports from any CRM.</li>
+<li><strong>Weak at:</strong> open-ended writing. A small local model won't draft an appeal letter as well as ChatGPT. It also needs a reasonably recent computer with at least 8 GB of memory.</li>
+<li><strong>Privacy:</strong> the data stays on your computer.</li>
+</ul>
 <p>For a direct comparison with uploading to ChatGPT, see <a href="/guides/quietsense-vs-chatgpt-for-donor-data.html">Quietsense vs ChatGPT for donor data</a>.</p>
-<h2>A worked example</h2>
+<h2>An example</h2>
 <p>Say you want your donor retention rate for 2025: of the people who gave in 2024, what share gave again in 2025?</p>
-<p>Your export has 1,840 donors who gave in 2024. Of those, 772 gave again in 2025. The retention rate is 772 divided by 1,840, which is 42.0%.</p>
+<p>Imagine your export has 1,840 donors who gave in 2024. Of those, 772 gave again in 2025. The retention rate is 772 divided by 1,840, which is 42.0%.</p>
 <p>Each route gets there differently:</p>
 <ul>
 <li><strong>CRM report:</strong> one click, if the report exists and you trust how it treats soft credits.</li>
@@ -95,10 +101,10 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <li><strong>The file has names, gift histories or notes, and your privacy policy promised discretion?</strong> Keep it local.</li>
 <li><strong>No time to clean exports?</strong> Pick something that handles messy data for you, or budget an hour for cleanup before any AI tool sees it.</li>
 </ul>
-<p>Whatever you choose, keep one habit: check one number by hand before you share any result. AI tools are fast. The board meeting is where a wrong number gets expensive.</p>
+<p>Whichever you use, check one number by hand before you share the result with your board.</p>
     </div>
     <aside class="guide-cta">
-      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <p><b>Quietsense</b> is a desktop app that answers questions about your donor, program and survey files. It runs on your own computer, so nothing is uploaded. It's free for a week.</p>
       <a class="btn sm" href="/#join">Try it free</a>
     </aside>
     <nav class="related" aria-label="Related guides">
@@ -125,7 +131,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
         <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
       </div>
     </div>
-    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+    <div class="fine"><span>© 2027 Karma</span><span>Your data stays on your computer.</span></div>
   </div>
 </footer>
 <script>

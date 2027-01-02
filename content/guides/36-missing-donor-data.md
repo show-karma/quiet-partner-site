@@ -1,17 +1,17 @@
 ---
 title: "Missing donor phone numbers, emails and addresses: how to find and fill them"
-description: A quick way to list donors with missing or broken phone numbers and emails, which gaps are worth fixing, where to find the missing details, and how to report honestly when data is incomplete.
+description: How to list the donors with missing or broken phone numbers and emails, where to find the details, and which gaps you can leave alone.
 section: Data cleanup
 ---
-Every donor database has holes. Donors without an email address. Gifts without a campaign code. Records with a city but no street. Event attendees with a name and nothing else. Some gaps matter a lot and some barely at all. The trick is knowing which is which, and not spending a week filling in fields nobody uses.
+You don't need to fill every blank in your donor database. Fix email and street addresses for active donors, get phone numbers for the people you plan to call, and leave most of the rest. If you need phone numbers this week, skip to that section.
 
 ## Step 1: Measure the gaps
 
-Before fixing anything, find out how big each gap is. In a spreadsheet export with one row per donor, count blanks in each column:
+In a spreadsheet export with one row per donor, count blanks in each column:
 
 `=COUNTBLANK(D2:D5000)`
 
-Also count filler values that are effectively blank: "N/A," "none," "unknown," "x," "-". These hide in plain sight and inflate your "complete" numbers:
+Also count filler values that are effectively blank: "N/A," "none," "unknown," "x," "-". They make your data look more complete than it is:
 
 `=COUNTIF(D2:D5000,"N/A")+COUNTIF(D2:D5000,"none")+COUNTIF(D2:D5000,"unknown")`
 
@@ -28,11 +28,11 @@ Put it in a table, as a share of active donors (those who gave in the last three
 
 ## If you need phone numbers this week
 
-A common version of this problem is narrow and urgent: you're planning thank-you calls or a phone push before year end, and half the call list has no number. You don't need to fix the whole database for that. You need one list.
+Say you're planning thank-you calls before year end and half the call list has no number. Work on that list and ignore the rest of the database.
 
 **1. Start with the people you'd actually call.** Filter your export to donors who gave in the last two years and whose largest gift is above your call threshold, say $250. For most small organizations that's a few hundred rows, not thousands.
 
-**2. Flag the blanks and the junk.** A phone column hides more problems than blanks: "N/A," "0000000000," a number with seven digits and no area code, or an email address typed into the wrong field. Add a helper column that counts the digits and flags anything that isn't a usable US number:
+**2. Flag the blanks and the junk.** Blanks aren't the only problem in a phone column. You'll also find "N/A," "0000000000," a number with seven digits and no area code, or an email address typed into the wrong field. Add a helper column that counts the digits and flags anything that isn't a usable US number:
 
 `=IF(E2="","fix",LET(d,TEXTJOIN("",TRUE,IFERROR(MID(E2,SEQUENCE(LEN(E2)),1)*1,"")),IF(OR(LEN(d)=10,AND(LEN(d)=11,LEFT(d,1)="1")),"ok","fix")))`
 
@@ -46,7 +46,7 @@ Here E is the phone column. It marks blanks, strips everything except digits, th
 - Scanned checks or reply cards, since many personal checks have a phone number printed on them
 - Your board and staff, for the top 25 names
 
-Match on email first, because it's the most reliable key, then on name plus ZIP code. Review each match before you paste it in. Two Mary Johnsons in the same ZIP are more common than you'd think.
+Match on email first, because it's the most reliable key, then on name plus ZIP code. Review each match before you paste it in. There may be two Mary Johnsons in the same ZIP.
 
 **4. Write back what you found.** Update the CRM as well as the call sheet, or you'll be doing this again next December.
 
@@ -56,7 +56,7 @@ If you're done in an hour and still have 40 donors with no number, that's normal
 
 Ask what each field is used for:
 
-- **Email:** high value. Email is how most small organizations thank, update and ask cheaply. A 38% gap is a real cost.
+- **Email:** high value. Email is how most small organizations thank, update and ask cheaply. Fix a 38% gap.
 - **Street address:** high value for anyone who mails appeals or receipts.
 - **Phone:** useful for major and lapsed donors, less so for everyone else. A 71% gap is normal and mostly fine.
 - **Appeal code:** high value for analysis. Without it, you can't tell which appeals work.
@@ -110,6 +110,6 @@ Missing appeal codes and dates on gifts need more care than contact fields, beca
 
 ## Reporting with incomplete data
 
-Gaps don't stop you from reporting, but they should be visible. "Average gift by appeal" with 24% of gifts uncoded should include an "Unknown" row, not quietly leave those gifts out. "We have email addresses for 62% of active donors" is a useful fact for the board, not an embarrassment.
+Gaps don't stop you from reporting, but they should be visible. "Average gift by appeal" with 24% of gifts uncoded should include an "Unknown" row, not quietly leave those gifts out. "We have email addresses for 62% of active donors" is a useful thing to tell the board.
 
-Quietsense flags blank and filler values (like "N/A" or "none") during data cleanup, so you can see the real gaps, and if a question can't be answered from the data you have, it says so instead of guessing. It runs on your own computer, so the donor file isn't uploaded anywhere.
+Quietsense flags blank and filler values like "N/A" during data cleanup, on your own computer. If your data can't answer a question, it tells you so.

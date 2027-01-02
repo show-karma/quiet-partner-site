@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Combining donor exports from your CRM, payment processor and spreadsheets · Quietsense</title>
-<meta name="description" content="How to bring gifts from several systems into one clean file for analysis, match donors across them, and avoid double counting.">
+<meta name="description" content="How to put gifts from several systems into one file without counting any of them twice.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,11 +19,11 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Quietsense">
 <meta property="og:title" content="Combining donor exports from your CRM, payment processor and spreadsheets · Quietsense">
-<meta property="og:description" content="How to bring gifts from several systems into one clean file for analysis, match donors across them, and avoid double counting.">
+<meta property="og:description" content="How to put gifts from several systems into one file without counting any of them twice.">
 <meta property="og:url" content="https://quietsense.org/guides/combine-donor-exports.html">
 <meta property="og:image" content="https://quietsense.org/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Combining donor exports from your CRM, payment processor and spreadsheets", "description": "How to bring gifts from several systems into one clean file for analysis, match donors across them, and avoid double counting.", "url": "https://quietsense.org/guides/combine-donor-exports.html", "mainEntityOfPage": "https://quietsense.org/guides/combine-donor-exports.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Combining donor exports from your CRM, payment processor and spreadsheets", "item": "https://quietsense.org/guides/combine-donor-exports.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Combining donor exports from your CRM, payment processor and spreadsheets", "description": "How to put gifts from several systems into one file without counting any of them twice.", "url": "https://quietsense.org/guides/combine-donor-exports.html", "mainEntityOfPage": "https://quietsense.org/guides/combine-donor-exports.html", "author": {"@type": "Organization", "name": "Quietsense", "url": "https://quietsense.org/"}, "publisher": {"@type": "Organization", "name": "Karma", "url": "https://compass.karmahq.org"}, "image": "https://quietsense.org/img/og.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guides", "item": "https://quietsense.org/guides/"}, {"@type": "ListItem", "position": 2, "name": "Combining donor exports from your CRM, payment processor and spreadsheets", "item": "https://quietsense.org/guides/combine-donor-exports.html"}]}]}</script>
 </head>
 <body>
 
@@ -48,10 +48,9 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
   <div class="wrap">
     <p class="crumb"><a href="/guides/">Guides</a> <span aria-hidden="true">/</span> Data cleanup</p>
     <h1>Combining donor exports from your CRM, payment processor and spreadsheets</h1>
-    <p class="dek">How to bring gifts from several systems into one clean file for analysis, match donors across them, and avoid double counting.</p>
+    <p class="dek">How to put gifts from several systems into one file without counting any of them twice.</p>
     <div class="prose">
-<p>Small nonprofits rarely have all their giving in one place. Checks are in the CRM. Online gifts are in Stripe, PayPal or a giving platform. Event revenue is in a ticketing tool. Grants are in the accounting system. A board member keeps a spreadsheet of major donor pledges. To answer simple questions like "how much did our top 50 donors give last year?" you need all of it in one file.</p>
-<p>Here's how to combine them without double counting or losing anyone.</p>
+<p>The checks are in the CRM, the online gifts are in Stripe or PayPal, and a board member keeps a spreadsheet of major donor pledges. To find out how much your top 50 donors gave last year, you need all of it in one file, with each gift counted once.</p>
 <h2>Step 1: List every source and what's in it</h2>
 <p>Before exporting anything, write down each system and what it holds:</p>
 <table>
@@ -90,7 +89,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 </tr>
 </tbody>
 </table>
-<p>The last column is the most important. Any source that partly syncs to the CRM is a double counting risk.</p>
+<p>Mark any source that partly syncs to the CRM. Those are where gifts get counted twice.</p>
 <h2>Step 2: Export with the same columns</h2>
 <p>From each source, export gifts for the same period with at least:</p>
 <ul>
@@ -114,9 +113,9 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <p>If your giving platform syncs to the CRM, the same gift may appear in both exports. Match on transaction ID if the CRM stores it. If not, match on date, amount and email:</p>
 <p><code>=COUNTIFS(Date:Date,B2,Amount:Amount,C2,Email:Email,E2)</code></p>
 <p>Any row where this is 2 or more is a likely duplicate. Check a handful by hand, then keep the CRM version (it's usually better linked to the donor record) and delete the other.</p>
-<p>Be careful with genuine repeats: a donor who gives $25 twice on the same day through two different campaigns. Rare, but it happens. A matching transaction ID is the only certain test.</p>
+<p>Be careful with genuine repeats: a donor who gives $25 twice on the same day through two different campaigns. Only a matching transaction ID can tell you for certain.</p>
 <h2>Step 4: Give every donor one ID</h2>
-<p>This is the harder part. The same person may be "Bob Smith, bob@gmail.com" in PayPal and "Robert J. Smith, 45 Elm St" in the CRM.</p>
+<p>The same person may be "Bob Smith, bob@gmail.com" in PayPal and "Robert J. Smith, 45 Elm St" in the CRM.</p>
 <ol>
 <li>Start with the CRM donor IDs. Every row that came from the CRM already has one.</li>
 <li>For other sources, look up the CRM ID by email: <code>=XLOOKUP(LOWER(TRIM(E2)), LOWER(TRIM(CRM!E:E)), CRM!A:A, "")</code>.</li>
@@ -125,7 +124,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 </ol>
 <p>Our guide to <a href="/guides/find-duplicate-donors.html">finding duplicate donors</a> covers the matching rules in more detail.</p>
 <h2>Step 5: Decide what counts</h2>
-<p>Not everything that came in is a "gift" for fundraising analysis. Decide, write down, and apply consistently:</p>
+<p>Decide which money counts as a gift, and write it down:</p>
 <ul>
 <li><strong>Event tickets:</strong> usually excluded, or only the portion above fair market value</li>
 <li><strong>Sponsorships:</strong> often counted separately from individual giving</li>
@@ -137,8 +136,8 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 <p>Add a <strong>Type</strong> column so you can filter rather than delete.</p>
 <h2>Step 6: Check against the books</h2>
 <p>Before trusting the combined file, compare its total for the year against your accounting system's contribution revenue. They won't match exactly (timing, pledges, in-kind), but you should be able to explain the difference. If the combined file is much higher, you probably still have duplicates. If it's much lower, you've missed a source.</p>
-<h2>A worked example</h2>
-<p>A small museum combines four sources for calendar 2026:</p>
+<h2>An example</h2>
+<p>An imaginary museum combines four sources for calendar 2026:</p>
 <table>
 <thead>
 <tr>
@@ -190,18 +189,17 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
 </tr>
 </tbody>
 </table>
-<p>The accountant's contribution revenue for the year is $334,200. The $4,710 difference turns out to be a December stock gift recorded in the books but not yet in the CRM. Close enough to trust, and now they know to add the stock gift.</p>
-<p>Without removing duplicates, the museum would have overstated giving by more than a quarter.</p>
+<p>The accountant's contribution revenue for the year is $334,200. The $4,710 difference turns out to be a December stock gift recorded in the books but not yet in the CRM. If they hadn't removed the duplicates, they would have overstated giving by more than a quarter.</p>
 <h2>Make it easier next year</h2>
 <ul>
 <li>Turn on sync between your giving platform and CRM, if it's available, and make sure transaction IDs come across.</li>
 <li>Retire old donation buttons (that PayPal button on a page nobody remembers).</li>
 <li>Enter major gifts in the CRM, not a side spreadsheet.</li>
 </ul>
-<p>Quietsense imports exports in whatever layout they come in (title rows, mixed date formats, odd amount columns) and answers questions about them on your own computer, so you can check totals without sending the files anywhere.</p>
+<p>Quietsense can import exports with title rows, mixed date formats and odd amount columns, so you can check totals on your own computer.</p>
     </div>
     <aside class="guide-cta">
-      <p><b>Quietsense</b> answers questions like these about your own donor, program and survey files. It runs on your computer, so the data is never uploaded. You can try it for a week.</p>
+      <p><b>Quietsense</b> is a desktop app that answers questions about your donor, program and survey files. It runs on your own computer, so nothing is uploaded. It's free for a week.</p>
       <a class="btn sm" href="/#join">Try it free</a>
     </aside>
     <nav class="related" aria-label="Related guides">
@@ -228,7 +226,7 @@ posthog.init("phc_uSyeWKLy8K7gX3nG5U8xaKh6VneBPkLwyTiBP7AgxM6k",{api_host:"https
         <ul><li><a href="/about.html">About</a></li><li><a href="https://compass.karmahq.org" rel="noopener">Karma</a></li></ul>
       </div>
     </div>
-    <div class="fine"><span>© 2026 Karma</span><span>Your data stays on your computer.</span></div>
+    <div class="fine"><span>© 2027 Karma</span><span>Your data stays on your computer.</span></div>
   </div>
 </footer>
 <script>

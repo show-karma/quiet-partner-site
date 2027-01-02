@@ -1,9 +1,9 @@
 ---
 title: Free and discounted AI tools for nonprofits
-description: The nonprofit offers from OpenAI, Anthropic, Google and Microsoft, what each actually includes, how to qualify, and how to choose without overspending.
+description: What OpenAI, Anthropic, Google and Microsoft charge nonprofits for their AI tools, and how to get verified.
 section: AI basics
 ---
-The big AI companies all have nonprofit programs now, and the discounts are significant. The details change often, and the marketing pages don't make it easy to compare. Here's what each offers, as of when this guide was written, with links to the official pages so you can check current terms.
+If your office runs on Google Workspace for Nonprofits, you already have Gemini at no extra cost. ChatGPT and Claude both come to about $8 per user per month for a verified nonprofit. Prices change often, so check the official pages linked below before you buy.
 
 ## Quick comparison
 
@@ -30,15 +30,15 @@ Eligible: registered 501(c)(3)s and international equivalents, plus some schools
 
 If your organization uses Google Workspace, [Google for Nonprofits](https://support.google.com/nonprofits/answer/15873832) includes the Gemini app in the no-cost Workspace for Nonprofits edition, along with AI features in Gmail, Docs and other apps. Paid Workspace editions with more AI features are discounted for nonprofits, by up to 75% according to Google.
 
-For an organization already on Google Workspace, this is the cheapest way to give every staff member an AI assistant on an organization account.
+If you already use Workspace, you won't find a cheaper way to give everyone an AI assistant on an organization account.
 
 ## Microsoft: Copilot
 
-Microsoft's situation is more complicated. Copilot Chat, a web-grounded AI chat, is available to people signed in with a Microsoft 365 work account. The fuller Microsoft 365 Copilot, which works inside Word, Excel, Outlook and Teams with your organization's files, is a paid add-on. Microsoft has offered limited-time discounts on it for nonprofits, but at the time of writing it hasn't extended its standard nonprofit pricing to all Copilot products. Check the [Microsoft Nonprofit](https://www.microsoft.com/en-us/nonprofits) site and talk to your Microsoft partner for current terms.
+Microsoft's offer is harder to follow. Copilot Chat, a web-grounded AI chat, is available to people signed in with a Microsoft 365 work account. The fuller Microsoft 365 Copilot, which works inside Word, Excel, Outlook and Teams with your organization's files, is a paid add-on. Microsoft has offered limited-time discounts on it for nonprofits, but at the time of writing it hasn't extended its standard nonprofit pricing to all Copilot products. Check the [Microsoft Nonprofit](https://www.microsoft.com/en-us/nonprofits) site and talk to your Microsoft partner for current terms.
 
 ## Free tiers
 
-Every major AI chat tool has a free tier that's fine for trying things out. Two cautions:
+Every major AI chat tool has a free tier, which is fine for trying things out. But:
 
 - Free tiers are personal accounts. The organization doesn't control them, and they may use conversations for training unless the setting is turned off.
 - Don't put donor, client or staff information into a free personal account.
@@ -57,6 +57,6 @@ Every major AI chat tool has a free tier that's fine for trying things out. Two 
 - **Fiscally sponsored projects** often don't qualify on their own. Check with the provider and your sponsor.
 - If you're rejected, the verification partner usually explains why. Most rejections are a name or document mismatch.
 
-## What none of these change
+## Check your privacy policy first
 
-A discounted organization account fixes the training question and gives you admin control. It doesn't change what your privacy policy promised donors, what your grant agreements say about client data, or the risk of uploading identifiable records to someone else's servers. For donor exports, program records and survey responses with personal details, a tool that runs on your own computer, like Quietsense, avoids the upload entirely. Many organizations use a discounted cloud assistant for writing and a local tool for sensitive data. See [private AI tools for nonprofits](/guides/private-ai-tools-for-nonprofits.html) for the local options.
+A discounted account is still someone else's server. Your privacy policy and grant agreements may rule out uploading donor or client records, whatever you pay. For those files, use a tool that runs on your own computer, like Quietsense. See [private AI tools for nonprofits](/guides/private-ai-tools-for-nonprofits.html) for the local options.
